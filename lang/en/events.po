@@ -1,0 +1,1149 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Spectral Force Chronicle\n"
+"Language: en\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: events (Story event dialogue)\n"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0000100.DLG:2
+#: EVENT/DLG.STR:0012800.DLG:2
+msgid "くっ！ゾンビごときに？！"
+msgstr "Ugh! Beaten by mere zombies?!"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0000100.DLG:3
+msgid "決まっている！母様の体を取り戻すんだっ！"
+msgstr ""
+"Isn't it obvious! I'm going to\n"
+"take back Mother's body!"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0000100.DLG:4
+msgid "･･･好きにしな。"
+msgstr "...Suit yourself."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0000100.DLG:5
+msgid "何か言ったか？チク。"
+msgstr "Did you say something, Chiku?"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0000100.DLG:6
+msgid "ああ、あたりまえだ。奴とは決着をつけなきゃいけない。"
+msgstr ""
+"Yes, of course. I have to\n"
+"settle things with him."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0000100.DLG:7
+msgid "みんな、力を貸してくれ。"
+msgstr "Everyone, lend me your strength."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0000200.DLG:2
+msgid ""
+"また、ずいぶんいるもんだな。\n"
+"しかし俺達には、ちと物足りねぇな。"
+msgstr ""
+"Sure are a lot of them again.\n"
+"Still, not quite enough for us."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0000200.DLG:3
+msgid "だが、久久の戦闘だ、油断するなよ。"
+msgstr ""
+"But it's our first fight in a\n"
+"while. Don't get careless."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0000200.DLG:4
+msgid ""
+"そうそう、特にサトーは注意した方が\n"
+"いいよねっ。"
+msgstr ""
+"Right, right. Sato especially\n"
+"should be careful."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0000200.DLG:5
+msgid ""
+"こんな死霊が何百こようが\n"
+"へでもないぜ！"
+msgstr ""
+"A few hundred undead like these\n"
+"are nothing to me!"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0000200.DLG:6
+msgid "…そういえば、あの娘、どうしてる？"
+msgstr ""
+"...Come to think of it,\n"
+"how's that girl doing?"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0000200.DLG:7
+msgid ""
+"あいかわらず、あそこに座って\n"
+"こっちを見てるよ。"
+msgstr ""
+"Same as ever, sitting over there\n"
+"watching us."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0000200.DLG:8
+msgid "ボク達のこと、気に入ってもらえたかな？"
+msgstr "Think she's taken a liking to us?"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0000200.DLG:9
+msgid "片付いたみたいね。"
+msgstr "Looks like that's taken care of."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0000200.DLG:10
+msgid ""
+"こんなイージーミッションに\n"
+"俺達を雇うまでもなかったようだゼ？"
+msgstr ""
+"For an easy mission like this,\n"
+"didn't need to hire us, eh?"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0000200.DLG:11
+msgid ""
+"そうね。じゃあ、\n"
+"さっさと城へ帰りましょ。"
+msgstr ""
+"True. Then let's\n"
+"head back to the castle."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0000200.DLG:12
+msgid ""
+"ちよっと待ってよ…\n"
+"ボク達は依頼人の…つまり\n"
+"あなたの姉さんから\n"
+"かなりの高額で雇われてるんだ。"
+msgstr ""
+"Hold on a sec...\n"
+"We were hired by our client...\n"
+"that is, your sister...\n"
+"for a pretty big fee."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0000200.DLG:13
+msgid ""
+"確かに、こんな簡単な仕事じゃ、\n"
+"報酬分には程遠い。"
+msgstr ""
+"True, a job this easy\n"
+"is nowhere near worth the pay."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0000200.DLG:14
+msgid ""
+"…ボク達もプロの傭兵なんだ。\n"
+"これくらいの事であんな大金を\n"
+"頂くわけには…なぁ。"
+msgstr ""
+"...We're professional mercenaries too.\n"
+"We can't take that kind of money\n"
+"for something like this... right?"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0000200.DLG:15
+msgid ""
+"私には関係ないから。\n"
+"あなた達、後は勝手にしなよ。"
+msgstr ""
+"It's nothing to do with me.\n"
+"Do whatever you want from here."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0000200.DLG:16
+msgid ""
+"…姉様は一体どういうつもりなんだろう？\n"
+"人間の傭兵と一緒に戦えだなんて…\n"
+"今まで…今の一度もこんな事はなかった…"
+msgstr ""
+"...What is Sister thinking? Making\n"
+"me fight alongside human\n"
+"mercenaries... Never once... has\n"
+"she done anything like this..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0000400.DLG:2
+#: EVENT/DLG.STR:0012900.DLG:2
+msgid "ちっ！しくじったぜ…"
+msgstr "Tch! I blew it..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0000400.DLG:3
+msgid "何だこの化け物は･･･？"
+msgstr "What is this monster...?"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0000400.DLG:4
+msgid "どうする？姫さん"
+msgstr "What now, Princess?"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0000400.DLG:5
+#: EVENT/DLG.STR:0000500.DLG:6
+msgid ""
+"あ～、つまり、\n"
+"殺されないようにがんばれってことか？"
+msgstr ""
+"Uh, so basically,\n"
+"try hard not to get killed?"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0000400.DLG:6
+msgid "またザコがぞろぞろと･･･親玉はまだかよ。"
+msgstr ""
+"More small fry... Where's\n"
+"the boss already?"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0000400.DLG:7
+msgid ""
+"やれやれ、\n"
+"いったい何陣まであることやら･･･"
+msgstr ""
+"Good grief,\n"
+"how many waves are there..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0000400.DLG:8
+msgid "しゃーねえ、やるかっ！"
+msgstr "Can't be helped. Let's do it!"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0000400.DLG:9
+msgid "ダークエルフ？"
+msgstr "Dark Elves?"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0000400.DLG:10
+msgid ""
+"ああ？何でそのダークエルフとやらまで\n"
+"俺たちにつっかかってくんだよ？"
+msgstr ""
+"Huh? Why are these Dark Elves\n"
+"picking a fight with us too?"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0000400.DLG:11
+msgid ""
+"おいおい、あの銀髪のガキ、\n"
+"何か俺のことをスゲー目で睨んでやがる･･･。\n"
+"･･･いったい俺が何したってんだよ？"
+msgstr ""
+"Hey, hey, that silver-haired brat\n"
+"is glaring at me like crazy...\n"
+"...What did I ever do?"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0000400.DLG:12
+msgid ""
+"姫さんっ！こいつらぶっ飛ばして、\n"
+"あの野郎を追うぜっ！\n"
+"いいなっ？"
+msgstr ""
+"Princess! Let's blow these guys away\n"
+"and go after that bastard!\n"
+"Got it?"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0000500.DLG:2
+#: EVENT/DLG.STR:0013100.DLG:2
+msgid "ぐっ！体が･･･動かん･･･"
+msgstr "Ugh! My body... won't move..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0000500.DLG:3
+msgid "感心してる場合か、チク！"
+msgstr ""
+"Is this a time to be\n"
+"impressed, Chiku?!"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0000500.DLG:4
+msgid "来るぞっ！"
+msgstr "Here they come!"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0000500.DLG:5
+msgid "まあ、そういうことだな。いくぞっ！"
+msgstr "Well, that's about it. Let's go!"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0000500.DLG:7
+msgid "こいつらは恐らく第二陣だな。"
+msgstr ""
+"These are probably\n"
+"the second wave."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0000500.DLG:8
+msgid "続けてくるぞ、気をつけろ。"
+msgstr "More are coming, be careful."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0000500.DLG:9
+#: EVENT/DLG.STR:0013100.DLG:3
+msgid "ふっ、ボロボロはお互い様だろ、チク。"
+msgstr "Heh, we're both beat up, Chiku."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0000600.DLG:2
+msgid "くっ･･･みんなごめん･･･"
+msgstr "Ugh... Sorry, everyone..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0000600.DLG:3
+msgid ""
+"こいつはきっと、\n"
+"フレッドバーンに住むといわれる\n"
+"伝説の聖獣フェンリルだ。"
+msgstr ""
+"This must be the legendary\n"
+"holy beast Fenrir, said to live\n"
+"in Fredburn."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0000600.DLG:4
+msgid "まさかこんな物を召喚できるなんて･･･"
+msgstr ""
+"To think someone\n"
+"could summon this..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0000600.DLG:5
+msgid "すごいな･･･"
+msgstr "Amazing..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0000600.DLG:6
+msgid ""
+"今、彼女を支配している体を攻撃し、\n"
+"人格を弱らせる事ができれば、もしかすると、\n"
+"姫さんの母親に体の支配権が･･･"
+msgstr ""
+"If we attack the body she controls\n"
+"now and weaken that personality,\n"
+"maybe the princess's mother could\n"
+"take back control of her body..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0000600.DLG:7
+msgid ""
+"いや、でも相手は神の使徒だ･･･\n"
+"そんな加減が出来るほど甘くは･･･"
+msgstr ""
+"No, but she's an apostle of god...\n"
+"We can't go that easy on her..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0000600.DLG:8
+msgid "あれは･･･ダークエルフ･･･"
+msgstr "Those are... Dark Elves..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0000600.DLG:9
+msgid ""
+"そう、彼らは近年、\n"
+"女王アゼレア率いる深緑エルフ軍から離れ、\n"
+"独立したエルフ達。"
+msgstr ""
+"Yes. In recent years they broke away\n"
+"from Queen Azelea's\n"
+"Verdant Elf army\n"
+"to stand on their own."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0000600.DLG:10
+msgid "今はお互いに敵対していると聞いてたけれど･･･"
+msgstr ""
+"I heard they're enemies\n"
+"of each other now, but..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0000600.DLG:11
+msgid ""
+"わからない･･･僕らにあるように、\n"
+"彼らにも戦う理由があるはずだけど･･･"
+msgstr ""
+"I don't know... They\n"
+"must have their reasons\n"
+"to fight, just as we do..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0000600.DLG:12
+msgid "まったく、素直じゃないね～"
+msgstr "Honestly, so stubborn~"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0001100.DLG:2
+msgid "オコラレル♪オコラレル♪"
+msgstr ""
+"We'll get scolded♪\n"
+"We'll get scolded♪"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0001100.DLG:3
+msgid "タブン♪タブン♪"
+msgstr "Probably♪ Probably♪"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0001200.DLG:2
+msgid ""
+"へい･･･ボス･･･しかし、怪我でもさせたら\n"
+"どうするんですか・・・？"
+msgstr ""
+"Y-yes... Boss... But what if\n"
+"we hurt her...?"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0001200.DLG:3
+msgid "後でジャネス様に怒られるんじゃ･･･？"
+msgstr ""
+"Won't Lord Janess\n"
+"be mad at us later...?"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0001300.DLG:2
+msgid "いいかオメエら、プラーナ様の命令だ。"
+msgstr ""
+"Listen up, you lot. This\n"
+"is Lady Prana's order."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0001300.DLG:3
+msgid "きっちりヒロ様達を足止めするぜっ！"
+msgstr ""
+"We stop Lady Hiro and\n"
+"the others right here!"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0001300.DLG:4
+msgid "バカヤロ～！いいか、これはヒロ様のためなんだぞっ！"
+msgstr ""
+"You idiots! Listen, this\n"
+"is for Lady Hiro's sake!"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0001300.DLG:5
+msgid ""
+"俺もよくわからねえが、その･･･、プラーナ様は\n"
+"何か考えがあってのことだ･･･"
+msgstr ""
+"I don't really get it\n"
+"either, but... Lady Prana\n"
+"must have something in mind..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0001300.DLG:6
+msgid "･･･多分"
+msgstr "...Probably."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0001300.DLG:7
+msgid ""
+"多分じゃねえっ！\n"
+"きっとそうだ！そうに決まってるぜ！"
+msgstr ""
+"Not probably!\n"
+"It's for sure! It's gotta be!"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0001300.DLG:8
+msgid "いくぞっ！オメエら気合入れてけよっ！"
+msgstr ""
+"Let's go! Put your\n"
+"backs into it, you lot!"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0001400.DLG:2
+msgid "シフォンです。"
+msgstr "It's Chiffon."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0001400.DLG:3
+msgid "またシフォンです！"
+msgstr "Chiffon again!"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0001400.DLG:4
+msgid "これからもシフォンです！"
+msgstr "Chiffon from now on too!"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0001400.DLG:5
+msgid "最後のシフォンです！"
+msgstr "The last Chiffon!"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0001500.DLG:2
+msgid "くそっ！一旦引くぞ！"
+msgstr "Damn! Fall back for now!"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0001500.DLG:3
+msgid "俺は…勇者だ…負けるわけには…"
+msgstr "I am... a hero... I can't lose..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0001500.DLG:4
+msgid ""
+"いいな、ランジェ\n"
+"先に行ったシフォンに、\n"
+"やつらを近づけるわけにはいかない。"
+msgstr ""
+"Listen, Lange.\n"
+"We can't let them get near\n"
+"Chiffon up ahead."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0001500.DLG:5
+msgid "出来るだけ時間をかせぐんだ。"
+msgstr "We'll buy as much time as we can."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0001600.DLG:2
+msgid ""
+"足止めはしたわ。\n"
+"これで…"
+msgstr ""
+"I held them back.\n"
+"Now..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0001600.DLG:3
+msgid "もう…私は終わりなの…？"
+msgstr "Is this... the end for me...?"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0001600.DLG:4
+msgid "ええ、わかってる。"
+msgstr "Yes, I know."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0001600.DLG:5
+msgid "みんな、いくわよっ！"
+msgstr "Everyone, let's go!"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0002100.DLG:2
+msgid "ぶりぁぁ～！"
+msgstr "Buriaaah~!"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0002200.DLG:2
+msgid ""
+"あにき～っ！\n"
+"こいつら強すぎっす～！"
+msgstr ""
+"Bro~!\n"
+"These guys are way too strong~!"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0002300.DLG:2
+msgid "ノグ！"
+msgstr "Nog!"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0002400.DLG:2
+msgid "ぐっ…わ、私はいったい…"
+msgstr "Ugh... Wh-what am I..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0002400.DLG:3
+#: EVENT/DLG.STR:0011400.DLG:2
+msgid "悔いはない…その力…やはり本物だったようだ…"
+msgstr ""
+"No regrets... That power...\n"
+"was the real thing after all..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0002600.DLG:2
+msgid "ビッグ！"
+msgstr "Big!"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0002700.DLG:2
+msgid "ぐっ！私の理想が…バンパイアの理想世界が…"
+msgstr ""
+"Ugh! My ideal... the\n"
+"vampires' ideal world..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0002900.DLG:2
+msgid "くらうっす…"
+msgstr "Gotcha..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0003100.DLG:2
+msgid "ばかなっ！この…マンビー様がっ！"
+msgstr "Impossible! Me... the great Manbee!"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0003200.DLG:2
+msgid "ぐっ！強え、聞いてねえぞ…"
+msgstr "Ugh! Strong... nobody told me..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0003300.DLG:2
+msgid "ちきしょうっ！負けかよ…"
+msgstr "Damn it! We lost..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0003600.DLG:2
+msgid "我はバンパイア…不死の王なり…"
+msgstr "I am a vampire... the undying king..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0003700.DLG:2
+msgid "これが新生魔王軍の力…退くぞっ！"
+msgstr ""
+"So this is the new demon\n"
+"army's power... Fall back!"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0003700.DLG:3
+msgid "これが新生魔王軍の力…逃げるぞっ！"
+msgstr ""
+"So this is the new demon\n"
+"army's power... Run!"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0003800.DLG:2
+msgid "そんな…リューハイン様…"
+msgstr "No... Lord Ryuhain..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0003900.DLG:2
+msgid "アオーーーン！"
+msgstr "Awoooooo!"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0004000.DLG:2
+msgid "フェンリル！"
+msgstr "Fenrir!"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0004100.DLG:2
+msgid "マユラ！"
+msgstr "Mayura!"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0004200.DLG:2
+msgid "スガタ！"
+msgstr "Sugata!"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0004300.DLG:2
+msgid "ラミア！"
+msgstr "Lamia!"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0004800.DLG:2
+msgid "この国を守る…それが私の…使命…"
+msgstr ""
+"To protect this country...\n"
+"that is my... duty..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0004900.DLG:2
+msgid "がはっ…魔族めっ！俺が倒れても次の勇者が現れる…必ず…"
+msgstr ""
+"Gah... Demons! Even if I\n"
+"fall, the next hero will rise...\n"
+"I swear it..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0005000.DLG:2
+msgid "ワシはコリーア…"
+msgstr "I am Coria..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0005100.DLG:2
+msgid "ぐっ！闇の力め…止めねばならぬ…"
+msgstr ""
+"Ugh! Power of darkness...\n"
+"it must be stopped..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0005200.DLG:2
+msgid "コリーア様…この者の力はいったい…"
+msgstr ""
+"Lady Coria... what\n"
+"is this one's power..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0005300.DLG:2
+msgid "災いの黒き炎…あなたの力は強大過ぎる…"
+msgstr ""
+"Black flame of ruin...\n"
+"your power is too great..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0005400.DLG:2
+msgid "コリーア様…私は…誰…なの…"
+msgstr "Lady Coria... who... am I..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0005600.DLG:2
+msgid "我らバードマンは神の使徒…負けるはずが…"
+msgstr ""
+"We birdmen are apostles\n"
+"of god... we can't lose..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0005700.DLG:2
+msgid "タレル！"
+msgstr "Tarel!"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0005800.DLG:2
+msgid "ジャールガ！"
+msgstr "Jarga!"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0005900.DLG:2
+msgid "クールクム！"
+msgstr "Kurukum!"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0006000.DLG:2
+msgid "ちいっ！やりやがるぜっ！"
+msgstr "Tch! Not bad!"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0006100.DLG:2
+msgid "殿…すみませぬ…"
+msgstr "My lord... forgive me..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0006200.DLG:2
+msgid "新山！"
+msgstr "Niiyama!"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0006300.DLG:2
+msgid "くっ！ここまでか…"
+msgstr "Ugh! Is this it..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0006900.DLG:2
+msgid "ザーフラク様…今です…増援を…"
+msgstr ""
+"Lord Zarflak... now...\n"
+"send reinforcements..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0007000.DLG:2
+msgid "ドミニム！"
+msgstr "Dominim!"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0007100.DLG:2
+msgid "ゲムルグ！"
+msgstr "Gemlug!"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0007200.DLG:2
+msgid "我ら先鋒部隊を叩いただけで…図に乗るなよ…"
+msgstr ""
+"Don't get cocky... you\n"
+"only beat our vanguard..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0007300.DLG:2
+msgid "ジルオン！"
+msgstr "Zillion!"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0007400.DLG:2
+msgid "ジャドウ！"
+msgstr "Jadow!"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0007700.DLG:2
+msgid ""
+"ぐっ！光の騎士団が…闇に負けるなど…\n"
+"あってはならぬ…ならぬのだ…"
+msgstr ""
+"Ugh! The knights of\n"
+"light... losing to darkness...\n"
+"It cannot be... It must not be..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0007800.DLG:2
+msgid "グリーザ様…私たちは正しいのですよね…"
+msgstr ""
+"Lord Greeza... we are\n"
+"in the right, aren't we..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0007900.DLG:2
+msgid "ちっ！魔族どもめっ！"
+msgstr "Tch! Damn demons!"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0008500.DLG:2
+msgid "ぐおぉぉぉぉぉぉー！"
+msgstr "Guoooooooh!"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0008600.DLG:2
+msgid "そんな…"
+msgstr "No..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0008700.DLG:2
+msgid "退くしかないか…"
+msgstr "We have no choice but to retreat..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0008800.DLG:2
+msgid "森を…森を壊さないで…"
+msgstr ""
+"The forest... please don't\n"
+"destroy the forest..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0008900.DLG:2
+msgid "くっ、これほどまでとは…退くぞっ！"
+msgstr ""
+"Ugh, I never thought they\n"
+"were this strong... Fall back!"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0009000.DLG:2
+msgid ""
+"ダークエルフは敗れたが…\n"
+"エルフは決して貴様ら魔族の軍門には下らんぞっ！"
+msgstr ""
+"The Dark Elves may have lost...\n"
+"but elves will never\n"
+"bow to you demons!"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0009000.DLG:3
+msgid "エルフを奴隷化する･･･？あの小娘が？"
+msgstr "Enslave the elves...? That little girl?"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0009000.DLG:4
+msgid "笑わせるなっ！魔族が支配する世は終わったのだ。"
+msgstr ""
+"Don't make me laugh! The\n"
+"age of demon rule is over."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0009000.DLG:5
+msgid "それを今から分からせてやろう。"
+msgstr ""
+"I'll make you understand\n"
+"that right now."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0009000.DLG:6
+msgid "ああ、止めはしない･･･お前の好きに暴れて来い。"
+msgstr ""
+"Yes, I won't stop you...\n"
+"Go wild as you please."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0009100.DLG:2
+msgid "ブルムーン！"
+msgstr "Blue Moon!"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0009200.DLG:2
+msgid "く…そ…オレはまだやれる…やれるぜ…"
+msgstr ""
+"Da...mn... I can still\n"
+"fight... I can still fight..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0009200.DLG:3
+msgid ""
+"プロミネント、\n"
+"俺はあの一番アホづらの奴を殺る！\n"
+"いいだろ？"
+msgstr ""
+"Prominent,\n"
+"I'm killing that one with\n"
+"the dumbest face!\n"
+"Fine by you?"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0009300.DLG:2
+msgid "ぐふっ…この私が死ぬ…？いやだ…まだ死にたくな…い"
+msgstr ""
+"Guh... I'm dying...? No...\n"
+"I don't want to die ye...t"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0010100.DLG:2
+msgid "我はルドーラ…負けるはずなどない…"
+msgstr "I am Rudora... I cannot possibly lose..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0010500.DLG:2
+msgid "我は強化ルドーラ…負けるはずなどない…"
+msgstr ""
+"I am Rudora reborn... I\n"
+"cannot possibly lose..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0010700.DLG:2
+msgid "我は闘神…負けるはずなどない…"
+msgstr ""
+"I am the War God... I\n"
+"cannot possibly lose..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0010800.DLG:2
+msgid "我はミューファ…負けるはずなどない…"
+msgstr "I am Myufa... I cannot possibly lose..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0010900.DLG:2
+msgid "我はシズファ…負けるはずなどない…"
+msgstr "I am Shizfa... I cannot possibly lose..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0011000.DLG:2
+msgid "我はクレファ…負けるはずなどない…"
+msgstr "I am Clefa... I cannot possibly lose..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0011500.DLG:2
+msgid "グレイだ…"
+msgstr "It's Gray..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0011600.DLG:2
+msgid "ザップロイだ…"
+msgstr "It's Zap Roy..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0011700.DLG:2
+msgid "ミリオンだ…"
+msgstr "It's Million..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0012200.DLG:2
+msgid "ワシハゼッタイシンキョウカコリーア…"
+msgstr ""
+"IAMABSOLUTELYTRUE\n"
+"EMPOWEREDCORIA..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0012300.DLG:2
+msgid "これが…ジャネスを超えうる…新しい力…"
+msgstr ""
+"So this is... a new power...\n"
+"that can surpass Janess..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0012800.DLG:3
+msgid ""
+"この期に及んで、\n"
+"まだ自分の部下を送るか･･･"
+msgstr ""
+"Even now,\n"
+"he still sends his underlings..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0012900.DLG:3
+msgid ""
+"まったくだ、ナメられたもんだぜ、\n"
+"こんな下っ端がいくら来ようが俺たちの相手じゃないぜ。"
+msgstr ""
+"No kidding, they're mocking\n"
+"us. No matter how many\n"
+"grunts come, they're\n"
+"no match for us."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0013000.DLG:2
+msgid "くっ…みんなごめん…"
+msgstr "Ugh... Sorry, everyone..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0013000.DLG:3
+msgid ""
+"サトー･･･、\n"
+"そんなボロボロの格好で\n"
+"言えるセリフか･･･？"
+msgstr ""
+"Sato...\n"
+"Can you really say that\n"
+"looking so beat up...?"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0013400.DLG:2
+msgid "アリウェスじゃ･･･"
+msgstr "Ariwes..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0013500.DLG:2
+msgid "ジグライド･･･"
+msgstr "Seaglide..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0013800.DLG:2
+msgid "くっ…ここはいったん退かせてもらう…"
+msgstr "Ugh... I'll withdraw for now..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0013800.DLG:3
+msgid "ソルティ様…申し訳ございません…"
+msgstr "Lord Salty... I'm terribly sorry..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0013800.DLG:4
+msgid "噂で聞いたことがある･･･"
+msgstr "I've heard the rumors..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0013800.DLG:5
+msgid ""
+"単身カイゼルオーン地方に乗り込み、\n"
+"君主のガイザーを斬り伏せ、国を手中に治めた男。"
+msgstr ""
+"The man who stormed the\n"
+"Kaiseroon region alone,\n"
+"cut down its ruler Geyser,\n"
+"and took the country."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0013800.DLG:6
+msgid "しかし、これは好機。敵の大将が自ら出てきてくれた。"
+msgstr ""
+"But this is our chance. The\n"
+"enemy commander came\n"
+"out himself."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0013800.DLG:7
+msgid "行くぞっ！我等がムロマチ騎士の力を存分に見せてやろう！"
+msgstr ""
+"Let's go! We'll show\n"
+"them the full might of\n"
+"Muromachi's knights!"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0013900.DLG:2
+msgid "（これ以上は危険か…）退きます…"
+msgstr ""
+"(Any more is too dangerous...)\n"
+"I'm withdrawing..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0013900.DLG:3
+msgid "やはり…勝てませんか…"
+msgstr "As I thought... we can't win..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0013900.DLG:4
+msgid "”魔剣ランシュヴァイク”"
+msgstr "\"Demon Sword Lanschweig\""
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0013900.DLG:5
+msgid ""
+"なるほど･･･\n"
+"ただの狂犬ではなさそうですね。"
+msgstr ""
+"I see...\n"
+"This is no mere mad dog."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0014000.DLG:2
+msgid "ちいっ！俺としたことが…"
+msgstr "Tch! How could I..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0014000.DLG:3
+msgid "ぐっ！自分が信じた道だ…悔いはない…"
+msgstr ""
+"Ugh! It's the path I\n"
+"believed in... no regrets..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0014000.DLG:4
+msgid "あいつの持っている剣･･･まさか！？"
+msgstr ""
+"That sword he's\n"
+"holding... It can't be?!"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0014200.DLG:2
+msgid "ザラック…"
+msgstr "Zarak..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0014300.DLG:2
+msgid "このゴルベリアスが…"
+msgstr "I, Golbelius..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0014400.DLG:2
+msgid "がはっ…てめぇ等…ちきしょう…ぶっ殺…す…"
+msgstr ""
+"Gah... You bastards...\n"
+"damn it... I'll kill... you..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0014500.DLG:2
+msgid "ギャアーーーーーン！"
+msgstr "Gyaaaaaaaaan!"
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0014800.DLG:2
+msgid "シンバ…すまない…"
+msgstr "Shinba... forgive me..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0014800.DLG:3
+msgid "あれが、魔王…そしてヒロ様の兄…"
+msgstr ""
+"So that's the Demon Lord...\n"
+"and Lady Hiro's brother..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0015100.DLG:2
+msgid "ムゲン…"
+msgstr "Mugen..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0015200.DLG:2
+msgid "ブレイク…"
+msgstr "Break..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0015300.DLG:2
+msgid "カミシア…"
+msgstr "Kamisia..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0015400.DLG:2
+msgid "ギガス…"
+msgstr "Gigas..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0015500.DLG:2
+msgid "ごめん…みんな…"
+msgstr "Sorry... everyone..."
+
+#. Room: 4 lines, 390 px wide
+#: EVENT/DLG.STR:0015500.DLG:3
+msgid "ヒロ、いいんだね？"
+msgstr "Hiro, are you sure?"

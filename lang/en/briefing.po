@@ -1,0 +1,913 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Spectral Force Chronicle\n"
+"Language: en\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: briefing (Pre-battle briefings)\n"
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2100000.DLG:2
+msgid ""
+"戦闘で得た経験値は、\n"
+"\"部隊経験値\"として溜まって行きます。"
+msgstr ""
+"EXP earned in battle builds up\n"
+"as \"unit EXP\"."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2100000.DLG:3
+msgid ""
+"メインメニュー「部隊編成」内で、\n"
+"経験値を振り分け、\n"
+"レベルアップをさせて下さい。"
+msgstr ""
+"Assign it under \"Organize Unit\"\n"
+"in the main menu to level up."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2100100.DLG:2
+msgid ""
+"任務はゾンビの殲滅です。\n"
+"数が多いので、孤立しないように、\n"
+"仲間の位置を常に確認しながら\n"
+"戦ってください。"
+msgstr ""
+"Our mission: wipe out the zombies.\n"
+"There are many, so stay together\n"
+"and watch where your allies are."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2100100.DLG:3
+msgid ""
+"たかがゾンビだろ？\n"
+"さっさとやっちまおうぜ。"
+msgstr ""
+"They're just zombies, right?\n"
+"Let's get it over with."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2100100.DLG:4
+msgid ""
+"サトー、\n"
+"焦ってひとり先行しすぎるなよ。"
+msgstr ""
+"Sato, don't rush\n"
+"too far ahead on your own."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2100200.DLG:2
+msgid ""
+"ネウガード城の大半は既に\n"
+"人間の兵士達に抑えられています。"
+msgstr ""
+"Most of Neugard Castle is already\n"
+"held by human soldiers."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2100200.DLG:3
+msgid ""
+"一番奥の大魔王の部屋に辿りつくには\n"
+"正面から突入して、兵士を倒しながら\n"
+"進むしかありません。"
+msgstr ""
+"To reach the Demon Lord's\n"
+"chamber, we must charge in\n"
+"the front gate and fight our\n"
+"way through."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2100200.DLG:4
+msgid ""
+"まいったなコリャ。\n"
+"早く姫さんを部屋に向かわせたいのは\n"
+"ヤマヤマだが…"
+msgstr ""
+"Well, this is a fine mess.\n"
+"I'd love to get the princess to\n"
+"that room quick, but..."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2100200.DLG:5
+msgid ""
+"人間達め…よくもっ…\n"
+"よくも私達のお城を！"
+msgstr ""
+"Humans... How dare you...\n"
+"How dare you take our castle!"
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2100200.DLG:6
+msgid ""
+"しかたない…\n"
+"姫さんにダメージが加わらないよう、\n"
+"オレたちが先行して道を開くぞ。"
+msgstr ""
+"No choice... We'll go first and\n"
+"clear the way so the princess\n"
+"doesn't take any hits."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2100200.DLG:7
+msgid ""
+"いいか姫さん、\n"
+"俺の後ろを離れるんじゃねぇぜ。"
+msgstr ""
+"Listen, Princess.\n"
+"Don't you leave my back."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2100300.DLG:2
+msgid ""
+"バルハラ地方のゴブリンが兵を動かし、\n"
+"ネウガード領内へと侵攻してきました。"
+msgstr ""
+"The goblins of Valhalla have\n"
+"moved their troops into\n"
+"Neugard's lands."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2100300.DLG:3
+msgid ""
+"ゴブリン達を率いる王の名は\n"
+"ブリモリン。ゴブリンは高い攻撃力と、\n"
+"大きなHP（ヒットポイント）を\n"
+"持っています。"
+msgstr ""
+"The goblins' king is named Brimorin.\n"
+"Goblins have high attack\n"
+"and lots of HP (hit points)."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2100300.DLG:4
+msgid ""
+"直接戦闘は避けて、\n"
+"遠距離からの攻撃を仕掛けてください。"
+msgstr ""
+"Avoid fighting them up close.\n"
+"Attack from a distance."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2100300.DLG:5
+msgid "戦場の匂いがする…"
+msgstr "I can smell the battlefield..."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2100400.DLG:2
+msgid ""
+"我軍はツェンバーへの侵攻作戦を\n"
+"開始します。"
+msgstr ""
+"Our army begins its invasion\n"
+"of Zember."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2100400.DLG:3
+msgid ""
+"目標はバイアード率いる\n"
+"旧魔王軍死霊部隊。\n"
+"バンパイアやゾンビ達の軍勢です。"
+msgstr ""
+"The target is the old demon army's\n"
+"undead corps under Byard:\n"
+"vampires and zombies."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2100400.DLG:4
+msgid ""
+"バイアード…\n"
+"わからないなら、\n"
+"力づくでもわからせてやる。"
+msgstr ""
+"Byard...\n"
+"If you won't understand,\n"
+"I'll make you understand by force."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2100500.DLG:2
+msgid ""
+"フレッドバーン制圧は、\n"
+"地理的に重要な意味を持ちます。"
+msgstr ""
+"Taking Fredburn matters\n"
+"a great deal for our position."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2100500.DLG:3
+msgid ""
+"北側を完全に抑えることで、\n"
+"後ろを気にせず戦えるようになる為、\n"
+"今このタイミングで\n"
+"手をつけておかなければいけません。"
+msgstr ""
+"Holding the north lets us fight\n"
+"without watching our backs,\n"
+"so we must deal with it now."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2100500.DLG:4
+msgid ""
+"なお、フレッドバーンは\n"
+"雪原連なる寒冷地帯です。"
+msgstr ""
+"Fredburn is a cold land\n"
+"of endless snowfields."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2100500.DLG:5
+msgid ""
+"敵の性質を判断しながら\n"
+"戦う必要があるでしょう。"
+msgstr ""
+"We'll need to judge the enemy's\n"
+"nature as we fight."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2100500.DLG:6
+msgid ""
+"フレッドバーンを治める\n"
+"騎士王リューハイン…\n"
+"相手にとって不足はない。"
+msgstr ""
+"Ryuhain, the knight king\n"
+"who rules Fredburn...\n"
+"A worthy foe."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2100500.DLG:7
+msgid "オレは寒いのは苦手だぜ…"
+msgstr "I can't stand the cold..."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2100600.DLG:2
+msgid ""
+"ボルホコ山のバードマンが\n"
+"開戦を宣言してきました。"
+msgstr ""
+"The birdmen of Mt. Borhoko\n"
+"have declared war."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2100600.DLG:3
+msgid ""
+"我軍は山脈の西側から部隊を展開させ、\n"
+"これを鎮圧します。"
+msgstr ""
+"Our army will deploy from the west\n"
+"side of the range to crush them."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2100600.DLG:4
+msgid ""
+"なお、バードマン達の主力武器は\n"
+"槍です。\n"
+"中距離攻撃に各自、注意してください。"
+msgstr ""
+"The birdmen fight mainly with\n"
+"spears. Everyone, watch out for\n"
+"mid-range attacks."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2100600.DLG:5
+msgid ""
+"バードマンか…後に黒幕がいそうだな、\n"
+"とてつもなくでかい黒幕がな。"
+msgstr ""
+"Birdmen, huh... Someone's pulling\n"
+"the strings. Someone really big."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2100600.DLG:6
+msgid ""
+"ボルホコ山は神が降臨せし聖なる山。\n"
+"今回の騒ぎ、神が関与していても\n"
+"おかしくはないな。"
+msgstr ""
+"Mt. Borhoko is the holy mountain\n"
+"where the gods came down.\n"
+"No surprise if a god is behind this."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2100700.DLG:2
+msgid ""
+"極東の島国ムロマチが、\n"
+"海をわたり、はるばる我領土に\n"
+"兵を向わせてきました。"
+msgstr ""
+"Muromachi, the island nation of\n"
+"the Far East, has sent troops\n"
+"across the sea to our land."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2100700.DLG:3
+msgid ""
+"ムロマチ国は、ニンジャやアシガルと\n"
+"呼ばれる特殊な兵を扱います。"
+msgstr ""
+"Muromachi uses special soldiers\n"
+"called ninja and ashigaru."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2100700.DLG:4
+msgid ""
+"火縄銃の遠距離攻撃に注意し、これを\n"
+"排除して下さい。"
+msgstr ""
+"Watch out for long-range\n"
+"matchlock fire and take them out."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2100700.DLG:5
+msgid ""
+"ムロマチ…\n"
+"ずいぶんと懐かしい名前だな。"
+msgstr ""
+"Muromachi...\n"
+"That's a name I haven't heard\n"
+"in a long time."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2100700.DLG:6
+msgid ""
+"そう、ムロマチはサトーの\n"
+"故郷でもあるんだ。"
+msgstr ""
+"Right, Muromachi is\n"
+"Sato's homeland too."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2100800.DLG:2
+msgid ""
+"大陸最強と呼ばれる\n"
+"フラウスター兵団が\n"
+"攻めこんできました。"
+msgstr ""
+"The Flaustar army, called\n"
+"the strongest on the continent,\n"
+"is attacking."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2100800.DLG:3
+msgid ""
+"まずは、この第一陣をできる限り\n"
+"ダメージ少なく倒しましょう。"
+msgstr ""
+"First, let's beat this first wave\n"
+"taking as little damage as we can."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2100800.DLG:4
+msgid ""
+"いよいよだな…\n"
+"人間の国最強の部隊が現れやがった。"
+msgstr ""
+"Here it comes...\n"
+"The human nations' strongest\n"
+"army has shown up."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2100800.DLG:5
+msgid ""
+"数の差などどうにでもなる。\n"
+"気持ちで負けぬことが大事だ。"
+msgstr ""
+"Numbers don't matter.\n"
+"What matters is not losing heart."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2100900.DLG:2
+msgid ""
+"騎士団シリニーグが国境を超え、\n"
+"村を襲っています。"
+msgstr ""
+"The knights of Sirinig have crossed\n"
+"the border and are\n"
+"attacking villages."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2100900.DLG:3
+msgid ""
+"我軍は直ちに兵を展開させ、\n"
+"事態の収拾に努めねばなりません。"
+msgstr ""
+"We must deploy at once\n"
+"and bring this under control."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2100900.DLG:4
+msgid ""
+"グリーザ…\n"
+"おまえは魔族というだけで、\n"
+"女や子供までも手にかけるのか…"
+msgstr ""
+"Greeza...\n"
+"Just because they're demons,\n"
+"you'd kill women and children too?"
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2100900.DLG:5
+msgid ""
+"くそっ！\n"
+"いつまで続くんだ、こんな戦い！"
+msgstr ""
+"Damn it!\n"
+"How long will this fighting go on?!"
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2101000.DLG:2
+msgid ""
+"義軍イプシロイアを名乗る一団が、\n"
+"国境を超え兵を展開させております。"
+msgstr ""
+"A band calling itself the Epsiloia\n"
+"volunteer army has crossed\n"
+"the border."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2101000.DLG:3
+msgid ""
+"敵将の名はラーデゥイ。\n"
+"既に君主を失った人間の兵士を集め、\n"
+"軍を組織した模様です。"
+msgstr ""
+"Their leader is Radwi.\n"
+"He seems to have gathered human\n"
+"soldiers whose lords are gone."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2101000.DLG:4
+msgid ""
+"俺達が今まで倒してきた奴等の\n"
+"生き残りもいるんだろうな…やっぱり。"
+msgstr ""
+"I bet there are survivors of the\n"
+"ones we've beaten in there too..."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2101000.DLG:5
+msgid ""
+"ボク達との戦争で国を無くしたもの…\n"
+"過去の魔族との戦いで故郷を\n"
+"失ったもの…彼等は、\n"
+"魔族への深い怒りで繋がっている。"
+msgstr ""
+"Some lost their lands to us, some\n"
+"their homes to demons long ago.\n"
+"Hatred of demons binds them all."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2101000.DLG:6
+msgid ""
+"嫌だねェ。\n"
+"どうも…"
+msgstr ""
+"I don't like it.\n"
+"Not one bit..."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2101100.DLG:2
+msgid ""
+"敵は深緑エルフ軍。\n"
+"エルフは魔力が高く、魔法攻撃を\n"
+"得意とします。"
+msgstr ""
+"The enemy is the Verdant Elf army.\n"
+"Elves have strong magic and\n"
+"excel at magic attacks."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2101100.DLG:3
+msgid ""
+"一気に距離を詰めて、直接攻撃を\n"
+"与える戦法が有効でしょう。"
+msgstr ""
+"Closing the distance fast and\n"
+"attacking directly should work."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2101100.DLG:4
+msgid ""
+"なんだ、この戦争にエルフ族まで\n"
+"参戦してきたっていうのかよ！"
+msgstr ""
+"What, even the elves have\n"
+"joined this war?!"
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2101100.DLG:5
+msgid ""
+"エルフは、本来争いごとを\n"
+"好む種族ではない。"
+msgstr ""
+"Elves are not a race that\n"
+"likes to fight."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2101100.DLG:6
+msgid ""
+"…できることなら、\n"
+"この戦い回避したいのだが…"
+msgstr ""
+"...If at all possible,\n"
+"I'd like to avoid this battle..."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2101200.DLG:2
+msgid ""
+"敵は旧大魔王直属の将軍\n"
+"ルドーラの軍勢。\n"
+"ルドーラは策略に長けた人物と\n"
+"聞きます。"
+msgstr ""
+"The enemy is the army of Rudora,\n"
+"a general who served the old\n"
+"Demon Lord. They say he is\n"
+"a cunning schemer."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2101200.DLG:3
+msgid ""
+"兵の展開は慎重に行ってください。\n"
+"体力の回復は早めに行った方が\n"
+"良いでしょう。"
+msgstr ""
+"Deploy your troops carefully.\n"
+"It's best to heal early."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2101200.DLG:4
+msgid ""
+"めんどくせぇ！\n"
+"まっ正面から一つずつ潰して\n"
+"いけばいいんだよ。"
+msgstr ""
+"What a pain!\n"
+"Let's just smash them head-on,\n"
+"one at a time."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2101200.DLG:5
+msgid ""
+"ダメだよ、サトー。\n"
+"仲間との距離を常に意識しながら\n"
+"戦うんだ。"
+msgstr ""
+"No, Sato.\n"
+"Always stay aware of where\n"
+"your allies are."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2101200.DLG:6
+msgid ""
+"傷ついたものがいればサポートに入り、\n"
+"自分が傷ついたら助けを求めるんだ。"
+msgstr ""
+"If someone's hurt, back them up.\n"
+"If you're hurt, call for help."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2101300.DLG:2
+msgid ""
+"神聖皇国軍は古の時代から\n"
+"魔族を迫害してきた軍勢です。"
+msgstr ""
+"The Holy Empire's army has hunted\n"
+"demons since ancient times."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2101300.DLG:3
+msgid ""
+"その背後には神の存在があり、\n"
+"地上の常識を超えた戦力の投入も\n"
+"予想されます。"
+msgstr ""
+"A god stands behind them, so\n"
+"expect forces beyond anything\n"
+"on earth."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2101300.DLG:4
+msgid ""
+"震えがとまらない…\n"
+"私の中の魔族の血が、\n"
+"戦うことを求めている。"
+msgstr ""
+"I can't stop shaking...\n"
+"The demon blood in me\n"
+"is hungry for battle."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2101400.DLG:2
+msgid ""
+"いよいよです。\n"
+"義軍イプシロイアを旗頭に\n"
+"人間国家の残党が結集。"
+msgstr ""
+"This is it. Under the banner of\n"
+"the Epsiloia volunteers,\n"
+"the remnants of the human nations\n"
+"have united."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2101400.DLG:3
+msgid ""
+"勇者軍を結成し、我軍への開戦を\n"
+"宣言してきました。"
+msgstr ""
+"They've formed a Hero Army and\n"
+"declared war on us."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2101400.DLG:4
+msgid ""
+"…いいだろう。\n"
+"その魂、冥界に送り返してやるよ。"
+msgstr ""
+"...Fine.\n"
+"I'll send your souls back\n"
+"to the underworld."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2101500.DLG:2
+msgid ""
+"神と神を守護するものとの戦いが\n"
+"間も無く開始されます。"
+msgstr ""
+"The battle against the god and\n"
+"her guardians is about to begin."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2101500.DLG:3
+msgid ""
+"ここまで来たらもう何も言うことは\n"
+"ありません。"
+msgstr ""
+"At this point, there is nothing\n"
+"more to say."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2101500.DLG:4
+msgid ""
+"自分達の力と仲間を信じて\n"
+"戦うだけです。"
+msgstr ""
+"Just trust in your strength\n"
+"and your friends, and fight."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2101500.DLG:5
+msgid ""
+"つまりは、前だけ見て戦ってりゃ\n"
+"いいんだな。"
+msgstr ""
+"So basically, just look ahead\n"
+"and fight, right?"
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2101500.DLG:6
+msgid "…サトー、チク、死ぬなよ。"
+msgstr "...Sato, Chiku, don't die."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2101500.DLG:7
+msgid "まあ、できる限り頑張るさ。"
+msgstr "Well, I'll do what I can."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2101500.DLG:8
+msgid "いくぞ！"
+msgstr "Let's go!"
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2101600.DLG:2
+msgid ""
+"ジャドウ率いる魔王軍の追っ手が\n"
+"迫って来ています…\n"
+"追いつかれるのも時間の問題でしょう…"
+msgstr ""
+"Jadow's demon army is closing\n"
+"in on us...\n"
+"It's only a matter of time\n"
+"before they catch up..."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2101600.DLG:3
+msgid ""
+"いいだろう…\n"
+"この命が尽きるまで戦ってやる…"
+msgstr ""
+"Fine...\n"
+"I'll fight until\n"
+"my life runs out..."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2101600.DLG:4
+msgid ""
+"サトー、ザキフォン…\n"
+"わかってるね…"
+msgstr ""
+"Sato, Zakifon...\n"
+"You know what to do..."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2101600.DLG:5
+msgid "ああ…"
+msgstr "Yeah..."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2101600.DLG:6
+#: UI/BRIEF.STR:2102000.DLG:4
+#: UI/BRIEF.STR:2102000.DLG:6
+msgid "……"
+msgstr "......"
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2101700.DLG:2
+msgid ""
+"我々は現在、北西方面に向けて\n"
+"軍を展開しております。"
+msgstr ""
+"We are currently deploying\n"
+"our army to the northwest."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2101700.DLG:3
+msgid "指揮権はヒロ様にあります。"
+msgstr "Lady Hiro is in command."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2101700.DLG:4
+msgid ""
+"ヒロ様、このまま引き続き進軍して\n"
+"よろしいですか？"
+msgstr ""
+"Lady Hiro, shall we keep\n"
+"advancing as we are?"
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2101700.DLG:5
+msgid ""
+"ああ、このまま一気に制圧する…\n"
+"いくぞっ！！"
+msgstr ""
+"Yes, we'll take it in one push...\n"
+"Let's go!!"
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2101700.DLG:6
+msgid "はっ！"
+msgstr "Yes, my lady!"
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2101800.DLG:2
+msgid ""
+"魔王軍の将、ゴルベリアスが\n"
+"我が領内に進軍してきました。\n"
+"直ちに軍備を整え、迎え撃ちましょう。"
+msgstr ""
+"Golbelius, a general of the demon\n"
+"army, has entered our lands. Let's\n"
+"prepare and meet him at once."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2101800.DLG:3
+msgid ""
+"わかった。\n"
+"全軍っ！出るぞっ！！"
+msgstr ""
+"Understood.\n"
+"All troops! Move out!!"
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2101800.DLG:4
+msgid ""
+"チク、ザキフォン、サトー…\n"
+"私に力を貸してくれ…"
+msgstr ""
+"Chiku, Zakifon, Sato...\n"
+"Lend me your strength..."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2101900.DLG:2
+msgid ""
+"先ほど、ネウガード城より\n"
+"魔王軍の先鋒部隊が\n"
+"出撃したとの報告がありました。"
+msgstr ""
+"We've had word that the demon\n"
+"army's vanguard has left\n"
+"Neugard Castle."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2101900.DLG:3
+msgid ""
+"まずはこれらを叩く必要がございます。\n"
+"ヒロ様、準備はよろしいでしょうか？"
+msgstr ""
+"We must strike them first.\n"
+"Lady Hiro, are you ready?"
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2101900.DLG:4
+msgid ""
+"ああ…\n"
+"今度こそ奴を止めてみせる。\n"
+"この命にかえても…"
+msgstr ""
+"Yes...\n"
+"This time I will stop him.\n"
+"Even if it costs my life..."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2102000.DLG:2
+msgid ""
+"来たぜ…\n"
+"アフラン隊、ディプ隊、\n"
+"ケイファルオン隊…\n"
+"そして。…ソルティ。"
+msgstr ""
+"Here they come...\n"
+"Afran's unit, Dip's unit,\n"
+"Keifaruon's unit...\n"
+"And... Salty."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2102000.DLG:3
+msgid ""
+"あいつが真正面から\n"
+"力押しで来るなんて、\n"
+"らしくないな…"
+msgstr ""
+"Him coming straight at us\n"
+"with brute force...\n"
+"It's not like him..."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2102000.DLG:5
+msgid "くっ！なぜだ……"
+msgstr "Ugh! Why......"
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2102000.DLG:7
+msgid ""
+"ふ～……\n"
+"さて、行くかねっ。"
+msgstr ""
+"Phew......\n"
+"Well, let's get going."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2102100.DLG:2
+msgid ""
+"相手は、冥界の王ムゲンです。\n"
+"冥界を統べる王であり、全ての魂を\n"
+"管理する者とも言われています。"
+msgstr ""
+"Our foe is Mugen, king of the\n"
+"underworld. He rules it, and is\n"
+"said to be the keeper of all souls."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2102100.DLG:3
+msgid ""
+"全ての魂を浄化するだと？\n"
+"ここまで戦い抜いてきたんだ…\n"
+"あいつの思いどおりになど、\n"
+"させはしないっ！！"
+msgstr ""
+"Purify all souls?\n"
+"We've fought our way this far...\n"
+"I won't let him have\n"
+"his way!!"
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2102200.DLG:2
+msgid ""
+"スペクトラルタワーへの挑戦が\n"
+"可能になりました。\n"
+"挑戦したい場合は、メインメニューの\n"
+"「塔探索」を選択して下さい。"
+msgstr ""
+"You can now challenge the\n"
+"Spectral Tower. To do so, choose\n"
+"\"Explore Tower\" in the main menu."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2102200.DLG:3
+msgid ""
+"登頂中は、いつでも帰還することが\n"
+"出来ますが、10階ごとにある\n"
+"チェックポイントを通過しないと、\n"
+"次の10階の探索は出来ません。"
+msgstr ""
+"You can return at any time while\n"
+"climbing, but you can't explore the\n"
+"next 10 floors without passing the\n"
+"checkpoint every 10 floors."
+
+#. Room: 4 lines, 390 px wide
+#: UI/BRIEF.STR:2102300.DLG:2
+#: UI/BRIEF.STR:2102300.DLG:3
+#: UI/BRIEF.STR:2102300.DLG:4
+msgid "ああああああああああああああああああああああああああああああああああああああああああああああ"
+msgstr ""

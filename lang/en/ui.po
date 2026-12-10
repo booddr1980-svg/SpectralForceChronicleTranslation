@@ -1,0 +1,2076 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Spectral Force Chronicle\n"
+"Language: en\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: ui (Menus, message boxes, chapter and movie titles, training plans, story decisions)\n"
+
+#. Field: chapter name
+#. Room: 1 line, 168 px wide
+#: UI/TEXT.STR:CHAPTERNAME.TXT:2
+msgctxt "chapter name"
+msgid "死霊討伐"
+msgstr "Undead Purge"
+
+#. Field: chapter name
+#. Room: 1 line, 168 px wide
+#: UI/TEXT.STR:CHAPTERNAME.TXT:3
+msgctxt "chapter name"
+msgid "勇者の侵入"
+msgstr "Heroes Invade"
+
+#. Field: chapter name
+#. Room: 1 line, 168 px wide
+#: UI/TEXT.STR:CHAPTERNAME.TXT:4
+msgctxt "chapter name"
+msgid "ゴブリンの台頭"
+msgstr "Goblins Rise"
+
+#. Field: chapter name
+#. Room: 1 line, 168 px wide
+#: UI/TEXT.STR:CHAPTERNAME.TXT:5
+msgctxt "chapter name"
+msgid "理想世界"
+msgstr "Ideal World"
+
+#. Field: chapter name
+#. Room: 1 line, 168 px wide
+#: UI/TEXT.STR:CHAPTERNAME.TXT:6
+msgctxt "chapter name"
+msgid "極寒の大地"
+msgstr "Frozen Land"
+
+#. Field: chapter name
+#. Room: 1 line, 168 px wide
+#: UI/TEXT.STR:CHAPTERNAME.TXT:7
+msgctxt "chapter name"
+msgid "母親"
+msgstr "Mother"
+
+#. Field: chapter name
+#. Room: 1 line, 168 px wide
+#: UI/TEXT.STR:CHAPTERNAME.TXT:8
+msgctxt "chapter name"
+msgid "極東の飛竜"
+msgstr "Eastern Wyvern"
+
+#. Field: chapter name
+#. Room: 1 line, 168 px wide
+#: UI/TEXT.STR:CHAPTERNAME.TXT:9
+msgctxt "chapter name"
+msgid "対面･･･"
+msgstr "Face to Face..."
+
+#. Field: chapter name
+#. Room: 1 line, 168 px wide
+#: UI/TEXT.STR:CHAPTERNAME.TXT:10
+msgctxt "chapter name"
+msgid "異界の魂"
+msgstr "Soul Beyond"
+
+#. Field: chapter name
+#. Room: 1 line, 168 px wide
+#: UI/TEXT.STR:CHAPTERNAME.TXT:11
+msgctxt "chapter name"
+msgid "憎しみの波紋"
+msgstr "Ripples of Hate"
+
+#. Field: chapter name
+#. Room: 1 line, 168 px wide
+#: UI/TEXT.STR:CHAPTERNAME.TXT:12
+msgctxt "chapter name"
+msgid "森の聖女"
+msgstr "Forest Saint"
+
+#. Field: chapter name
+#. Room: 1 line, 168 px wide
+#: UI/TEXT.STR:CHAPTERNAME.TXT:13
+msgctxt "chapter name"
+msgid "禁呪"
+msgstr "Forbidden Spell"
+
+#. Field: chapter name
+#. Room: 1 line, 168 px wide
+#: UI/TEXT.STR:CHAPTERNAME.TXT:14
+msgctxt "chapter name"
+msgid "闘神ウェイブ"
+msgstr "War God Wave"
+
+#. Field: chapter name
+#. Room: 1 line, 168 px wide
+#: UI/TEXT.STR:CHAPTERNAME.TXT:15
+msgctxt "chapter name"
+msgid "人間の平和"
+msgstr "Human Peace"
+
+#. Field: chapter name
+#. Room: 1 line, 168 px wide
+#: UI/TEXT.STR:CHAPTERNAME.TXT:16
+msgctxt "chapter name"
+msgid "聖神コリーア"
+msgstr "Holy God Coria"
+
+#. Field: chapter name
+#. Room: 1 line, 168 px wide
+#: UI/TEXT.STR:CHAPTERNAME.TXT:17
+msgctxt "chapter name"
+msgid "未来の力"
+msgstr "Future's Power"
+
+#. Field: chapter name
+#. Room: 1 line, 168 px wide
+#: UI/TEXT.STR:CHAPTERNAME.TXT:18
+msgctxt "chapter name"
+msgid "離別"
+msgstr "Parting"
+
+#. Field: chapter name
+#. Room: 1 line, 168 px wide
+#: UI/TEXT.STR:CHAPTERNAME.TXT:19
+msgctxt "chapter name"
+msgid "狂気の戦士"
+msgstr "Mad Warrior"
+
+#. Field: chapter name
+#. Room: 1 line, 168 px wide
+#: UI/TEXT.STR:CHAPTERNAME.TXT:20
+msgctxt "chapter name"
+msgid "呪竜ゴルベリアス"
+msgstr "Golbelius"
+
+#. Field: chapter name
+#. Room: 1 line, 168 px wide
+#: UI/TEXT.STR:CHAPTERNAME.TXT:21
+msgctxt "chapter name"
+msgid "兄との決着"
+msgstr "Brother's End"
+
+#. Field: chapter name
+#. Room: 1 line, 168 px wide
+#: UI/TEXT.STR:CHAPTERNAME.TXT:22
+msgctxt "chapter name"
+msgid "戦友の想い"
+msgstr "Comrades' Will"
+
+#. Field: chapter name
+#. Room: 1 line, 168 px wide
+#: UI/TEXT.STR:CHAPTERNAME.TXT:23
+msgctxt "chapter name"
+msgid "欲望の王"
+msgstr "King of Greed"
+
+#. Field: chapter name
+#. Room: 1 line, 168 px wide
+#: UI/TEXT.STR:CHAPTERNAME.TXT:24
+msgctxt "chapter name"
+msgid "死霊の間"
+msgstr "Undead"
+
+#. Field: chapter name
+#. Room: 1 line, 168 px wide
+#: UI/TEXT.STR:CHAPTERNAME.TXT:25
+msgctxt "chapter name"
+msgid "盗賊の間"
+msgstr "Thieves"
+
+#. Field: chapter name
+#. Room: 1 line, 168 px wide
+#: UI/TEXT.STR:CHAPTERNAME.TXT:26
+msgctxt "chapter name"
+msgid "魔族の間"
+msgstr "Demons"
+
+#. Field: chapter name
+#. Room: 1 line, 168 px wide
+#: UI/TEXT.STR:CHAPTERNAME.TXT:27
+msgctxt "chapter name"
+msgid "騎士の間"
+msgstr "Knights"
+
+#. Field: chapter name
+#. Room: 1 line, 168 px wide
+#: UI/TEXT.STR:CHAPTERNAME.TXT:28
+msgctxt "chapter name"
+msgid "深緑の間"
+msgstr "Verdant"
+
+#. Field: chapter name
+#. Room: 1 line, 168 px wide
+#: UI/TEXT.STR:CHAPTERNAME.TXT:29
+msgctxt "chapter name"
+msgid "極東の間"
+msgstr "Far East"
+
+#. Field: chapter name
+#. Room: 1 line, 168 px wide
+#: UI/TEXT.STR:CHAPTERNAME.TXT:30
+msgctxt "chapter name"
+msgid "戦士の間"
+msgstr "Warriors"
+
+#. Field: chapter name
+#. Room: 1 line, 168 px wide
+#: UI/TEXT.STR:CHAPTERNAME.TXT:31
+msgctxt "chapter name"
+msgid "銀翼の間"
+msgstr "Skywing"
+
+#. Field: chapter name
+#. Room: 1 line, 168 px wide
+#: UI/TEXT.STR:CHAPTERNAME.TXT:32
+msgctxt "chapter name"
+msgid "狂気の間"
+msgstr "Madness"
+
+#. Field: chapter name
+#. Room: 1 line, 168 px wide
+#: UI/TEXT.STR:CHAPTERNAME.TXT:33
+msgctxt "chapter name"
+msgid "天地の間"
+msgstr "Cosmos"
+
+#. Field: chapter name
+#. Room: 1 line, 168 px wide
+#: UI/TEXT.STR:CHAPTERNAME.TXT:34
+msgctxt "chapter name"
+msgid "異界の門"
+msgstr "Rift Gate"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:1
+msgctxt "movie title"
+msgid "オープニング"
+msgstr "Opening"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:2
+msgctxt "movie title"
+msgid "ネバーランド"
+msgstr "Neverland"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:3
+msgctxt "movie title"
+msgid "導火線"
+msgstr "The Fuse"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:4
+msgctxt "movie title"
+msgid "終わりと始まり"
+msgstr "End and Start"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:5
+msgctxt "movie title"
+msgid "大戦勃発"
+msgstr "War Breaks Out"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:6
+msgctxt "movie title"
+msgid "血の共存"
+msgstr "Bound by Blood"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:7
+msgctxt "movie title"
+msgid "雪降る大地"
+msgstr "Snowy Land"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:8
+msgctxt "movie title"
+msgid "平和の誓い"
+msgstr "Vow of Peace"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:9
+msgctxt "movie title"
+msgid "兄の思惑"
+msgstr "Brother's Plan"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:10
+msgctxt "movie title"
+msgid "異界の魂"
+msgstr "Otherworld Soul"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:11
+msgctxt "movie title"
+msgid "調和と誕生"
+msgstr "Harmony, Birth"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:12
+msgctxt "movie title"
+msgid "寂しさの共鳴"
+msgstr "Lonely Echo"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:13
+msgctxt "movie title"
+msgid "安らかな眠り"
+msgstr "Peaceful Sleep"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:14
+msgctxt "movie title"
+msgid "ＶＥＲ．フォース２"
+msgstr "Ver. Force 2"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:15
+msgctxt "movie title"
+msgid "更なる紛争"
+msgstr "More Conflict"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:16
+msgctxt "movie title"
+msgid "五勇者"
+msgstr "Five Heroes"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:17
+msgctxt "movie title"
+msgid "結末へ"
+msgstr "To the End"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:18
+msgctxt "movie title"
+msgid "変えられる未来"
+msgstr "Future Changed"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:19
+msgctxt "movie title"
+msgid "エンディング"
+msgstr "Ending"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:20
+msgctxt "movie title"
+msgid "ＶＥＲ．愛しき邪悪"
+msgstr "Ver. Dear Evil"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:21
+msgctxt "movie title"
+msgid "思わぬ代償"
+msgstr "Unseen Price"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:22
+msgctxt "movie title"
+msgid "二つの希望"
+msgstr "Two Hopes"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:23
+msgctxt "movie title"
+msgid "対峙"
+msgstr "Standoff"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:24
+msgctxt "movie title"
+msgid "回帰・決着"
+msgstr "Return, Finale"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:25
+msgctxt "movie title"
+msgid "歴史の道標"
+msgstr "History's Path"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:26
+msgctxt "movie title"
+msgid "忠義と友情"
+msgstr "Loyalty, Bonds"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:27
+msgctxt "movie title"
+msgid "二つの終焉"
+msgstr "Two Endings"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:28
+msgctxt "movie title"
+msgid "後の歴史へ…"
+msgstr "Into History..."
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:29
+#: UI/TEXT.STR:MOVIE.ADF:30
+msgctxt "movie title"
+msgid "魔界粧・轟炎"
+msgstr "Demon Blaze"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:31
+msgctxt "movie title"
+msgid "月組忍法光陰脚"
+msgstr "Moon Ninja Kick"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:32
+msgctxt "movie title"
+msgid "烈剛斬旋回撃"
+msgstr "Whirl Slash"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:33
+msgctxt "movie title"
+msgid "血液凝固彈"
+msgstr "Blood Bullet"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:34
+msgctxt "movie title"
+msgid "皇竜轟雷掌"
+msgstr "Dragon Thunder"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:35
+msgctxt "movie title"
+msgid "裏奥義・阿修羅陣"
+msgstr "Asura Array"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:36
+msgctxt "movie title"
+msgid "通過の儀式"
+msgstr "Rite of Passage"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:37
+msgctxt "movie title"
+msgid "ファン・バイユ"
+msgstr "Fan Bayou"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:38
+msgctxt "movie title"
+msgid "ヤクトダガー"
+msgstr "Jagd Dagger"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:39
+msgctxt "movie title"
+msgid "女神降臨"
+msgstr "Divine Descent"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:40
+msgctxt "movie title"
+msgid "D・P・マッスル"
+msgstr "D.P. Muscle"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:41
+msgctxt "movie title"
+msgid "エンジェルボイス"
+msgstr "Angel Voice"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:42
+msgctxt "movie title"
+msgid "白の閃光"
+msgstr "White Flash"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:43
+msgctxt "movie title"
+msgid "Ｇ・ブレイド"
+msgstr "G. Blade"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:44
+msgctxt "movie title"
+msgid "Ｈ・メテオール"
+msgstr "H. Meteor"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:45
+msgctxt "movie title"
+msgid "聖剣ラングート"
+msgstr "Holy Langoot"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:46
+msgctxt "movie title"
+msgid "ソニックブレイブ"
+msgstr "Sonic Brave"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:47
+msgctxt "movie title"
+msgid "Ｇ・シュトローム"
+msgstr "G. Strom"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:48
+msgctxt "movie title"
+msgid "真魔界粧・黒霊陣"
+msgstr "Dark Spirit"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:49
+msgctxt "movie title"
+msgid "黒煙障壁"
+msgstr "Smoke Wall"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:50
+msgctxt "movie title"
+msgid "Ｔ・ウィップ"
+msgstr "T. Whip"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:51
+msgctxt "movie title"
+msgid "天魔異界門"
+msgstr "Otherworld Gate"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:52
+msgctxt "movie title"
+msgid "天魔最終"
+msgstr "Final Demon"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:53
+msgctxt "movie title"
+msgid "Ｆワールウインド"
+msgstr "F. Whirlwind"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:54
+msgctxt "movie title"
+msgid "淨化之光"
+msgstr "Purifying Light"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:55
+msgctxt "movie title"
+msgid "魔剣Ｒ・Ｓ・Ｖ"
+msgstr "Sword R.S.V"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:56
+msgctxt "movie title"
+msgid "爆炎弾"
+msgstr "Blast Shell"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:57
+msgctxt "movie title"
+msgid "欲望の渦"
+msgstr "Greed Vortex"
+
+#. Field: movie title
+#. Room: 1 line, 189 px wide
+#: UI/TEXT.STR:MOVIE.ADF:58
+msgctxt "movie title"
+msgid "最後の光"
+msgstr "Last Light"
+
+#. Field: button
+#. Room: 1 line, 63 px wide
+#: UI/TEXT.STR:MSGBOX.MSB:3
+#: UI/TEXT.STR:MSGBOX.MSB:9
+#: UI/TEXT.STR:MSGBOX.MSB:15
+#: UI/TEXT.STR:MSGBOX.MSB:21
+#: UI/TEXT.STR:MSGBOX.MSB:27
+#: UI/TEXT.STR:MSGBOX.MSB:33
+#: UI/TEXT.STR:MSGBOX.MSB:39
+#: UI/TEXT.STR:MSGBOX.MSB:45
+#: UI/TEXT.STR:MSGBOX.MSB:51
+#: UI/TEXT.STR:MSGBOX.MSB:57
+#: UI/TEXT.STR:MSGBOX.MSB:63
+#: UI/TEXT.STR:MSGBOX.MSB:69
+#: UI/TEXT.STR:MSGBOX.MSB:75
+#: UI/TEXT.STR:MSGBOX.MSB:81
+#: UI/TEXT.STR:MSGBOX.MSB:87
+#: UI/TEXT.STR:MSGBOX.MSB:93
+#: UI/TEXT.STR:MSGBOX.MSB:99
+#: UI/TEXT.STR:MSGBOX.MSB:105
+#: UI/TEXT.STR:MSGBOX.MSB:111
+#: UI/TEXT.STR:MSGBOX.MSB:117
+#: UI/TEXT.STR:MSGBOX.MSB:123
+#: UI/TEXT.STR:MSGBOX.MSB:129
+#: UI/TEXT.STR:MSGBOX.MSB:135
+#: UI/TEXT.STR:MSGBOX.MSB:141
+#: UI/TEXT.STR:MSGBOX.MSB:147
+#: UI/TEXT.STR:MSGBOX.MSB:153
+msgctxt "button"
+msgid "はい"
+msgstr "Yes"
+
+#. Field: button
+#. Room: 1 line, 63 px wide
+#: UI/TEXT.STR:MSGBOX.MSB:4
+#: UI/TEXT.STR:MSGBOX.MSB:10
+#: UI/TEXT.STR:MSGBOX.MSB:16
+#: UI/TEXT.STR:MSGBOX.MSB:22
+#: UI/TEXT.STR:MSGBOX.MSB:28
+#: UI/TEXT.STR:MSGBOX.MSB:34
+#: UI/TEXT.STR:MSGBOX.MSB:40
+#: UI/TEXT.STR:MSGBOX.MSB:46
+#: UI/TEXT.STR:MSGBOX.MSB:52
+#: UI/TEXT.STR:MSGBOX.MSB:58
+#: UI/TEXT.STR:MSGBOX.MSB:64
+#: UI/TEXT.STR:MSGBOX.MSB:70
+#: UI/TEXT.STR:MSGBOX.MSB:76
+#: UI/TEXT.STR:MSGBOX.MSB:82
+#: UI/TEXT.STR:MSGBOX.MSB:88
+#: UI/TEXT.STR:MSGBOX.MSB:94
+#: UI/TEXT.STR:MSGBOX.MSB:100
+#: UI/TEXT.STR:MSGBOX.MSB:106
+#: UI/TEXT.STR:MSGBOX.MSB:112
+#: UI/TEXT.STR:MSGBOX.MSB:118
+#: UI/TEXT.STR:MSGBOX.MSB:124
+#: UI/TEXT.STR:MSGBOX.MSB:130
+#: UI/TEXT.STR:MSGBOX.MSB:136
+#: UI/TEXT.STR:MSGBOX.MSB:142
+#: UI/TEXT.STR:MSGBOX.MSB:148
+#: UI/TEXT.STR:MSGBOX.MSB:154
+msgctxt "button"
+msgid "いいえ"
+msgstr "No"
+
+#. Field: message box
+#. Room: 5 lines, 412 px wide
+#: UI/TEXT.STR:MSGBOX.MSB:6
+msgctxt "message box"
+msgid "シナリオを進めますか？"
+msgstr "Continue the story?"
+
+#. Field: message box
+#. Room: 5 lines, 412 px wide
+#: UI/TEXT.STR:MSGBOX.MSB:12
+msgctxt "message box"
+msgid "これでよろしいですか？"
+msgstr "Is this all right?"
+
+#. Field: message box
+#. Room: 5 lines, 412 px wide
+#: UI/TEXT.STR:MSGBOX.MSB:18
+msgctxt "message box"
+msgid "持ち金か足りないです"
+msgstr "Not enough money."
+
+#. Field: message box
+#. Room: 5 lines, 412 px wide
+#: UI/TEXT.STR:MSGBOX.MSB:24
+msgctxt "message box"
+msgid "ありがとうございます"
+msgstr "Thank you!"
+
+#. Field: message box
+#. Room: 5 lines, 412 px wide
+#: UI/TEXT.STR:MSGBOX.MSB:30
+msgctxt "message box"
+msgid "戦場に行きますか？"
+msgstr "Go to the battlefield?"
+
+#. Field: message box
+#. Room: 5 lines, 412 px wide
+#: UI/TEXT.STR:MSGBOX.MSB:36
+msgctxt "message box"
+msgid "名前は"
+msgstr "Name:"
+
+#. Field: message box
+#. Room: 5 lines, 412 px wide
+#: UI/TEXT.STR:MSGBOX.MSB:42
+msgctxt "message box"
+msgid "スペクトラルタワーを探索しますか？"
+msgstr "Explore the Spectral Tower?"
+
+#. Field: message box
+#. Room: 5 lines, 412 px wide
+#: UI/TEXT.STR:MSGBOX.MSB:48
+msgctxt "message box"
+msgid "探索を放棄して、一旦帰還しますか？"
+msgstr "Abandon the exploration and return?"
+
+#. Field: message box
+#. Room: 5 lines, 412 px wide
+#: UI/TEXT.STR:MSGBOX.MSB:54
+msgctxt "message box"
+msgid "セーブを続けますか？"
+msgstr "Continue saving?"
+
+#. Field: message box
+#. Room: 5 lines, 412 px wide
+#: UI/TEXT.STR:MSGBOX.MSB:60
+msgctxt "message box"
+msgid ""
+"メモリーカード（PS2）が\n"
+"初期化されていません。初期化して宜しいですか？"
+msgstr ""
+"The memory card (PS2) is not\n"
+"formatted. Format it now?"
+
+#. Field: message box
+#. Room: 5 lines, 412 px wide
+#: UI/TEXT.STR:MSGBOX.MSB:66
+msgctxt "message box"
+msgid "上書きしますか？"
+msgstr "Overwrite?"
+
+#. Field: message box
+#. Room: 5 lines, 412 px wide
+#: UI/TEXT.STR:MSGBOX.MSB:72
+#: UI/TEXT.STR:MSGBOX.MSB:156
+msgctxt "message box"
+msgid "セーブしますか？"
+msgstr "Save?"
+
+#. Field: message box
+#. Room: 5 lines, 412 px wide
+#: UI/TEXT.STR:MSGBOX.MSB:78
+msgctxt "message box"
+msgid "ロードを続けますか？"
+msgstr "Continue loading?"
+
+#. Field: message box
+#. Room: 5 lines, 412 px wide
+#: UI/TEXT.STR:MSGBOX.MSB:84
+msgctxt "message box"
+msgid "ロードしますか？"
+msgstr "Load?"
+
+#. Field: message box
+#. Room: 5 lines, 412 px wide
+#: UI/TEXT.STR:MSGBOX.MSB:90
+msgctxt "message box"
+msgid ""
+"ポイント\n"
+"アップしました！"
+msgstr " pts. up!"
+
+#. Field: message box
+#. Room: 5 lines, 412 px wide
+#: UI/TEXT.STR:MSGBOX.MSB:96
+msgctxt "message box"
+msgid "ポイント入手しました！"
+msgstr "!"
+
+#. Field: message box
+#. Room: 5 lines, 412 px wide
+#: UI/TEXT.STR:MSGBOX.MSB:102
+msgctxt "message box"
+msgid "を入手しました！"
+msgstr "!"
+
+#. Field: message box
+#. Room: 5 lines, 412 px wide
+#: UI/TEXT.STR:MSGBOX.MSB:108
+msgctxt "message box"
+msgid ""
+"セーブデータがありません。\n"
+"セーブデータを新規作成しますか？"
+msgstr ""
+"There is no save data.\n"
+"Create new save data?"
+
+#. Field: message box
+#. Room: 5 lines, 412 px wide
+#: UI/TEXT.STR:MSGBOX.MSB:114
+msgctxt "message box"
+msgid ""
+"ポイントの振り分けを終了して\n"
+"よろしいですか？"
+msgstr "Finish assigning points?"
+
+#. Field: message box
+#. Room: 5 lines, 412 px wide
+#: UI/TEXT.STR:MSGBOX.MSB:120
+msgctxt "message box"
+msgid ""
+"このままではゲームの内容を失いますが、\n"
+"よろしいですか？"
+msgstr ""
+"Your game progress will be lost.\n"
+"Is that all right?"
+
+#. Field: message box
+#. Room: 5 lines, 412 px wide
+#: UI/TEXT.STR:MSGBOX.MSB:126
+msgctxt "message box"
+msgid "所持アイテムと軍資金が引き継がれました"
+msgstr "Items and funds were carried over."
+
+#. Field: message box
+#. Room: 5 lines, 412 px wide
+#: UI/TEXT.STR:MSGBOX.MSB:132
+msgctxt "message box"
+msgid "出撃キャラクターの制限が解除されました"
+msgstr ""
+"The limit on deployed\n"
+"characters is lifted."
+
+#. Field: message box
+#. Room: 5 lines, 412 px wide
+#: UI/TEXT.STR:MSGBOX.MSB:138
+msgctxt "message box"
+msgid ""
+"「スペクトラルタワー」\n"
+"51階以上への挑戦が可能になりました。"
+msgstr ""
+"The Spectral Tower's floors\n"
+"51 and above are now open."
+
+#. Field: message box
+#. Room: 5 lines, 412 px wide
+#: UI/TEXT.STR:MSGBOX.MSB:144
+msgctxt "message box"
+msgid "新たな魔魂を入手しました"
+msgstr "Obtained a new Demon Soul."
+
+#. Field: message box
+#. Room: 5 lines, 412 px wide
+#: UI/TEXT.STR:MSGBOX.MSB:150
+msgctxt "message box"
+msgid ""
+"このままゲームを\n"
+"開始してよろしいですか？"
+msgstr ""
+"Start the game\n"
+"with these settings?"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:2
+msgctxt "ui word"
+msgid "所持"
+msgstr "Has"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:3
+msgctxt "ui word"
+msgid "装備"
+msgstr "Eq."
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:4
+msgctxt "ui word"
+msgid "はずす"
+msgstr "Remove"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:5
+msgctxt "ui word"
+msgid "名前"
+msgstr "Name"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:6
+msgctxt "ui word"
+msgid "かな"
+msgstr "Hira"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:7
+msgctxt "ui word"
+msgid "カナ"
+msgstr "Kata"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:8
+msgctxt "ui word"
+msgid "英数"
+msgstr "ABC"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:12
+msgctxt "ui word"
+msgid "入力"
+msgstr "Enter"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:13
+msgctxt "ui word"
+msgid "消除"
+msgstr "Delete"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:14
+msgctxt "ui word"
+msgid "決定"
+msgstr "OK"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:15
+msgctxt "ui word"
+msgid "キャンセル"
+msgstr "Cancel"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:16
+msgctxt "ui word"
+msgid "カーソル移動"
+msgstr "Move"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:17
+msgctxt "ui word"
+msgid "でよろしいですか？"
+msgstr "Is this OK?"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:18
+msgctxt "ui word"
+msgid ""
+"MEMORY　CARD差込口1の\n"
+"メモリーカード（PS2）をチェック中\n"
+"です。メモリーカード（PS2）及び\n"
+"コントローラの抜き差しを行わないで\n"
+"下さい。又、電源を切る、\n"
+"ディスクトレイを開ける等の行為を\n"
+"行わないで下さい。"
+msgstr ""
+"Checking the memory card (PS2)\n"
+"in MEMORY CARD slot 1.\n"
+"Do not remove or insert the\n"
+"memory card (PS2) or controller,\n"
+"turn off the power, or open\n"
+"the disc tray."
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:19
+msgctxt "ui word"
+msgid ""
+"メモリーカード（PS2）が\n"
+"MEMORY　CARD差込口1に接続されていません。"
+msgstr ""
+"No memory card (PS2) is inserted\n"
+"in MEMORY CARD slot 1."
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:20
+msgctxt "ui word"
+msgid ""
+"初期化中です。\n"
+"メモリーカード（PS2）\n"
+"及びコントローラの抜き差しを行わないで\n"
+"下さい。又、電源を切る、\n"
+"ディスクトレイを開ける等の行為を\n"
+"行わないで下さい。"
+msgstr ""
+"Formatting...\n"
+"Do not remove or insert the\n"
+"memory card (PS2) or controller,\n"
+"turn off the power, or open\n"
+"the disc tray."
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:21
+msgctxt "ui word"
+msgid "初期化に成功しました。"
+msgstr "Format complete."
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:22
+msgctxt "ui word"
+msgid "初期化に失敗しました。"
+msgstr "Format failed."
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:23
+msgctxt "ui word"
+msgid ""
+"メモリーカード（PS2）に空き容量が\n"
+"不足しています。\n"
+"このゲームのデータをセーブするには\n"
+"116KB以上の空き容量が必要です。"
+msgstr ""
+"The memory card (PS2) does not\n"
+"have enough free space.\n"
+"Saving this game needs\n"
+"at least 116KB free."
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:24
+msgctxt "ui word"
+msgid ""
+"セーブ中です。\n"
+"メモリーカード（PS2）\n"
+"及びコントローラの抜き差しを行わないで\n"
+"下さい。又、電源を切る、\n"
+"ディスクトレイを開ける等の行為を\n"
+"行わないで下さい。"
+msgstr ""
+"Saving...\n"
+"Do not remove or insert the\n"
+"memory card (PS2) or controller,\n"
+"turn off the power, or open\n"
+"the disc tray."
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:25
+msgctxt "ui word"
+msgid "セーブしました。"
+msgstr "Save complete."
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:26
+msgctxt "ui word"
+msgid "セーブに失敗しました。"
+msgstr "Save failed."
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:27
+msgctxt "ui word"
+msgid ""
+"セーブデータがないので、\n"
+"ロードできません。"
+msgstr ""
+"There is no save data,\n"
+"so nothing can be loaded."
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:28
+msgctxt "ui word"
+msgid ""
+"ロード中です。\n"
+"メモリーカード（PS2）\n"
+"及びコントローラの抜き差しを行わないで\n"
+"下さい。又、電源を切る、\n"
+"ディスクトレイを開ける等の行為を\n"
+"行わないで下さい。"
+msgstr ""
+"Loading...\n"
+"Do not remove or insert the\n"
+"memory card (PS2) or controller,\n"
+"turn off the power, or open\n"
+"the disc tray."
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:29
+msgctxt "ui word"
+msgid "ロードしました。"
+msgstr "Load complete."
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:30
+msgctxt "ui word"
+msgid "ロードに失敗しました。"
+msgstr "Load failed."
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:31
+msgctxt "ui word"
+msgid "章"
+msgstr " Ch."
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:32
+msgctxt "ui word"
+msgid "序章"
+msgstr "Prologue"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:33
+msgctxt "ui word"
+msgid "メイン"
+msgstr "Main"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:34
+msgctxt "ui word"
+msgid "ステージ"
+msgstr "Stage"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:35
+msgctxt "ui word"
+msgid "塔"
+msgstr "Tower"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:36
+msgctxt "ui word"
+msgid "階"
+msgstr "F"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:37
+msgctxt "ui word"
+msgid "異次元"
+msgstr "Other Realm"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:38
+msgctxt "ui word"
+msgid "ゲームクリア"
+msgstr "Game Clear"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:39
+msgctxt "ui word"
+msgid "回目"
+msgstr "x"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:41
+msgctxt "ui word"
+msgid "の"
+msgstr "'s"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:42
+msgctxt "ui word"
+msgid "が"
+msgstr "+"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:43
+msgctxt "ui word"
+msgid "経験値を"
+msgstr "EXP +"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:44
+msgctxt "ui word"
+msgid "軍資金"
+msgstr "Funds +"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:45
+msgctxt "ui word"
+msgid "全員"
+msgstr "Everyone"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:46
+msgctxt "ui word"
+msgid "全能力"
+msgstr " stats "
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:47
+msgctxt "ui word"
+msgid "外す"
+msgstr "Remove"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:48
+msgctxt "ui word"
+msgid "詳細"
+msgstr "Details"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:49
+msgctxt "ui word"
+msgid "戦場へ"
+msgstr "To Battle"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:50
+msgctxt "ui word"
+msgid "プロフィール"
+msgstr "Profile"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:51
+msgctxt "ui word"
+msgid "敵の全滅"
+msgstr "Defeat all enemies"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:52
+msgctxt "ui word"
+msgid "の撃破"
+msgstr "defeated"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:53
+msgctxt "ui word"
+msgid "を越える、または"
+msgstr " passes, or"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:54
+msgctxt "ui word"
+msgid "すべての味方の撤退"
+msgstr "All allies retreat"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:55
+msgctxt "ui word"
+msgid "属性：火"
+msgstr "Fire"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:56
+msgctxt "ui word"
+msgid "属性：水"
+msgstr "Water"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:57
+msgctxt "ui word"
+msgid "属性：氷"
+msgstr "Ice"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:58
+msgctxt "ui word"
+msgid "属性：風"
+msgstr "Wind"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:59
+msgctxt "ui word"
+msgid "属性：雷"
+msgstr "Thunder"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:60
+msgctxt "ui word"
+msgid "属性：土"
+msgstr "Earth"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:61
+msgctxt "ui word"
+msgid "属性：闇"
+msgstr "Dark"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:62
+msgctxt "ui word"
+msgid "属性：光"
+msgstr "Light"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:63
+msgctxt "ui word"
+msgid "属性：無"
+msgstr "Neutral"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:64
+msgctxt "ui word"
+msgid "属性：癒"
+msgstr "Healing"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:65
+msgctxt "ui word"
+msgid "必要士気："
+msgstr "Needs:"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:66
+msgctxt "ui word"
+msgid "士気消費："
+msgstr "Cost:"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:67
+msgctxt "ui word"
+msgid "毒"
+msgstr "Poison"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:68
+msgctxt "ui word"
+msgid "暗闇"
+msgstr "Blind"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:69
+msgctxt "ui word"
+msgid "過重"
+msgstr "Heavy"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:70
+msgctxt "ui word"
+msgid "封印"
+msgstr "Seal"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:71
+msgctxt "ui word"
+msgid "アップレベル選択"
+msgstr "Choose Level Up"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:72
+msgctxt "ui word"
+msgid "減少/増加"
+msgstr "Lower/Raise"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:73
+msgctxt "ui word"
+msgid "能力選択"
+msgstr "Choose Stat"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:74
+msgctxt "ui word"
+msgid "士気"
+msgstr "Morale"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:75
+msgctxt "ui word"
+msgid "戻る/キャンセル"
+msgstr "Back/Cancel"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:76
+msgctxt "ui word"
+msgid "武将選択"
+msgstr "Select"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:77
+msgctxt "ui word"
+msgid "購入"
+msgstr "Buy"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:78
+msgctxt "ui word"
+msgid "売却"
+msgstr "Sell"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:79
+msgctxt "ui word"
+msgid "武器鍛造"
+msgstr "Forge"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:80
+msgctxt "ui word"
+msgid "必殺技"
+msgstr "Special "
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:81
+msgctxt "ui word"
+msgid "スキル"
+msgstr "Skill "
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:82
+msgctxt "ui word"
+msgid "を習得しました"
+msgstr " learned!"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:83
+msgctxt "ui word"
+msgid "名称"
+msgstr "Name"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:84
+msgctxt "ui word"
+msgid "発動条件"
+msgstr "Trigger"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:85
+msgctxt "ui word"
+msgid "効果"
+msgstr "Effect"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:86
+msgctxt "ui word"
+msgid "閉じる"
+msgstr "Close"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:87
+msgctxt "ui word"
+msgid "筋力"
+msgstr " STR "
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:88
+msgctxt "ui word"
+msgid "耐久"
+msgstr " VIT "
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:89
+msgctxt "ui word"
+msgid "速度"
+msgstr " SPD "
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:90
+msgctxt "ui word"
+msgid "知力"
+msgstr " INT "
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:91
+msgctxt "ui word"
+msgid "運気"
+msgstr " LUK "
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:92
+msgctxt "ui word"
+msgid ""
+"これが今回の強化提案です。\n"
+"3つの中から１つ選び、\n"
+"決定して下さい。"
+msgstr ""
+"Here are this round's proposals.\n"
+"Pick one of the three."
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:93
+msgctxt "ui word"
+msgid ""
+"何もせずに終わりにします。\n"
+"いいですか？"
+msgstr ""
+"We'll end without doing anything.\n"
+"Is that OK?"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:94
+msgctxt "ui word"
+msgid ""
+"じゃあ、この案を実行します。\n"
+"コストは軍資金"
+msgstr ""
+"Then we'll carry out this plan.\n"
+"Cost in funds:"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:95
+msgctxt "ui word"
+msgid "です。"
+msgstr "."
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:96
+msgctxt "ui word"
+msgid ""
+"こちらが今回の強化提案と\n"
+"なっております。\n"
+"3つの中から１つお選び下さい。"
+msgstr ""
+"These are this round's proposals.\n"
+"Please choose one of the three."
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:97
+msgctxt "ui word"
+msgid ""
+"こちらが今回の強化提案です。\n"
+"3つの中から１つ選び、\n"
+"決定して下さい。"
+msgstr ""
+"Here are this round's proposals.\n"
+"Please pick one of the three."
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:98
+msgctxt "ui word"
+msgid ""
+"何も採用せずにこの件は終了致します。\n"
+"それでよろしいでしょうか？"
+msgstr ""
+"We will close this matter\n"
+"without adopting any plan.\n"
+"Is that acceptable?"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:99
+msgctxt "ui word"
+msgid ""
+"では、この案を実行いたします。\n"
+"コストは軍資金"
+msgstr ""
+"Then we shall carry out this plan.\n"
+"Cost in funds:"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:100
+msgctxt "ui word"
+msgid "はい"
+msgstr "Yes"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:101
+msgctxt "ui word"
+msgid "いいえ"
+msgstr "No"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:102
+msgctxt "ui word"
+msgid "威圧"
+msgstr "Intimidate"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:103
+msgctxt "ui word"
+msgid "弱"
+msgstr "Low"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:104
+msgctxt "ui word"
+msgid "中"
+msgstr "Mid"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:105
+msgctxt "ui word"
+msgid "強"
+msgstr "High"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:106
+msgctxt "ui word"
+msgid "勝敗条件"
+msgstr "Win/Lose Conditions"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:107
+msgctxt "ui word"
+msgid "中断"
+msgstr "Suspend"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:108
+msgctxt "ui word"
+msgid "オプション"
+msgstr "Options"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:109
+msgctxt "ui word"
+msgid "ムービー"
+msgstr "Movies"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:110
+msgctxt "ui word"
+msgid ""
+"ネバーランド大陸の\n"
+"中央にそびえ立つ\n"
+"スペクトラルタワー\n"
+"登頂者には新たな\n"
+"世界が開かれるという"
+msgstr ""
+"The Spectral Tower\n"
+"rises at the heart\n"
+"of Neverland. They\n"
+"say a new world\n"
+"awaits at its top."
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:111
+msgctxt "ui word"
+msgid "戻る"
+msgstr "Back"
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:112
+msgctxt "ui word"
+msgid ""
+"メモリーカード（PS2）が\n"
+"MEMORY　CARD差込口1に接続されていません。\n"
+"このゲームのデータをセーブするには\n"
+"116KB以上の空き容量が必要です。"
+msgstr ""
+"No memory card (PS2) is inserted\n"
+"in MEMORY CARD slot 1.\n"
+"Saving this game needs\n"
+"at least 116KB free."
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:113
+msgctxt "ui word"
+msgid ""
+"MEMORY　CARD差込口1に\n"
+"接続されている\n"
+"メモリーカード（PS2）の空き容量が\n"
+"不足しています。\n"
+"このゲームのデータをセーブするには\n"
+"116KB以上の空き容量が必要です。"
+msgstr ""
+"The memory card (PS2) in\n"
+"MEMORY CARD slot 1 does not\n"
+"have enough free space.\n"
+"Saving this game needs\n"
+"at least 116KB free."
+
+#. Field: ui word
+#. Room: 7 lines, 497 px wide
+#: UI/TEXT.STR:UIWORD.TXT:114
+msgctxt "ui word"
+msgid ""
+"MEMORY　CARD差込口1に\n"
+"接続されている\n"
+"メモリーカード（PS2）の空き容量が\n"
+"ありません。\n"
+"このゲームのデータをセーブするには\n"
+"116KB以上の空き容量が必要です。"
+msgstr ""
+"The memory card (PS2) in\n"
+"MEMORY CARD slot 1 has\n"
+"no free space.\n"
+"Saving this game needs\n"
+"at least 116KB free."
+
+#. Field: training plan
+#. Room: 2 lines, 366 px wide
+#. Keep every {n}: the game puts a name or stat there.
+#: UI/TEXT.STR:WARRIOR.WPF:5
+msgctxt "training plan"
+msgid ""
+"{1}の訓練を行い、\n"
+"{2}を強化します。"
+msgstr ""
+"{1} will train hard\n"
+"so that{2}goes up."
+
+#. Field: training plan
+#. Room: 2 lines, 366 px wide
+#. Keep every {n}: the game puts a name or stat there.
+#: UI/TEXT.STR:WARRIOR.WPF:10
+msgctxt "training plan"
+msgid ""
+"部隊の訓練を行い、\n"
+"全員の{1}を強化します。"
+msgstr ""
+"The unit will train\n"
+"so everyone's{1}goes up."
+
+#. Field: training plan
+#. Room: 2 lines, 366 px wide
+#. Keep every {n}: the game puts a name or stat there.
+#: UI/TEXT.STR:WARRIOR.WPF:15
+msgctxt "training plan"
+msgid ""
+"{1}の特訓を行い、\n"
+"{2}全ステータスを強化します。"
+msgstr ""
+"{1} will drill hard\n"
+"so that {2}all stats go up."
+
+#. Field: training plan
+#. Room: 2 lines, 366 px wide
+#. Keep every {n}: the game puts a name or stat there.
+#: UI/TEXT.STR:WARRIOR.WPF:20
+msgctxt "training plan"
+msgid ""
+"部隊の特訓を行い、\n"
+"{1}全員の全ステータスを強化します。"
+msgstr ""
+"The unit will drill hard\n"
+"so that {1}everyone's stats go up."
+
+#. Field: training plan
+#. Room: 2 lines, 366 px wide
+#: UI/TEXT.STR:WARRIOR.WPF:25
+#: UI/TEXT.STR:WARRIOR.WPF:30
+#: UI/TEXT.STR:WARRIOR.WPF:35
+#: UI/TEXT.STR:WARRIOR.WPF:40
+msgctxt "training plan"
+msgid ""
+"都市の貿易を強化し、\n"
+"軍資金を増やします。"
+msgstr ""
+"Boost the city's trade\n"
+"to increase funds."
+
+#. Field: training plan
+#. Room: 2 lines, 366 px wide
+#: UI/TEXT.STR:WARRIOR.WPF:45
+#: UI/TEXT.STR:WARRIOR.WPF:50
+#: UI/TEXT.STR:WARRIOR.WPF:55
+#: UI/TEXT.STR:WARRIOR.WPF:60
+#: UI/TEXT.STR:WARRIOR.WPF:65
+msgctxt "training plan"
+msgid ""
+"部隊で模擬戦を行い、\n"
+"経験値を得ます。"
+msgstr ""
+"Hold mock battles\n"
+"to gain EXP."
+
+#. Field: decision question
+#. Room: 4 lines, 390 px wide
+#: UI/HIRODEC.STR:2300100.HDF:2
+msgctxt "decision question"
+msgid ""
+"ゴブリンの王は燃えちまったが、\n"
+"女王の方がまだ残ってるぜ。\n"
+"どうする？姫さん。"
+msgstr ""
+"The Goblin King got torched,\n"
+"but his Queen's still around.\n"
+"What'll it be, Princess?"
+
+#. Field: decision choice
+#. Room: 2 lines, 526 px wide
+#: UI/HIRODEC.STR:2300100.HDF:3
+msgctxt "decision choice"
+msgid ""
+"ゴブリンの女王を叩き、\n"
+"バルハラ地方を制圧する"
+msgstr ""
+"Strike the Goblin Queen\n"
+"and take the Valhalla region"
+
+#. Field: decision choice
+#. Room: 2 lines, 526 px wide
+#: UI/HIRODEC.STR:2300100.HDF:4
+#: UI/HIRODEC.STR:2300200.HDF:4
+msgctxt "decision choice"
+msgid "兵をまとめてネウガードへ帰還する"
+msgstr "Gather the troops and return to Neugard"
+
+#. Field: decision answer
+#. Room: 4 lines, 390 px wide
+#: UI/HIRODEC.STR:2300100.HDF:7
+msgctxt "decision answer"
+msgid ""
+"わかったぜ。\n"
+"そんじゃ、まぁ派手に行くかっ！"
+msgstr ""
+"Got it.\n"
+"Well then, let's go out with a bang!"
+
+#. Field: decision answer
+#. Room: 4 lines, 390 px wide
+#: UI/HIRODEC.STR:2300100.HDF:8
+msgctxt "decision answer"
+msgid ""
+"やっぱり優しいねぇ～\n"
+"姫さまは"
+msgstr ""
+"You really are\n"
+"soft-hearted, Princess~"
+
+#. Field: decision question
+#. Room: 4 lines, 390 px wide
+#: UI/HIRODEC.STR:2300200.HDF:2
+msgctxt "decision question"
+msgid ""
+"何とか退けたな…\n"
+"しかし、まだリューハインの同盟軍が\n"
+"残ってるぜ…どうする？姫さん。"
+msgstr ""
+"We barely drove them off...\n"
+"But Ryuhain's allies remain...\n"
+"What now, Princess?"
+
+#. Field: decision choice
+#. Room: 2 lines, 526 px wide
+#: UI/HIRODEC.STR:2300200.HDF:3
+msgctxt "decision choice"
+msgid ""
+"同盟軍を叩き、\n"
+"フレッドバーンを完全に制圧する"
+msgstr ""
+"Strike the allied army\n"
+"and take Fredburn completely"
+
+#. Field: decision answer
+#. Room: 4 lines, 390 px wide
+#: UI/HIRODEC.STR:2300200.HDF:7
+msgctxt "decision answer"
+msgid ""
+"トコトンやるってか･･･\n"
+"よしっ！全軍行くぞっ！"
+msgstr ""
+"All the way, huh...\n"
+"Alright! All troops, move out!"
+
+#. Field: decision answer
+#. Room: 4 lines, 390 px wide
+#: UI/HIRODEC.STR:2300200.HDF:8
+msgctxt "decision answer"
+msgid ""
+"大賛成だぜ。\n"
+"早く帰ろうぜ、\n"
+"こんな寒み～ところからな"
+msgstr ""
+"I'm all for it.\n"
+"Let's get out of\n"
+"this freezing place."
+
+#. Field: decision question
+#. Room: 4 lines, 390 px wide
+#: UI/HIRODEC.STR:2300300.HDF:2
+msgctxt "decision question"
+msgid ""
+"おい、奴の様子がおかしいぞ！\n"
+"嫌な予感がするぜ\n"
+"どうするんだ？姫さん。"
+msgstr ""
+"Hey, something's off with him!\n"
+"I've got a bad feeling...\n"
+"What do we do, Princess?"
+
+#. Field: decision choice
+#. Room: 2 lines, 526 px wide
+#: UI/HIRODEC.STR:2300300.HDF:3
+msgctxt "decision choice"
+msgid "ジャドウに止めを刺す"
+msgstr "Finish off Jadow"
+
+#. Field: decision choice
+#. Room: 2 lines, 526 px wide
+#: UI/HIRODEC.STR:2300300.HDF:4
+msgctxt "decision choice"
+msgid "ネウガードへ帰還する"
+msgstr "Return to Neugard"
+
+#. Field: decision answer
+#. Room: 4 lines, 390 px wide
+#: UI/HIRODEC.STR:2300300.HDF:7
+msgctxt "decision answer"
+msgid ""
+"わかった。\n"
+"姫さんがそう望むのなら\n"
+"最後まで付き合うぜ！"
+msgstr ""
+"Got it.\n"
+"If that's your wish, Princess,\n"
+"I'm with you to the end!"
+
+#. Field: decision answer
+#. Room: 4 lines, 390 px wide
+#: UI/HIRODEC.STR:2300300.HDF:8
+msgctxt "decision answer"
+msgid "全軍！負傷者をつれて帰還するぞ！"
+msgstr ""
+"All troops! Bring the wounded,\n"
+"we're heading home!"
+
+#. Field: decision question
+#. Room: 4 lines, 390 px wide
+#: UI/HIRODEC.STR:2300400.HDF:2
+msgctxt "decision question"
+msgid ""
+"まだあの野郎が残ってるぜ\n"
+"どうする？姫さん。"
+msgstr ""
+"That bastard's still standing.\n"
+"What'll it be, Princess?"
+
+#. Field: decision choice
+#. Room: 2 lines, 526 px wide
+#: UI/HIRODEC.STR:2300400.HDF:3
+msgctxt "decision choice"
+msgid "ゲラに止めを刺す"
+msgstr "Finish off Gera"
+
+#. Field: decision choice
+#. Room: 2 lines, 526 px wide
+#: UI/HIRODEC.STR:2300400.HDF:4
+msgctxt "decision choice"
+msgid "放っておく"
+msgstr "Leave him be"
+
+#. Field: decision answer
+#. Room: 4 lines, 390 px wide
+#: UI/HIRODEC.STR:2300400.HDF:7
+msgctxt "decision answer"
+msgid ""
+"大賛成だぜ。\n"
+"あの野郎、生かしちゃおかねえ！"
+msgstr ""
+"I'm all for it.\n"
+"That bastard won't live another day!"
+
+#. Field: decision answer
+#. Room: 4 lines, 390 px wide
+#: UI/HIRODEC.STR:2300400.HDF:8
+msgctxt "decision answer"
+msgid ""
+"わかった\n"
+"姫さんがそう言うなら従うぜ。"
+msgstr ""
+"Alright.\n"
+"If you say so, Princess, I'll follow."

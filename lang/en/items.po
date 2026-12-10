@@ -1,0 +1,3928 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Spectral Force Chronicle\n"
+"Language: en\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: items (Item names and descriptions)\n"
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:1
+msgctxt "item name"
+msgid "ゲート・オブ・へブン"
+msgstr "Gate of Heaven"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:1
+msgctxt "item description"
+msgid ""
+"ヒロの姉、プラーナの主力武器。\n"
+"この鎌で刈り取られた魂は、\n"
+"直接冥界へと送り届けられる。"
+msgstr ""
+"Main weapon of Hiro's sister\n"
+"Prana. Souls it reaps are sent\n"
+"straight to the underworld."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:2
+msgctxt "item name"
+msgid "クナイ"
+msgstr "Kunai"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:2
+msgctxt "item description"
+msgid ""
+"極東のニンジャが使用する\n"
+"手持ちのナイフ。\n"
+"投げて使用することもある。"
+msgstr ""
+"A hand knife used by the ninja\n"
+"of the Far East.\n"
+"It can also be thrown."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:3
+msgctxt "item name"
+msgid "ハンドガン"
+msgstr "Handgun"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:3
+msgctxt "item description"
+msgid ""
+"チクが開発したオリジナル銃。\n"
+"打ち出す弾丸を変える事で\n"
+"様々な効果を持たせることができる。"
+msgstr ""
+"An original gun built by Chiku.\n"
+"Changing the bullets gives it\n"
+"all kinds of effects."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:4
+msgctxt "item name"
+msgid "トゥハンドソード"
+msgstr "Two-Hand Sword"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:4
+msgctxt "item description"
+msgid ""
+"ザキフォン愛用の大刀。\n"
+"その重量から、力ある者しか\n"
+"使用することができない。"
+msgstr ""
+"Zakifon's beloved greatsword.\n"
+"It is so heavy that only the\n"
+"strong can wield it."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:5
+msgctxt "item name"
+msgid "宝刀・昇陽"
+msgstr "Shoyo Blade"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:5
+msgctxt "item description"
+msgid ""
+"ムロマチの名匠「宗方豊前守」が\n"
+"生み出した銘刀。その刃は「地上に斬れぬもの無し」と称されている。"
+msgstr ""
+"A famed blade by a\n"
+"Muromachi master smith. It is\n"
+"said to cut anything on earth."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:6
+msgctxt "item name"
+msgid "長刀ファンバイユ"
+msgstr "Fan Bayou Glaive"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:6
+msgctxt "item description"
+msgid ""
+"ソルティが愛用している長刀。\n"
+"「ファンバイユ」とは彼の国の言葉で\n"
+"「白い太陽＝英雄」を意味している。"
+msgstr ""
+"Salty's beloved glaive. In his\n"
+"homeland, \"Fan Bayou\" means\n"
+"\"white sun\", that is, \"hero\"."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:7
+msgctxt "item name"
+msgid "ナックル"
+msgstr "Knuckles"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:7
+msgctxt "item description"
+msgid ""
+"古来から拳法家たちが使用している\n"
+"グローブ状の武器。拳を守ると同時に\n"
+"攻撃力を高めることが可能。"
+msgstr ""
+"Glove-like weapons used by\n"
+"martial artists of old. They\n"
+"guard the fist and add power."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:8
+msgctxt "item name"
+msgid "カタナ"
+msgstr "Katana"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:8
+msgctxt "item description"
+msgid ""
+"ムロマチ特有の刀剣。\n"
+"片刃で非常に鋭い切れ味を持つ。"
+msgstr ""
+"A sword unique to Muromachi.\n"
+"Single-edged and very sharp."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:9
+msgctxt "item name"
+msgid "クレイモア"
+msgstr "Claymore"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:9
+msgctxt "item description"
+msgid ""
+"大きくがっしりとした、両刃の大剣。\n"
+"破壊力が高く、\n"
+"戦争時に重宝する者も多い。"
+msgstr ""
+"A huge, sturdy double-edged\n"
+"sword. Its great destructive\n"
+"power makes it a favorite in war."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:10
+msgctxt "item name"
+msgid "ウォーハンマー"
+msgstr "War Hammer"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:10
+msgctxt "item description"
+msgid ""
+"戦闘用に作られ、相手の盾ごと\n"
+"破壊できるように開発された、\n"
+"巨大なハンマー。"
+msgstr ""
+"A giant hammer built for battle,\n"
+"made to smash an enemy\n"
+"shield and all."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:11
+msgctxt "item name"
+msgid "金剛杖"
+msgstr "Diamond Staff"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:11
+msgctxt "item description"
+msgid ""
+"ムロマチの僧たちが肉弾戦を想定し\n"
+"作り出した、非常に丈夫な杖。"
+msgstr ""
+"A very tough staff made\n"
+"by Muromachi monks for\n"
+"hand-to-hand fighting."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:12
+msgctxt "item name"
+msgid "ロングソード"
+msgstr "Long Sword"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:12
+msgctxt "item description"
+msgid ""
+"永らく騎士たちに\n"
+"愛用されている長剣。クセがなく\n"
+"初心者にも使いやすい。"
+msgstr ""
+"A long sword favored by knights\n"
+"for ages. Easy to handle,\n"
+"even for beginners."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:13
+msgctxt "item name"
+msgid "バスタードソード"
+msgstr "Bastard Sword"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:13
+msgctxt "item description"
+msgid ""
+"通常の剣より殺傷能力を\n"
+"強化されている剣。切れ味は\n"
+"増したが、あまり丈夫ではない。"
+msgstr ""
+"A sword made deadlier\n"
+"than usual. It cuts better,\n"
+"but it is not very durable."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:14
+msgctxt "item name"
+msgid "ファルシオン"
+msgstr "Falchion"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:14
+msgctxt "item description"
+msgid ""
+"魔力を利用して作られた剣。\n"
+"あまりの切れ味に戦場では\n"
+"恐れられている。"
+msgstr ""
+"A sword made with magic. Its\n"
+"terrible edge is feared\n"
+"on the battlefield."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:15
+msgctxt "item name"
+msgid "バトルアックス"
+msgstr "Battle Axe"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:15
+msgctxt "item description"
+msgid "戦闘用に作られた巨大な斧。\n"
+msgstr "A giant axe made for battle."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:16
+msgctxt "item name"
+msgid "ロッド"
+msgstr "Rod"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:16
+msgctxt "item description"
+msgid ""
+"魔術師なら誰もが手にする杖。\n"
+"精神集中の助けになる。"
+msgstr ""
+"A staff every magician carries.\n"
+"It helps focus the mind."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:17
+msgctxt "item name"
+msgid "フォース"
+msgstr "Force"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:17
+msgctxt "item description"
+msgid ""
+"神々が使用する、高次元な魔法の\n"
+"一種。その強大な力ゆえ、扱える者は\n"
+"数少ない。"
+msgstr ""
+"A high-order magic used by\n"
+"the gods. Few can wield\n"
+"its immense power."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:18
+msgctxt "item name"
+msgid "マジック"
+msgstr "Magic"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:18
+msgctxt "item description"
+msgid ""
+"精神エネルギーによる攻撃。\n"
+"高等な魔術師は杖などの力を借りる\n"
+"ことなく、魔力を撃つことができる。"
+msgstr ""
+"An attack of spiritual energy.\n"
+"Skilled magicians can fire magic\n"
+"without a staff."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:19
+msgctxt "item name"
+msgid "ダガー"
+msgstr "Dagger"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:19
+msgctxt "item description"
+msgid ""
+"ふところに隠し持てるように作られた\n"
+"暗殺用の短剣。"
+msgstr ""
+"An assassin's short blade made\n"
+"to be hidden in one's clothes."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:20
+msgctxt "item name"
+msgid "スピア"
+msgstr "Spear"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:20
+msgctxt "item description"
+msgid ""
+"長く丈夫な槍。突く以外の攻撃方法は\n"
+"考えられていない。"
+msgstr ""
+"A long, sturdy spear. It was\n"
+"never meant for anything\n"
+"but thrusting."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:21
+msgctxt "item name"
+msgid "ボウ"
+msgstr "Bow"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:21
+msgctxt "item description"
+msgid ""
+"木に金属を張り合わせて作られた弓。\n"
+"威力はさほどないが、\n"
+"使い勝手が良い。"
+msgstr ""
+"A bow of wood bound\n"
+"with metal. Not very\n"
+"strong, but easy to use."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:22
+msgctxt "item name"
+msgid "銃"
+msgstr "Musket"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:22
+msgctxt "item description"
+msgid ""
+"極東のムロマチ国が重用している\n"
+"古式の銃。発射速度は遅いが、\n"
+"威力は抜群に強い。"
+msgstr ""
+"An old-style gun prized by\n"
+"Muromachi in the Far East.\n"
+"Slow to fire, but very powerful."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:23
+msgctxt "item name"
+msgid "Ｈ・メテオール"
+msgstr "H. Meteor"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:23
+msgctxt "item description"
+msgid ""
+"コリーアが配下アイラのために\n"
+"生み出した神槍。使い手の魔力を吸い\n"
+"攻撃力を高める事ができる。"
+msgstr ""
+"A divine spear Coria made for\n"
+"her servant Aira. It drains its\n"
+"wielder's magic to strike harder."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:24
+msgctxt "item name"
+msgid "聖剣ラングート"
+msgstr "Langoot"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:24
+msgctxt "item description"
+msgid ""
+"内部にはコリーアの魔力が\n"
+"封じられており、コリーアと同質の\n"
+"「聖光」を撃ち出すことができる。"
+msgstr ""
+"Coria's magic is sealed inside.\n"
+"It can fire \"holy light\"\n"
+"of the same nature as Coria's."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:25
+msgctxt "item name"
+msgid "魔界獣触手"
+msgstr "Beast Tentacle"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:25
+msgctxt "item description"
+msgid ""
+"魔族たちの強い憎しみや呪いの念は\n"
+"時として命を持つとされ、それらは\n"
+"魔界獣と呼ばれている。"
+msgstr ""
+"The hatred and curses of\n"
+"demons can take on a life of their\n"
+"own. These are demon beasts."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:26
+msgctxt "item name"
+msgid "魔剣ランシュヴァイク"
+msgstr "Lanschweig"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:26
+msgctxt "item description"
+msgid ""
+"陽の聖剣ラングートと対極をなす、\n"
+"陰の魔剣。斬られた者の魂を吸い、\n"
+"輝きを増していくといわれている。"
+msgstr ""
+"The dark sword opposite the holy\n"
+"Langoot. It drinks the souls of\n"
+"those it cuts and shines brighter."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:27
+msgctxt "item name"
+msgid "Ｓ・ヴィエルージュ"
+msgstr "S. Vierge"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:27
+msgctxt "item description"
+msgid ""
+"聖母の血を浴びた凶剣。手にした者を\n"
+"戦いに駆り立て、\n"
+"悲劇に巻き込むという…"
+msgstr ""
+"A cursed sword bathed in the\n"
+"Holy Mother's blood. It drives its\n"
+"owner to battle and to tragedy..."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:28
+msgctxt "item name"
+msgid "クロー"
+msgstr "Claw"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:28
+msgctxt "item description"
+msgid ""
+"動物系のモンスターが持っている\n"
+"鋭い爪。引っ掻かれるとかなり痛い…"
+msgstr ""
+"Sharp claws of beast monsters.\n"
+"A scratch really hurts..."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:29
+msgctxt "item name"
+msgid "噛み付き"
+msgstr "Bite"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:29
+msgctxt "item description"
+msgid ""
+"凶暴な動物系モンスターの攻撃方法。\n"
+"噛まれるとかなり痛い…"
+msgstr ""
+"The attack of vicious beast\n"
+"monsters. A bite really hurts..."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:30
+msgctxt "item name"
+msgid "刺"
+msgstr "Sting"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:30
+msgctxt "item description"
+msgid ""
+"昆虫系のモンスターが使用。\n"
+"自らのトゲを飛ばして攻撃する。\n"
+"中には毒性を持ったトゲも存在する。"
+msgstr ""
+"Used by insect monsters. They\n"
+"shoot their own spines.\n"
+"Some spines are poisonous."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:31
+msgctxt "item name"
+msgid "胞子"
+msgstr "Spores"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:31
+msgctxt "item description"
+msgid ""
+"植物系のモンスターが使用。自らの\n"
+"胞子を飛ばして攻撃する。"
+msgstr ""
+"Used by plant monsters. They\n"
+"attack by shooting spores."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:32
+msgctxt "item name"
+msgid "白い骨"
+msgstr "White Bone"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:32
+msgctxt "item description"
+msgid ""
+"ネウガード城の周辺に\n"
+"よく転がっている骨。\n"
+"生前、誰の物だったかは不明。"
+msgstr ""
+"A bone often found lying around\n"
+"Neugard Castle. Whose it was\n"
+"in life is unknown."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:33
+msgctxt "item name"
+msgid "獣の牙骨"
+msgstr "Beast Fang Bone"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:33
+msgctxt "item description"
+msgid ""
+"森にいる獣の牙の骨。\n"
+"鋭く尖っているので、\n"
+"多少攻撃力が増す。"
+msgstr ""
+"A fang bone from a forest beast.\n"
+"Its sharp point adds a little ATK."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:34
+msgctxt "item name"
+msgid "魔物の角骨"
+msgstr "Fiend Horn Bone"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:34
+msgctxt "item description"
+msgid ""
+"魔物の角骨は\n"
+"綺麗に削れば調度品にもなる。"
+msgstr ""
+"A monster's horn bone. Polished\n"
+"well, it makes nice furniture."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:35
+msgctxt "item name"
+msgid "トロルの胸骨"
+msgstr "Troll Breastbone"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:35
+msgctxt "item description"
+msgid ""
+"怪物トロルの胸骨を加工。\n"
+"耐久性に優れる。"
+msgstr ""
+"A worked breastbone of a troll.\n"
+"Very durable."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:36
+msgctxt "item name"
+msgid "深紅の骨格"
+msgstr "Crimson Skeleton"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:36
+msgctxt "item description"
+msgid ""
+"赤い染料で染められた骨。\n"
+"呪術などの儀式にも使用されることがある。"
+msgstr ""
+"Bones dyed with red pigment.\n"
+"Sometimes used in curses\n"
+"and other rites."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:37
+msgctxt "item name"
+msgid "邪なる指骨"
+msgstr "Evil Finger Bone"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:37
+msgctxt "item description"
+msgid ""
+"全ての指の関節に、\n"
+"白と黒のヨコシマ模様が入っている。"
+msgstr ""
+"Every knuckle bears a wicked\n"
+"black-and-white stripe."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:38
+msgctxt "item name"
+msgid "星降る骨盤"
+msgstr "Starfall Pelvis"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:38
+msgctxt "item description"
+msgid ""
+"飛来した隕石を加工して作り出された\n"
+"新素材の骨盤。\n"
+"非常に軽くて丈夫。"
+msgstr ""
+"A pelvis of a new material made\n"
+"from a fallen meteorite.\n"
+"Very light and strong."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:39
+msgctxt "item name"
+msgid "闇の永久歯"
+msgstr "Dark Molar"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:39
+msgctxt "item description"
+msgid ""
+"一度噛まれれば、\n"
+"二度と目覚めることが\n"
+"出来ないと言われる奥歯。"
+msgstr ""
+"A molar said to put anyone it\n"
+"bites into a sleep they never\n"
+"wake from."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:40
+msgctxt "item name"
+msgid "天印の聖骨"
+msgstr "Holy Seal Bone"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:40
+msgctxt "item description"
+msgid ""
+"装備すると自動的に整骨され、\n"
+"体のゆがみが取れて背すじが伸びる。"
+msgstr ""
+"Equip it and your bones set\n"
+"themselves: posture fixed,\n"
+"back straight."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:41
+msgctxt "item name"
+msgid "真なる骨"
+msgstr "True Bone"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:41
+msgctxt "item description"
+msgid ""
+"装備するとガイコツ兵の\n"
+"真骨頂（しんこっちょう）が\n"
+"発揮される。"
+msgstr ""
+"Equip it to unleash the\n"
+"true backbone of a\n"
+"skeleton soldier."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:42
+msgctxt "item name"
+msgid "ブレスレット"
+msgstr "Bracelet"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:42
+msgctxt "item description"
+msgid ""
+"安価な腕輪。\n"
+"あまり防御力は期待出来ない。"
+msgstr ""
+"A cheap bracelet. Don't\n"
+"expect much DEF."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:43
+msgctxt "item name"
+msgid "ミトン"
+msgstr "Mittens"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:43
+msgctxt "item description"
+msgid ""
+"毛糸で作られた、ふたまたの手袋。\n"
+"非常に燃えやすく火に弱い。"
+msgstr ""
+"Two-fingered woolen gloves.\n"
+"Very flammable, weak to Fire."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:44
+msgctxt "item name"
+msgid "銅の腕輪"
+msgstr "Copper Bracelet"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:44
+msgctxt "item description"
+msgid ""
+"銅製の腕輪。オシャレに気を\n"
+"つかう貴方にオススメ。"
+msgstr ""
+"A copper bracelet.\n"
+"Recommended for\n"
+"the fashion-conscious."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:45
+msgctxt "item name"
+msgid "グローブ"
+msgstr "Gloves"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:45
+msgctxt "item description"
+msgid ""
+"冒険の初心者が好んでつける安価な\n"
+"グローブ。効果は期待できない。"
+msgstr ""
+"Cheap gloves beginners like.\n"
+"Don't expect much from them."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:46
+msgctxt "item name"
+msgid "鉄の腕輪"
+msgstr "Iron Bracelet"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:46
+msgctxt "item description"
+msgid ""
+"鉄製の腕輪。戦う兵士達のため、\n"
+"防御力が強化されている。"
+msgstr ""
+"An iron bracelet. Made tougher\n"
+"for soldiers in battle."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:47
+msgctxt "item name"
+msgid "夏手袋"
+msgstr "Summer Gloves"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:47
+msgctxt "item description"
+msgid ""
+"夏の暑い時期に合わせて作られた手袋\n"
+"とても薄くて通気性が良い。"
+msgstr ""
+"Gloves made for hot summers.\n"
+"Very thin and airy."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:48
+msgctxt "item name"
+msgid "銀の腕輪"
+msgstr "Silver Bracelet"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:48
+msgctxt "item description"
+msgid ""
+"銀製の腕輪。手柄を上げた戦士達が\n"
+"愛用している腕輪。"
+msgstr ""
+"A silver bracelet favored by\n"
+"warriors who have won renown."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:49
+msgctxt "item name"
+msgid "忍びの篭手"
+msgstr "Ninja Gauntlets"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:49
+msgctxt "item description"
+msgid ""
+"極東のニンジャが愛用している篭手。\n"
+"丈夫な上に様々な仕掛けが\n"
+"施されている。"
+msgstr ""
+"Gauntlets loved by Far East ninja.\n"
+"Sturdy, and fitted with\n"
+"all kinds of tricks."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:50
+msgctxt "item name"
+msgid "金の腕輪"
+msgstr "Gold Bracelet"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:50
+msgctxt "item description"
+msgid ""
+"黄金製の腕輪。\n"
+"高貴な貴族達が愛用している腕輪。\n"
+"とても目立つ。"
+msgstr ""
+"A golden bracelet favored by\n"
+"noble aristocrats.\n"
+"It really stands out."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:51
+msgctxt "item name"
+msgid "シルバーグローブ"
+msgstr "Silver Gloves"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:51
+msgctxt "item description"
+msgid ""
+"銀製のグローブ。一般兵の給料では\n"
+"手が出ない憧れの装備。"
+msgstr ""
+"Silver gloves. A dream item no\n"
+"common soldier's pay can afford."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:52
+msgctxt "item name"
+msgid "白銀の腕輪"
+msgstr "Platinum Bracelet"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:52
+msgctxt "item description"
+msgid ""
+"白銀製の腕輪。希少価値が高く、\n"
+"耐性能力も備えている。"
+msgstr ""
+"A bracelet of white silver. Rare,\n"
+"and it also gives resistance."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:53
+msgctxt "item name"
+msgid "ゴールドグローブ"
+msgstr "Gold Gloves"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:53
+msgctxt "item description"
+msgid ""
+"一部の貴族階級の騎士が好んでつける\n"
+"黄金のグローブ。\n"
+"戦場では狙われやすい。"
+msgstr ""
+"Golden gloves worn by some\n"
+"noble knights. They make you\n"
+"a target on the battlefield."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:54
+msgctxt "item name"
+msgid "翡翠の腕輪"
+msgstr "Jade Bracelet"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:54
+msgctxt "item description"
+msgid ""
+"ヒスイ製の腕輪。\n"
+"防御力に特化していて、とても頑丈。"
+msgstr ""
+"A jade bracelet. Built for\n"
+"DEF, and very sturdy."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:55
+msgctxt "item name"
+msgid "プラチナグローブ"
+msgstr "Platinum Gloves"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:55
+msgctxt "item description"
+msgid ""
+"希少な金属で作られているグローブ。\n"
+"装飾品としても価値がある。"
+msgstr ""
+"Gloves of a rare metal.\n"
+"Valuable as jewelry too."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:56
+msgctxt "item name"
+msgid "幻夢の腕輪"
+msgstr "Dream Bracelet"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:56
+msgctxt "item description"
+msgid ""
+"遺跡で発掘された腕輪。\n"
+"防御力は低いが、身に付けた者は\n"
+"素早さが増す。"
+msgstr ""
+"A bracelet dug from\n"
+"ruins. Low DEF, but it\n"
+"raises the wearer's SPD."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:57
+msgctxt "item name"
+msgid "エメラルドグローブ"
+msgstr "Emerald Gloves"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:57
+msgctxt "item description"
+msgid ""
+"エメラルドが散りばめられている\n"
+"グローブ。とても丈夫だが、\n"
+"装備するより飾る者の方が多い。"
+msgstr ""
+"Gloves studded with emeralds.\n"
+"Very sturdy, but most people\n"
+"display them instead."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:58
+msgctxt "item name"
+msgid "クリスタルの腕輪"
+msgstr "Crystal Bracelet"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:58
+msgctxt "item description"
+msgid ""
+"クリスタルで作られた腕輪。\n"
+"とても美しい。"
+msgstr ""
+"A bracelet made of crystal.\n"
+"Very beautiful."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:59
+msgctxt "item name"
+msgid "オリハルコンの腕輪"
+msgstr "Orichalc Bracelet"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:59
+msgctxt "item description"
+msgid ""
+"この世でもっとも硬い金属と\n"
+"言われている、オリハルコンで\n"
+"作られた腕輪。"
+msgstr ""
+"A bracelet of orichalcum, said\n"
+"to be the hardest metal\n"
+"in the world."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:60
+msgctxt "item name"
+msgid "飛竜の篭手"
+msgstr "Wyvern Gauntlet"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:60
+msgctxt "item description"
+msgid ""
+"ムロマチ国に伝わる伝説の獣、\n"
+"飛竜の名を冠した篭手。\n"
+"防御力に加え攻撃力も得られる。"
+msgstr ""
+"Gauntlets named for the\n"
+"wyvern, a legendary Muromachi\n"
+"beast. They add ATK and DEF."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:61
+msgctxt "item name"
+msgid "ミスリルバングル"
+msgstr "Mithril Bangle"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:61
+msgctxt "item description"
+msgid ""
+"ミスリル製の腕輪。\n"
+"合成金属で出来ていて、\n"
+"様々な効果が得られる。"
+msgstr ""
+"A mithril bangle. Made of\n"
+"alloy, it grants\n"
+"various effects."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:62
+msgctxt "item name"
+msgid "カグヅチの篭手"
+msgstr "Kagutsuchi Gnt."
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:62
+msgctxt "item description"
+msgid ""
+"防御力と共に\n"
+"炎の加護を得られる篭手。"
+msgstr ""
+"Gauntlets that give DEF\n"
+"and the protection of Fire."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:63
+msgctxt "item name"
+msgid "陽の腕輪"
+msgstr "Yang Bracelet"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:63
+msgctxt "item description"
+msgid ""
+"陽の気に包まれた腕輪。\n"
+"装備者の気と調和することによって\n"
+"効果が得られる。"
+msgstr ""
+"A bracelet wrapped in yang\n"
+"energy. It works in harmony\n"
+"with its wearer's energy."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:64
+msgctxt "item name"
+msgid "陰の腕輪"
+msgstr "Yin Bracelet"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:64
+msgctxt "item description"
+msgid ""
+"陰の気に包まれた腕輪。\n"
+"装備者の気と調和することによって\n"
+"効果が得られる。"
+msgstr ""
+"A bracelet wrapped in yin energy.\n"
+"It works in harmony with\n"
+"its wearer's energy."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:65
+msgctxt "item name"
+msgid "調和の腕輪"
+msgstr "Harmony Bracelet"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:65
+msgctxt "item description"
+msgid ""
+"装備者は「陰」と「陽」二つの気が\n"
+"調和し、防御耐性が増加する。"
+msgstr ""
+"Brings the wearer's yin and yang\n"
+"into harmony, raising\n"
+"resistances."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:66
+msgctxt "item name"
+msgid "焔の衣"
+msgstr "Flame Robe"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:66
+msgctxt "item description"
+msgid ""
+"魔法の糸を紡いで作られた衣。\n"
+"炎の耐性を備えている。"
+msgstr ""
+"A robe spun from magic\n"
+"thread. Gives Fire resistance."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:67
+msgctxt "item name"
+msgid "水皇の冠"
+msgstr "Water King's Crown"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:67
+msgctxt "item description"
+msgid ""
+"水の魔力に守られている冠。\n"
+"水の耐性を備えている。"
+msgstr ""
+"A crown guarded by water\n"
+"magic. Gives Water resistance."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:68
+msgctxt "item name"
+msgid "氷牙の篭手"
+msgstr "Ice Fang Gauntlets"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:68
+msgctxt "item description"
+msgid ""
+"北の聖獣フェンリルの牙から\n"
+"作られたといわれる篭手。\n"
+"氷の耐性を備えている。"
+msgstr ""
+"Said to be made from the\n"
+"fang of Fenrir, holy beast of\n"
+"the north. Gives Ice resistance."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:69
+msgctxt "item name"
+msgid "風神の鎧"
+msgstr "Wind God Armor"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:69
+msgctxt "item description"
+msgid ""
+"風神の加護を受けている鎧。\n"
+"風の耐性を備えている。"
+msgstr ""
+"Armor blessed by the wind\n"
+"god. Gives Wind resistance."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:70
+msgctxt "item name"
+msgid "雷帝の兜"
+msgstr "Thunder King Helm"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:70
+msgctxt "item description"
+msgid ""
+"古の皇帝が使用していた兜。\n"
+"雷の耐性を備えている。"
+msgstr ""
+"A helm worn by an ancient\n"
+"emperor. Gives Bolt resistance."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:71
+msgctxt "item name"
+msgid "土龍の具足"
+msgstr "Earth Drake Boots"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:71
+msgctxt "item description"
+msgid ""
+"地に住みし土龍の力が\n"
+"込められている具足。\n"
+"土の耐性を備えている。"
+msgstr ""
+"Greaves holding the power\n"
+"of the earth dragon below.\n"
+"Gives Earth resistance."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:72
+msgctxt "item name"
+msgid "天聖の盾"
+msgstr "Holy Heaven Shield"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:72
+msgctxt "item description"
+msgid ""
+"天界の知識を用いて創られた盾。\n"
+"あらゆる災難から身を守ると\n"
+"されている。"
+msgstr ""
+"A shield made with heavenly\n"
+"knowledge. Said to guard\n"
+"against every disaster."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:73
+msgctxt "item name"
+msgid "ブラインガード"
+msgstr "Blind Guard"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:73
+msgctxt "item description"
+msgid "暗闇の恐怖を退けてくれる護符。"
+msgstr ""
+"A charm that wards off\n"
+"the terror of darkness."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:74
+msgctxt "item name"
+msgid "虹の首飾り"
+msgstr "Rainbow Necklace"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:74
+msgctxt "item description"
+msgid ""
+"暗闇の効果を防ぎ、攻撃力も\n"
+"増してくれる美しい首飾り。"
+msgstr ""
+"A lovely necklace that prevents\n"
+"blindness and adds ATK."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:75
+msgctxt "item name"
+msgid "ガレーナの眼"
+msgstr "Galena's Eye"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:75
+msgctxt "item description"
+msgid ""
+"暗闇の効果を防ぐ宝玉。\n"
+"防御力も上がる。"
+msgstr ""
+"A jewel that prevents\n"
+"blindness. It also raises DEF."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:76
+msgctxt "item name"
+msgid "ポイズンガード"
+msgstr "Poison Guard"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:76
+msgctxt "item description"
+msgid "猛毒の痛みを退けてくれる護符。"
+msgstr ""
+"A charm that wards off\n"
+"the pain of poison."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:77
+msgctxt "item name"
+msgid "聖青樹のイヤリング"
+msgstr "Bluewood Earring"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:77
+msgctxt "item description"
+msgid ""
+"青く輝く聖青樹の魔力により、\n"
+"毒の効果を防ぎ、\n"
+"攻撃力を上げる効果を得られる。"
+msgstr ""
+"The magic of the glowing\n"
+"holy bluewood prevents\n"
+"poison and raises ATK."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:78
+msgctxt "item name"
+msgid "ガスマスク"
+msgstr "Gas Mask"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:78
+msgctxt "item description"
+msgid ""
+"ドウム戦闘国家が造り出した防具品。\n"
+"猛毒を防ぐと同時に防御力も上がる。"
+msgstr ""
+"Gear made by the Doum\n"
+"war nation. It stops\n"
+"poison and raises DEF."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:79
+msgctxt "item name"
+msgid "サイレントガード"
+msgstr "Silent Guard"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:79
+msgctxt "item description"
+msgid "沈黙の悲しみを退けてくれる護符。"
+msgstr ""
+"A charm that wards off\n"
+"the sorrow of silence."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:80
+msgctxt "item name"
+msgid "極楽鳥のクチバシ"
+msgstr "Paradise Beak"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:80
+msgctxt "item description"
+msgid "沈黙の効果を防ぐと同時に、攻撃力も上がる。"
+msgstr "Prevents silence and raises ATK."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:81
+msgctxt "item name"
+msgid "ガルーダの鱗"
+msgstr "Garuda Scale"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:81
+msgctxt "item description"
+msgid ""
+"所持しているだけで沈黙の効果を\n"
+"防いでくれる珍品。\n"
+"防御力が上がる効果も備える。"
+msgstr ""
+"A curio that prevents silence just\n"
+"by carrying it. It also raises DEF."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:82
+msgctxt "item name"
+msgid "ヘビーガード"
+msgstr "Heavy Guard"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:82
+msgctxt "item description"
+msgid "過重の苦しみを退けてくれる護符。"
+msgstr ""
+"A charm that wards off\n"
+"the burden of weight."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:83
+msgctxt "item name"
+msgid "ドラゴンウイング"
+msgstr "Dragon Wing"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:83
+msgctxt "item description"
+msgid ""
+"過重の効果を防ぎ、\n"
+"攻撃力を増す魔力を備えている。"
+msgstr ""
+"Prevents weight and holds\n"
+"magic that adds ATK."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:84
+msgctxt "item name"
+msgid "有翼人の羽"
+msgstr "Winged Feather"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:84
+msgctxt "item description"
+msgid ""
+"所持者の身を守り、\n"
+"過重の効果を受けつけなくなる。"
+msgstr ""
+"Protects its owner and makes\n"
+"them immune to weight."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:85
+msgctxt "item name"
+msgid "バードアイ"
+msgstr "Bird Eye"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:85
+msgctxt "item description"
+msgid "使用者は命中率がグンと上がる。"
+msgstr ""
+"Greatly raises the user's\n"
+"accuracy."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:86
+msgctxt "item name"
+msgid "デビル・アイ"
+msgstr "Devil Eye"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:86
+msgctxt "item description"
+msgid "悪魔の目を模して作られている宝石。所持者の命中率と攻撃力を上げる。"
+msgstr ""
+"A gem shaped like a devil's\n"
+"eye. Raises accuracy and ATK."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:87
+msgctxt "item name"
+msgid "ドウムスコープ"
+msgstr "Doum Scope"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:87
+msgctxt "item description"
+msgid ""
+"ドウム戦闘国家の科学力を用いて\n"
+"造り出したスコープ。\n"
+"所持者の命中率と防御力が上がる。"
+msgstr ""
+"A scope made with\n"
+"Doum science. Raises\n"
+"accuracy and DEF."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:88
+msgctxt "item name"
+msgid "ファイアガード"
+msgstr "Fire Guard"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:88
+msgctxt "item description"
+msgid ""
+"燃えさかる炎から身を守る加護が\n"
+"掛けられている護符。"
+msgstr ""
+"A charm blessed to guard\n"
+"against blazing flames."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:89
+msgctxt "item name"
+msgid "フレイムガード"
+msgstr "Flame Guard"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:89
+msgctxt "item description"
+msgid ""
+"炎の耐性に加え、\n"
+"防御力が強化されている護符。"
+msgstr ""
+"A charm with Fire\n"
+"resistance and extra DEF."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:90
+msgctxt "item name"
+msgid "フレアルディアス"
+msgstr "Flaredias"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:90
+msgctxt "item description"
+msgid ""
+"伝説の六竜の名を冠した護符。\n"
+"炎に対する力を得られる。"
+msgstr ""
+"A charm named for one of\n"
+"the six legendary dragons.\n"
+"Grants power against Fire."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:91
+msgctxt "item name"
+msgid "ウォーターガード"
+msgstr "Water Guard"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:91
+msgctxt "item description"
+msgid ""
+"逆巻く水から身を守る加護が\n"
+"掛けられている護符。"
+msgstr ""
+"A charm blessed to guard\n"
+"against raging water."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:92
+msgctxt "item name"
+msgid "トーレントガード"
+msgstr "Torrent Guard"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:92
+msgctxt "item description"
+msgid ""
+"水の耐性に加え、\n"
+"防御力が強化されている護符。"
+msgstr ""
+"A charm with Water\n"
+"resistance and extra DEF."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:93
+msgctxt "item name"
+msgid "バラハムガード"
+msgstr "Baraham Guard"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:93
+msgctxt "item description"
+msgid ""
+"伝説の六竜の名を冠した護符。\n"
+"水に対する力を得られる。"
+msgstr ""
+"A charm named for one of\n"
+"the six legendary dragons.\n"
+"Grants power against Water."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:94
+msgctxt "item name"
+msgid "アイスガード"
+msgstr "Ice Guard"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:94
+msgctxt "item description"
+msgid ""
+"冷たき氷から身を守る加護が\n"
+"掛けられている護符。"
+msgstr ""
+"A charm blessed to guard\n"
+"against cold ice."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:95
+msgctxt "item name"
+msgid "アイシクルガード"
+msgstr "Icicle Guard"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:95
+msgctxt "item description"
+msgid ""
+"氷の耐性に加え、\n"
+"防御力が強化されている護符。"
+msgstr ""
+"A charm with Ice\n"
+"resistance and extra DEF."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:96
+msgctxt "item name"
+msgid "フェンリルガード"
+msgstr "Fenrir Guard"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:96
+msgctxt "item description"
+msgid ""
+"精霊王の名を冠した護符。\n"
+"氷に対する力を得られる。"
+msgstr ""
+"A charm named for the spirit\n"
+"king. Grants power against Ice."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:97
+msgctxt "item name"
+msgid "ウィンドガード"
+msgstr "Wind Guard"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:97
+msgctxt "item description"
+msgid ""
+"吹き荒れる風から身を守る加護が\n"
+"掛けられている護符。"
+msgstr ""
+"A charm blessed to guard\n"
+"against howling wind."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:98
+msgctxt "item name"
+msgid "ストームガード"
+msgstr "Storm Guard"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:98
+msgctxt "item description"
+msgid ""
+"風の耐性に加え、\n"
+"防御力が強化されている護符。"
+msgstr ""
+"A charm with Wind\n"
+"resistance and extra DEF."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:99
+msgctxt "item name"
+msgid "シルフィード"
+msgstr "Sylphid"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:99
+msgctxt "item description"
+msgid ""
+"伝説の六竜の名を冠した護符。\n"
+"風に対する力を得られる。"
+msgstr ""
+"A charm named for one of\n"
+"the six legendary dragons.\n"
+"Grants power against Wind."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:100
+msgctxt "item name"
+msgid "サンダーガード"
+msgstr "Thunder Guard"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:100
+msgctxt "item description"
+msgid ""
+"轟く雷から身を守る加護が\n"
+"掛けられている護符。"
+msgstr ""
+"A charm blessed to guard\n"
+"against roaring thunder."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:101
+msgctxt "item name"
+msgid "エレトリックガード"
+msgstr "Electric Guard"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:101
+msgctxt "item description"
+msgid ""
+"雷の耐性に加え、\n"
+"防御力が強化されている護符。"
+msgstr ""
+"A charm with Bolt\n"
+"resistance and extra DEF."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:102
+msgctxt "item name"
+msgid "クレリューフ"
+msgstr "Clerieuf"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:102
+msgctxt "item description"
+msgid ""
+"伝説の六竜の名を冠した護符。\n"
+"雷に対する力を得られる。"
+msgstr ""
+"A charm named for one of\n"
+"the six legendary dragons.\n"
+"Grants power against Bolt."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:103
+msgctxt "item name"
+msgid "アースガード"
+msgstr "Earth Guard"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:103
+msgctxt "item description"
+msgid ""
+"震える大地から身を守る加護が\n"
+"掛けられている護符。"
+msgstr ""
+"A charm blessed to guard\n"
+"against the quaking earth."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:104
+msgctxt "item name"
+msgid "グランドガード"
+msgstr "Ground Guard"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:104
+msgctxt "item description"
+msgid ""
+"地の耐性に加え、\n"
+"防御力が強化されている護符。"
+msgstr ""
+"A charm with Earth\n"
+"resistance and extra DEF."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:105
+msgctxt "item name"
+msgid "アビスフィアー"
+msgstr "Abyssphere"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:105
+msgctxt "item description"
+msgid ""
+"伝説の六竜の名を冠した護符。\n"
+"地に対する力を得られる。"
+msgstr ""
+"A charm named for one of\n"
+"the six legendary dragons.\n"
+"Grants power against Earth."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:106
+msgctxt "item name"
+msgid "キラーエンブレム"
+msgstr "Killer Emblem"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:106
+msgctxt "item description"
+msgid ""
+"身に付けた者は殺意が増し、攻撃は\n"
+"自動的に相手の急所へと向かう。"
+msgstr ""
+"Fills its wearer with killing\n"
+"intent; every blow seeks\n"
+"the foe's weak spot."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:107
+msgctxt "item name"
+msgid "アサシンバッジ"
+msgstr "Assassin Badge"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:107
+msgctxt "item description"
+msgid ""
+"闇に生きる者の証。\n"
+"代償として光に対する力を失う。"
+msgstr ""
+"Proof of one who lives\n"
+"in darkness. In exchange,\n"
+"power against Light is lost."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:108
+msgctxt "item name"
+msgid "グラディエーター"
+msgstr "Gladiator"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:108
+msgctxt "item description"
+msgid ""
+"勇敢な戦士のみが\n"
+"持つことを許される証。\n"
+"クリティカル率が上昇する。"
+msgstr ""
+"A token only brave warriors\n"
+"may carry.\n"
+"Raises critical rate."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:109
+msgctxt "item name"
+msgid "お守り"
+msgstr "Charm"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:109
+msgctxt "item description"
+msgid ""
+"大事な人への祈りが\n"
+"込められているお守り。"
+msgstr ""
+"A good-luck charm holding\n"
+"a prayer for someone dear."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:110
+msgctxt "item name"
+msgid "トゥルーエンブレム"
+msgstr "True Emblem"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:110
+msgctxt "item description"
+msgid ""
+"「真実」を意味する印が\n"
+"記されている紋章。"
+msgstr ""
+"A crest bearing the sign\n"
+"that means \"truth\"."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:111
+msgctxt "item name"
+msgid "天使の輪"
+msgstr "Angel's Halo"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:111
+msgctxt "item description"
+msgid ""
+"天界の天使が持つ輪を模して作られた\n"
+"アクセサリー。所持しているだけで\n"
+"ＨＰが回復する。"
+msgstr ""
+"Made after the halos of heaven's\n"
+"angels. Just carrying it\n"
+"restores HP."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:112
+msgctxt "item name"
+msgid "戦士のカケラ"
+msgstr "Warrior Shard"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:112
+msgctxt "item description"
+msgid ""
+"戦で散った兵士達の兜の欠片。\n"
+"ある効果を得る代わりに\n"
+"所持者の力を吸う。"
+msgstr ""
+"A shard of a fallen soldier's\n"
+"helm. It grants an effect,\n"
+"but drains its owner's strength."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:113
+msgctxt "item name"
+msgid "戦鬼のカケラ"
+msgstr "War Demon Shard"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:113
+msgctxt "item description"
+msgid ""
+"伝説の戦鬼からこぼれ落ちた角の欠片\n"
+"ある効果を得る代わりに\n"
+"所持者の力を吸う。"
+msgstr ""
+"A shard of a legendary war\n"
+"demon's horn. It grants an effect,\n"
+"but drains its owner's strength."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:114
+msgctxt "item name"
+msgid "武神のカケラ"
+msgstr "War God Shard"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:114
+msgctxt "item description"
+msgid ""
+"古の武神ラルノフが使用していた\n"
+"剣の欠片。ある効果を得る代わりに\n"
+"所持者の力を吸う。"
+msgstr ""
+"A shard of the war god Larnov's\n"
+"sword. It grants an effect, but\n"
+"drains its owner's strength."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:115
+msgctxt "item name"
+msgid "白のフレーム"
+msgstr "White Frame"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:115
+msgctxt "item description"
+msgid ""
+"光の加護が施されているアクセサリー\n"
+"代わりに闇に対する力を失う。"
+msgstr ""
+"An accessory blessed by\n"
+"light. In exchange, power\n"
+"against Dark is lost."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:116
+msgctxt "item name"
+msgid "黒のフレーム"
+msgstr "Black Frame"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:116
+msgctxt "item description"
+msgid ""
+"闇の加護が施されているアクセサリー\n"
+"代わりに光に対する力を失う。"
+msgstr ""
+"An accessory blessed by\n"
+"darkness. In exchange,\n"
+"power against Light is lost."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:117
+msgctxt "item name"
+msgid "マイティーガード"
+msgstr "Mighty Guard"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:117
+msgctxt "item description"
+msgid ""
+"全ての局面に対して力を発揮し、\n"
+"守護してくれる万能の護符。"
+msgstr ""
+"An all-purpose charm\n"
+"that shows its power and\n"
+"protects in every situation."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:118
+msgctxt "item name"
+msgid "ファイナルガード"
+msgstr "Final Guard"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:118
+msgctxt "item description"
+msgid ""
+"遺跡から発掘されるまで、\n"
+"現実には存在しないと言われていた\n"
+"伝説の護符。"
+msgstr ""
+"A legendary charm, thought not\n"
+"to exist until it was dug up\n"
+"from the ruins."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:119
+msgctxt "item name"
+msgid "ゴブリンシンボル"
+msgstr "Goblin Symbol"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:119
+msgctxt "item description"
+msgid ""
+"ゴブリン達との友情の証。\n"
+"身に付けると空腹感に襲われて\n"
+"食欲がわいてくる。"
+msgstr ""
+"A token of goblin friendship.\n"
+"Wearing it makes you hungry\n"
+"and gives you an appetite."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:120
+msgctxt "item name"
+msgid "ヒューマンシンボル"
+msgstr "Human Symbol"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:120
+msgctxt "item description"
+msgid ""
+"神官たちが授ける印\n"
+"慈悲深く、高潔な者のみに与えられるという。"
+msgstr ""
+"A sign granted by priests, given\n"
+"only to the merciful\n"
+"and noble."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:121
+msgctxt "item name"
+msgid "エルフシンボル"
+msgstr "Elf Symbol"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:121
+msgctxt "item description"
+msgid ""
+"自然との調和を重んじる\n"
+"エルフ達の理想に賛同する者達が\n"
+"授かる印。"
+msgstr ""
+"A sign granted to those\n"
+"who share the elves' ideal\n"
+"of harmony with nature."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:122
+msgctxt "item name"
+msgid "イビルシンボル"
+msgstr "Evil Symbol"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:122
+msgctxt "item description"
+msgid ""
+"ジャネスと共に地上へ降臨した\n"
+"魔族の始祖たちが所持していたと\n"
+"される印。"
+msgstr ""
+"Said to be carried by the\n"
+"first demons, who came\n"
+"down to earth with Janess."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:123
+msgctxt "item name"
+msgid "エンジェルシンボル"
+msgstr "Angel Symbol"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:123
+msgctxt "item description"
+msgid ""
+"コリーアの使徒達が身に付けている印\n"
+"飛躍的に能力を高める効果を持つ。"
+msgstr ""
+"A sign worn by Coria's apostles.\n"
+"It raises abilities\n"
+"dramatically."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:124
+msgctxt "item name"
+msgid "タワーシンボル"
+msgstr "Tower Symbol"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:124
+msgctxt "item description"
+msgid ""
+"スペクトラルタワーにのみ存在する\n"
+"遺跡の欠片。手にした者は\n"
+"大いなる力を得ると云われている。"
+msgstr ""
+"A fragment found only in the\n"
+"Spectral Tower. Whoever holds it\n"
+"is said to gain great power."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:125
+msgctxt "item name"
+msgid "アタックリング"
+msgstr "Attack Ring"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:125
+msgctxt "item description"
+msgid ""
+"「攻撃」の名を持つ指輪、\n"
+"攻撃力を上げる力を秘めている。"
+msgstr ""
+"A ring named \"Attack\". It\n"
+"holds power that raises ATK."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:126
+msgctxt "item name"
+msgid "アサルトリング"
+msgstr "Assault Ring"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:126
+msgctxt "item description"
+msgid ""
+"「強襲」の名を持つ指輪、\n"
+"攻撃力を上げる力を秘めている。"
+msgstr ""
+"A ring named \"Assault\". It\n"
+"holds power that raises ATK."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:127
+msgctxt "item name"
+msgid "ウェポンリング"
+msgstr "Weapon Ring"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:127
+msgctxt "item description"
+msgid ""
+"「武器」の名を持つ指輪、\n"
+"攻撃力を上げる力を秘めている。"
+msgstr ""
+"A ring named \"Weapon\". It\n"
+"holds power that raises ATK."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:128
+msgctxt "item name"
+msgid "ガードリング"
+msgstr "Guard Ring"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:128
+msgctxt "item description"
+msgid ""
+"「護衛」の名を持つ指輪、\n"
+"防御力を上げる力を秘めている。"
+msgstr ""
+"A ring named \"Guard\". It\n"
+"holds power that raises DEF."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:129
+msgctxt "item name"
+msgid "ディフェンスリング"
+msgstr "Defense Ring"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:129
+msgctxt "item description"
+msgid ""
+"「防御」の名を持つ指輪、\n"
+"防御力を上げる力を秘めている。"
+msgstr ""
+"A ring named \"Defense\". It\n"
+"holds power that raises DEF."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:130
+msgctxt "item name"
+msgid "アーマーリング"
+msgstr "Armor Ring"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:130
+msgctxt "item description"
+msgid ""
+"「装甲」の名を持つ指輪、\n"
+"防御力を上げる力を秘めている。"
+msgstr ""
+"A ring named \"Armor\". It\n"
+"holds power that raises DEF."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:131
+msgctxt "item name"
+msgid "クラッシュリング"
+msgstr "Crash Ring"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:131
+msgctxt "item description"
+msgid ""
+"「衝突」の名を持つ指輪、\n"
+"攻撃力と防御力を上げる力を\n"
+"秘めている。"
+msgstr ""
+"A ring named \"Crash\". It holds\n"
+"power that raises ATK and DEF."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:132
+msgctxt "item name"
+msgid "デュエルリング"
+msgstr "Duel Ring"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:132
+msgctxt "item description"
+msgid ""
+"「対決」の名を持つ指輪、\n"
+"攻撃力と防御力を上げる力を\n"
+"秘めている。"
+msgstr ""
+"A ring named \"Duel\". It holds\n"
+"power that raises ATK and DEF."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:133
+msgctxt "item name"
+msgid "バトルリング"
+msgstr "Battle Ring"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:133
+msgctxt "item description"
+msgid ""
+"「戦闘」の名を持つ指輪、\n"
+"攻撃力と防御力を上げる力を\n"
+"秘めている。"
+msgstr ""
+"A ring named \"Battle\". It holds\n"
+"power that raises ATK and DEF."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:134
+msgctxt "item name"
+msgid "パワーリングⅠ"
+msgstr "Power Ring I"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:134
+msgctxt "item description"
+msgid ""
+"指にはめるだけで筋力が上がる\n"
+"魔力が封じられている指輪。"
+msgstr ""
+"A ring sealed with magic that\n"
+"raises STR just by wearing it."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:135
+msgctxt "item name"
+msgid "パワーリングⅡ"
+msgstr "Power Ring II"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:135
+msgctxt "item description"
+msgid ""
+"パワーリングより\n"
+"更に強い魔力が込められている指輪。"
+msgstr ""
+"A ring holding even stronger\n"
+"magic than the Power Ring."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:136
+msgctxt "item name"
+msgid "パワーリングⅢ"
+msgstr "Power Ring III"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:136
+msgctxt "item description"
+msgid ""
+"高名な魔導士が創り出したと\n"
+"される指輪。筋力を最大限まで\n"
+"引き上げることができる。"
+msgstr ""
+"Said to be made by a famous\n"
+"sorcerer. It raises STR\n"
+"to the very limit."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:137
+msgctxt "item name"
+msgid "ライフリングⅠ"
+msgstr "Life Ring I"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:137
+msgctxt "item description"
+msgid ""
+"指にはめるだけで耐久が上がる\n"
+"魔力が封じられている指輪。"
+msgstr ""
+"A ring sealed with magic that\n"
+"raises VIT just by wearing it."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:138
+msgctxt "item name"
+msgid "ライフリングⅡ"
+msgstr "Life Ring II"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:138
+msgctxt "item description"
+msgid ""
+"ライフリングより\n"
+"更に強い魔力が込められている指輪。"
+msgstr ""
+"A ring holding even stronger\n"
+"magic than the Life Ring."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:139
+msgctxt "item name"
+msgid "ライフリングⅢ"
+msgstr "Life Ring III"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:139
+msgctxt "item description"
+msgid ""
+"高名な魔導士が創り出したと\n"
+"される指輪。耐久を最大限まで\n"
+"引き上げることができる。"
+msgstr ""
+"Said to be made by a famous\n"
+"sorcerer. It raises VIT\n"
+"to the very limit."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:140
+msgctxt "item name"
+msgid "スピードリングⅠ"
+msgstr "Speed Ring I"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:140
+msgctxt "item description"
+msgid ""
+"指にはめるだけで速度が上がる\n"
+"魔力が封じられている指輪。"
+msgstr ""
+"A ring sealed with magic that\n"
+"raises SPD just by wearing it."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:141
+msgctxt "item name"
+msgid "スピードリングⅡ"
+msgstr "Speed Ring II"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:141
+msgctxt "item description"
+msgid ""
+"スピードリングより\n"
+"更に強い魔力が込められている指輪。"
+msgstr ""
+"A ring holding even stronger\n"
+"magic than the Speed Ring."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:142
+msgctxt "item name"
+msgid "スピードリングⅢ"
+msgstr "Speed Ring III"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:142
+msgctxt "item description"
+msgid ""
+"高名な魔導士が創り出したと\n"
+"される指輪。速度を最大限まで\n"
+"引き上げることができる。"
+msgstr ""
+"Said to be made by a famous\n"
+"sorcerer. It raises SPD\n"
+"to the very limit."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:143
+msgctxt "item name"
+msgid "マジックリングⅠ"
+msgstr "Magic Ring I"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:143
+msgctxt "item description"
+msgid ""
+"指にはめるだけで知力が上がる\n"
+"魔力が封じられている指輪。"
+msgstr ""
+"A ring sealed with magic that\n"
+"raises INT just by wearing it."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:144
+msgctxt "item name"
+msgid "マジックリングⅡ"
+msgstr "Magic Ring II"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:144
+msgctxt "item description"
+msgid ""
+"マジックリングより\n"
+"更に強い魔力が込められている指輪。"
+msgstr ""
+"A ring holding even stronger\n"
+"magic than the Magic Ring."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:145
+msgctxt "item name"
+msgid "マジックリングⅢ"
+msgstr "Magic Ring III"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:145
+msgctxt "item description"
+msgid ""
+"高名な魔導士が創り出したと\n"
+"される指輪。知力を最大限まで\n"
+"引き上げることができる。"
+msgstr ""
+"Said to be made by a famous\n"
+"sorcerer. It raises INT\n"
+"to the very limit."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:146
+msgctxt "item name"
+msgid "ラッキーリングⅠ"
+msgstr "Lucky Ring I"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:146
+msgctxt "item description"
+msgid ""
+"指にはめるだけで運気が上がる\n"
+"魔力が封じられている指輪。"
+msgstr ""
+"A ring sealed with magic that\n"
+"raises LUK just by wearing it."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:147
+msgctxt "item name"
+msgid "ラッキーリングⅡ"
+msgstr "Lucky Ring II"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:147
+msgctxt "item description"
+msgid ""
+"ラッキーリングより\n"
+"更に強い魔力が込められている指輪。"
+msgstr ""
+"A ring holding even stronger\n"
+"magic than the Lucky Ring."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:148
+msgctxt "item name"
+msgid "ラッキーリングⅢ"
+msgstr "Lucky Ring III"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:148
+msgctxt "item description"
+msgid ""
+"高名な魔導士が創り出したと\n"
+"される指輪。運気を最大限まで\n"
+"引き上げることができる。"
+msgstr ""
+"Said to be made by a famous\n"
+"sorcerer. It raises LUK\n"
+"to the very limit."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:149
+msgctxt "item name"
+msgid "グラス"
+msgstr "Grass"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:149
+msgctxt "item description"
+msgid ""
+"体力を回復させる薬草、\n"
+"最大ＨＰの１／４回復。"
+msgstr ""
+"A healing herb.\n"
+"Restores 1/4 of max HP."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:150
+msgctxt "item name"
+msgid "ハイグラス"
+msgstr "High Grass"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:150
+msgctxt "item description"
+msgid ""
+"体力を回復させる薬草、\n"
+"最大ＨＰの１／２回復。"
+msgstr ""
+"A healing herb.\n"
+"Restores 1/2 of max HP."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:151
+msgctxt "item name"
+msgid "キュアグラス"
+msgstr "Cure Grass"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:151
+msgctxt "item description"
+msgid ""
+"体力を回復させる薬草、\n"
+"最大ＨＰまで回復。"
+msgstr ""
+"A healing herb.\n"
+"Fully restores HP."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:152
+msgctxt "item name"
+msgid "癒し草"
+msgstr "Healing Herb"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:152
+msgctxt "item description"
+msgid "暗闇と毒から回復させる薬草。"
+msgstr ""
+"An herb that cures blindness\n"
+"and poison."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:153
+msgctxt "item name"
+msgid "クリアハーブ"
+msgstr "Clear Herb"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:153
+msgctxt "item description"
+msgid ""
+"全てのステータス異常を\n"
+"治療する薬草。"
+msgstr ""
+"An herb that cures every\n"
+"status ailment."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:154
+msgctxt "item name"
+msgid "戦意のトランペット"
+msgstr "Battle Trumpet"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:154
+msgctxt "item description"
+msgid ""
+"戦場で鳴らすと、\n"
+"味方士気が１０ポイント上がる。"
+msgstr ""
+"Sound it on the battlefield to\n"
+"raise allied morale by 10."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:155
+msgctxt "item name"
+msgid "死霊の悲鳴"
+msgstr "Wraith's Scream"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:155
+msgctxt "item description"
+msgid ""
+"恐ろしい鳴き声で、敵士気が\n"
+"１０ポイント下がる。"
+msgstr ""
+"A dreadful cry that lowers\n"
+"enemy morale by 10."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:156
+msgctxt "item name"
+msgid "ソウルオーブ"
+msgstr "Soul Orb"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:156
+msgctxt "item description"
+msgid ""
+"使用するとＳＰが\n"
+"１００ポイント回復する。"
+msgstr "Restores 100 SP."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:157
+msgctxt "item name"
+msgid "筋力アップ"
+msgstr "STR Up"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:157
+msgctxt "item description"
+msgid ""
+"使用すると筋力が\n"
+"１ポイントアップする"
+msgstr "Raises STR by 1."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:158
+msgctxt "item name"
+msgid "耐久アップ"
+msgstr "VIT Up"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:158
+msgctxt "item description"
+msgid ""
+"使用すると耐久が\n"
+"１ポイントアップする。"
+msgstr "Raises VIT by 1."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:159
+msgctxt "item name"
+msgid "速度アップ"
+msgstr "SPD Up"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:159
+msgctxt "item description"
+msgid ""
+"使用すると速度が\n"
+"１ポイントアップする。"
+msgstr "Raises SPD by 1."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:160
+msgctxt "item name"
+msgid "知力アップ"
+msgstr "INT Up"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:160
+msgctxt "item description"
+msgid ""
+"使用すると知力が\n"
+"１ポイントアップする。"
+msgstr "Raises INT by 1."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:161
+msgctxt "item name"
+msgid "運気アップ"
+msgstr "LUK Up"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:161
+msgctxt "item description"
+msgid ""
+"使用すると運気が\n"
+"１ポイントアップする。"
+msgstr "Raises LUK by 1."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:162
+msgctxt "item name"
+msgid "最大ＨＰアップ"
+msgstr "Max HP Up"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:162
+msgctxt "item description"
+msgid ""
+"使用するとＨＰの最大値が\n"
+"１０ポイントアップする。"
+msgstr "Raises max HP by 10."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:163
+msgctxt "item name"
+msgid "戦士の記憶"
+msgstr "Warrior's Memory"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:163
+msgctxt "item description"
+msgid ""
+"部隊経験値が\n"
+"５００ポイントアップする。"
+msgstr "Gives the unit 500 EXP."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:164
+msgctxt "item name"
+msgid "戦鬼の記憶"
+msgstr "Ogre's Memory"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:164
+msgctxt "item description"
+msgid ""
+"部隊経験値が\n"
+"２０００ポイントアップする。"
+msgstr "Gives the unit 2000 EXP."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:165
+msgctxt "item name"
+msgid "武神の記憶"
+msgstr "War God's Memory"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:165
+msgctxt "item description"
+msgid ""
+"部隊経験値が\n"
+"５０００ポイントアップする。"
+msgstr "Gives the unit 5000 EXP."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:166
+msgctxt "item name"
+msgid "オパール"
+msgstr "Opal"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:166
+msgctxt "item description"
+msgid ""
+"ショップで\n"
+"５００単位の換金ができる。"
+msgstr "Sells at the shop for 500."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:167
+msgctxt "item name"
+msgid "サファイア"
+msgstr "Sapphire"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:167
+msgctxt "item description"
+msgid ""
+"ショップで\n"
+"１０００単位の換金ができる。"
+msgstr "Sells at the shop for 1000."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:168
+msgctxt "item name"
+msgid "ルビー"
+msgstr "Ruby"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:168
+msgctxt "item description"
+msgid ""
+"ショップで\n"
+"５０００単位の換金ができる。"
+msgstr "Sells at the shop for 5000."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:169
+msgctxt "item name"
+msgid "ダイアモンド"
+msgstr "Diamond"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:169
+msgctxt "item description"
+msgid ""
+"ショップで\n"
+"２００００単位の換金ができる。"
+msgstr "Sells at the shop for 20000."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:170
+msgctxt "item name"
+msgid "魔魂ビッグママ"
+msgstr "Soul: Big Mama"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:170
+msgctxt "item description"
+msgid "ガイコツ兵に「魔魂」を吹き込むことで、ゴブリン王女の力を得る事ができる。"
+msgstr ""
+"Breathe this Demon Soul into a\n"
+"skeleton soldier to gain the\n"
+"power of the Goblin Princess."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:171
+msgctxt "item name"
+msgid "魔魂マンビー"
+msgstr "Soul: Manbee"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:171
+msgctxt "item description"
+msgid "ガイコツ兵に「魔魂」を吹き込むことで、盗賊王の力を得る事ができる。"
+msgstr ""
+"Breathe this Demon Soul into a\n"
+"skeleton soldier to gain the\n"
+"power of the Bandit King."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:172
+msgctxt "item name"
+msgid "魔魂マユラ"
+msgstr "Soul: Mayura"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:172
+msgctxt "item description"
+msgid "ガイコツ兵に「魔魂」を吹き込む事で氷の魔女の力を得る事ができる。"
+msgstr ""
+"Breathe this Demon Soul into a\n"
+"skeleton soldier to gain the\n"
+"power of the Ice Witch."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:173
+msgctxt "item name"
+msgid "魔魂ブルマク"
+msgstr "Soul: Burumak"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:173
+msgctxt "item description"
+msgid "ガイコツ兵に「魔魂」を吹き込むことで、バードマンの族長の力を得る事ができる。"
+msgstr ""
+"Breathe this Demon Soul into a\n"
+"skeleton soldier to gain the\n"
+"power of the Birdman chief."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:174
+msgctxt "item name"
+msgid "魔魂ザーフラク"
+msgstr "Soul: Zarflak"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:174
+msgctxt "item description"
+msgid "ガイコツ兵に「魔魂」を吹き込むことで、帝王の力を得る事ができる。"
+msgstr ""
+"Breathe this Demon Soul into a\n"
+"skeleton soldier to gain the\n"
+"power of the Emperor."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:175
+msgctxt "item name"
+msgid "魔魂グリーザ"
+msgstr "Soul: Greeza"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:175
+msgctxt "item description"
+msgid "ガイコツ兵に「魔魂」を吹き込むことで、聖騎士の力を得る事ができる。"
+msgstr ""
+"Breathe this Demon Soul into a\n"
+"skeleton soldier to gain the\n"
+"power of the Holy Knight."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:176
+msgctxt "item name"
+msgid "魔魂プロミネント"
+msgstr "Soul: Prominent"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:176
+msgctxt "item description"
+msgid "ガイコツ兵に「魔魂」を吹き込むことで、ダークエルフ王の力を得る事ができる。"
+msgstr ""
+"Breathe this Demon Soul into a\n"
+"skeleton soldier to gain the\n"
+"power of the Dark Elf King."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:177
+msgctxt "item name"
+msgid "魔魂アレース"
+msgstr "Soul: Ares"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:177
+msgctxt "item description"
+msgid "ガイコツ兵に「魔魂」を吹き込むことで、狂戦士の力を得る事ができる。"
+msgstr ""
+"Breathe this Demon Soul into a\n"
+"skeleton soldier to gain the\n"
+"power of the Berserker."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:178
+msgctxt "item name"
+msgid "魔魂シフォン"
+msgstr "Soul: Chiffon"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:178
+msgctxt "item description"
+msgid "ガイコツ兵に「魔魂」を吹き込むことで、三勇者の力を得る事ができる。"
+msgstr ""
+"Breathe this Demon Soul into a\n"
+"skeleton soldier to gain the\n"
+"power of the Three Heroes."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:179
+msgctxt "item name"
+msgid "魔魂ラーデゥイ"
+msgstr "Soul: Radwi"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:179
+msgctxt "item description"
+msgid "ガイコツ兵に「魔魂」を吹き込むことで、五勇者の力を得る事ができる。"
+msgstr ""
+"Breathe this Demon Soul into a\n"
+"skeleton soldier to gain the\n"
+"power of the Five Heroes."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:180
+msgctxt "item name"
+msgid "魔魂アイラ"
+msgstr "Soul: Aira"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:180
+msgctxt "item description"
+msgid "ガイコツ兵に「魔魂」を吹き込む事で神の使徒の力を得る事ができる。"
+msgstr ""
+"Breathe this Demon Soul into a\n"
+"skeleton soldier to gain the\n"
+"power of God's Apostle."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:181
+msgctxt "item name"
+msgid "魔魂アゼレア"
+msgstr "Soul: Azelea"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:181
+msgctxt "item description"
+msgid "ガイコツ兵に「魔魂」を吹き込む事で森の聖女の力を得る事ができる。"
+msgstr ""
+"Breathe this Demon Soul into a\n"
+"skeleton soldier to gain the\n"
+"power of the Forest Saint."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:182
+msgctxt "item name"
+msgid "魔魂ルドーラ"
+msgstr "Soul: Rudora"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:182
+msgctxt "item description"
+msgid "ガイコツ兵に「魔魂」を吹き込むことで、魔将軍の力を得る事ができる。"
+msgstr ""
+"Breathe this Demon Soul into a\n"
+"skeleton soldier to gain the\n"
+"power of the Demon General."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:183
+msgctxt "item name"
+msgid "魔魂ウェイブ"
+msgstr "Soul: Wave"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:183
+msgctxt "item description"
+msgid "ガイコツ兵に「魔魂」を吹き込むことで、闘神の力を得る事ができる。"
+msgstr ""
+"Breathe this Demon Soul into a\n"
+"skeleton soldier to gain the\n"
+"power of the War God."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:184
+msgctxt "item name"
+msgid "魔魂ロゼ"
+msgstr "Soul: Rose"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:184
+msgctxt "item description"
+msgid "ガイコツ兵に「魔魂」を吹き込む事で闇の皇女の力を得る事ができる。"
+msgstr ""
+"Breathe this Demon Soul into a\n"
+"skeleton soldier to gain the\n"
+"power of the Dark Princess."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:185
+msgctxt "item name"
+msgid "魔魂エリル"
+msgstr "Soul: Eril"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:185
+msgctxt "item description"
+msgid "ガイコツ兵に「魔魂」を吹き込むことで、フレッドバーンの騎士の力を得る事ができる。"
+msgstr ""
+"Breathe this Demon Soul into a\n"
+"skeleton soldier to gain the\n"
+"power of a Fredburn knight."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:186
+msgctxt "item name"
+msgid "魔魂ウェレス"
+msgstr "Soul: Welles"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:186
+msgctxt "item description"
+msgid "ガイコツ兵に「魔魂」を吹き込むことで、リーディス警護団の力を得る事ができる。"
+msgstr ""
+"Breathe this Demon Soul into a\n"
+"skeleton soldier to gain the\n"
+"power of the Leadis Guard."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:187
+msgctxt "item name"
+msgid "魔魂ジナ"
+msgstr "Soul: Gina"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:187
+msgctxt "item description"
+msgid "ガイコツ兵に「魔魂」を吹き込むことで、ドラバニア騎士の力を得る事ができる。"
+msgstr ""
+"Breathe this Demon Soul into a\n"
+"skeleton soldier to gain the\n"
+"power of a Dravania knight."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:188
+msgctxt "item name"
+msgid "魔魂ジャドウ"
+msgstr "Soul: Jadow"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:188
+msgctxt "item description"
+msgid "ガイコツ兵に「魔魂」を吹き込む事で魔王の力を得る事ができる。"
+msgstr ""
+"Breathe this Demon Soul into a\n"
+"skeleton soldier to gain the\n"
+"power of the Demon King."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:189
+msgctxt "item name"
+msgid "魔魂強化コリーア"
+msgstr "Soul: Coria+"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:189
+msgctxt "item description"
+msgid "ガイコツ兵に「魔魂」を吹き込むことで、聖神の力を得る事ができる。"
+msgstr ""
+"Breathe this Demon Soul into a\n"
+"skeleton soldier to gain the\n"
+"power of the Holy God."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:190
+msgctxt "item name"
+msgid "魔魂真ジャドウ"
+msgstr "Soul: True Jadow"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:190
+msgctxt "item description"
+msgid "ガイコツ兵に「魔魂」を吹き込む事で魔王の真の力を得る事ができる。"
+msgstr ""
+"Breathe this Demon Soul into a\n"
+"skeleton soldier to gain the power\n"
+"of the Demon King's true self."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:191
+msgctxt "item name"
+msgid "魔魂ネクスト"
+msgstr "Soul: Next"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:191
+msgctxt "item description"
+msgid "ガイコツ兵に「魔魂」を吹き込む事で宇宙意思の力を得る事ができる。"
+msgstr ""
+"Breathe this Demon Soul into a\n"
+"skeleton soldier to gain the\n"
+"power of the Cosmic Will."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:192
+msgctxt "item name"
+msgid "魔魂ムゲン"
+msgstr "Soul: Mugen"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:192
+msgctxt "item description"
+msgid "ガイコツ兵に「魔魂」を吹き込むことで、冥界王の力を得る事ができる。"
+msgstr ""
+"Breathe this Demon Soul into a\n"
+"skeleton soldier to gain the\n"
+"power of the King of the Dead."
+
+#. Field: item name
+#. Room: 1 line, 210 px wide
+#. At most 31 characters.
+#: AI/ITEM.STR:ITEM.IDF:193
+msgctxt "item name"
+msgid "魔魂プラーナ"
+msgstr "Soul: Prana"
+
+#. Field: item description
+#. Room: 3 lines, 360 px wide
+#. At most 127 characters.
+#: AI/ITEM.STR:ITEM.IDF:193
+msgctxt "item description"
+msgid "ガイコツ兵に「魔魂」を吹き込むことで、死神の力を得る事ができる。"
+msgstr ""
+"Breathe this Demon Soul into a\n"
+"skeleton soldier to gain the\n"
+"power of Death."

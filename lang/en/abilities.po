@@ -1,0 +1,5448 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Spectral Force Chronicle\n"
+"Language: en\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: abilities (Ability, character trait and skill names, conditions and effects)\n"
+
+#. Field: ability name
+#. Room: 1 line, 126 px wide
+#: AI/AIDESC.STR:ABILITY.ADF:1
+msgctxt "ability name"
+msgid "防御"
+msgstr "Defense"
+
+#. Field: ability condition
+#. Room: 1 line, 153 px wide
+#: AI/AIDESC.STR:ABILITY.ADF:1
+#: AI/AIDESC.STR:ABILITY.ADF:2
+#: AI/AIDESC.STR:ABILITY.ADF:3
+#: AI/AIDESC.STR:ABILITY.ADF:4
+#: AI/AIDESC.STR:ABILITY.ADF:5
+#: AI/AIDESC.STR:ABILITY.ADF:6
+#: AI/AIDESC.STR:ABILITY.ADF:9
+#: AI/AIDESC.STR:ABILITY.ADF:11
+#: AI/AIDESC.STR:ABILITY.ADF:12
+#: AI/AIDESC.STR:ABILITY.ADF:13
+#: AI/AIDESC.STR:ABILITY.ADF:17
+#: AI/AIDESC.STR:ABILITY.ADF:20
+msgctxt "ability condition"
+msgid "常時"
+msgstr "Always"
+
+#. Field: ability effect
+#. Room: 3 lines, 275 px wide
+#: AI/AIDESC.STR:ABILITY.ADF:1
+msgctxt "ability effect"
+msgid "受けるダメージが10％減少"
+msgstr "Damage taken -10%"
+
+#. Field: ability name
+#. Room: 1 line, 126 px wide
+#: AI/AIDESC.STR:ABILITY.ADF:2
+msgctxt "ability name"
+msgid "鉄壁"
+msgstr "Iron Wall"
+
+#. Field: ability effect
+#. Room: 3 lines, 275 px wide
+#: AI/AIDESC.STR:ABILITY.ADF:2
+msgctxt "ability effect"
+msgid "受けるダメージが30％減少"
+msgstr "Damage taken -30%"
+
+#. Field: ability name
+#. Room: 1 line, 126 px wide
+#: AI/AIDESC.STR:ABILITY.ADF:3
+msgctxt "ability name"
+msgid "突撃"
+msgstr "Charge"
+
+#. Field: ability effect
+#. Room: 3 lines, 275 px wide
+#: AI/AIDESC.STR:ABILITY.ADF:3
+msgctxt "ability effect"
+msgid ""
+"命中率が20％上昇\n"
+"クリティカル率が10％上昇"
+msgstr ""
+"Accuracy +20%\n"
+"Critical rate +10%"
+
+#. Field: ability name
+#. Room: 1 line, 126 px wide
+#: AI/AIDESC.STR:ABILITY.ADF:4
+msgctxt "ability name"
+msgid "強襲"
+msgstr "Assault"
+
+#. Field: ability effect
+#. Room: 3 lines, 275 px wide
+#: AI/AIDESC.STR:ABILITY.ADF:4
+msgctxt "ability effect"
+msgid ""
+"命中率が50％上昇\n"
+"クリティカル率が30％上昇"
+msgstr ""
+"Accuracy +50%\n"
+"Critical rate +30%"
+
+#. Field: ability name
+#. Room: 1 line, 126 px wide
+#: AI/AIDESC.STR:ABILITY.ADF:5
+msgctxt "ability name"
+msgid "加速"
+msgstr "Haste"
+
+#. Field: ability effect
+#. Room: 3 lines, 275 px wide
+#: AI/AIDESC.STR:ABILITY.ADF:5
+msgctxt "ability effect"
+msgid ""
+"待機値が90％になる\n"
+"（下限は200）"
+msgstr ""
+"Wait value becomes 90%\n"
+"(minimum 200)"
+
+#. Field: ability name
+#. Room: 1 line, 126 px wide
+#: AI/AIDESC.STR:ABILITY.ADF:6
+msgctxt "ability name"
+msgid "神速"
+msgstr "Godspeed"
+
+#. Field: ability effect
+#. Room: 3 lines, 275 px wide
+#: AI/AIDESC.STR:ABILITY.ADF:6
+msgctxt "ability effect"
+msgid ""
+"待機値が80％になる\n"
+"（下限は200）"
+msgstr ""
+"Wait value becomes 80%\n"
+"(minimum 200)"
+
+#. Field: ability name
+#. Room: 1 line, 126 px wide
+#: AI/AIDESC.STR:ABILITY.ADF:7
+msgctxt "ability name"
+msgid "底力"
+msgstr "Tenacity"
+
+#. Field: ability condition
+#. Room: 1 line, 153 px wide
+#: AI/AIDESC.STR:ABILITY.ADF:7
+#: AI/AIDESC.STR:ABILITY.ADF:10
+msgctxt "ability condition"
+msgid "HPが1/4以下"
+msgstr "HP under 1/4"
+
+#. Field: ability effect
+#. Room: 3 lines, 275 px wide
+#: AI/AIDESC.STR:ABILITY.ADF:7
+#: AI/AIDESC.STR:ABILITY.ADF:8
+msgctxt "ability effect"
+msgid "物理系の攻撃値が25％上昇"
+msgstr "Physical attack +25%"
+
+#. Field: ability name
+#. Room: 1 line, 126 px wide
+#: AI/AIDESC.STR:ABILITY.ADF:8
+msgctxt "ability name"
+msgid "高揚"
+msgstr "Elation"
+
+#. Field: ability condition
+#. Room: 1 line, 153 px wide
+#: AI/AIDESC.STR:ABILITY.ADF:8
+#: AI/AIDESC.STR:ABILITY.ADF:14
+#: AI/AIDESC.STR:ABILITY.ADF:18
+#: AI/AIDESC.STR:ABILITY.ADF:19
+msgctxt "ability condition"
+msgid "士気が130以上"
+msgstr "Morale 130+"
+
+#. Field: ability name
+#. Room: 1 line, 126 px wide
+#: AI/AIDESC.STR:ABILITY.ADF:9
+msgctxt "ability name"
+msgid "努力"
+msgstr "Effort"
+
+#. Field: ability effect
+#. Room: 3 lines, 275 px wide
+#: AI/AIDESC.STR:ABILITY.ADF:9
+msgctxt "ability effect"
+msgid "獲得経験値が120％になる"
+msgstr "Earns 120% EXP"
+
+#. Field: ability name
+#. Room: 1 line, 126 px wide
+#: AI/AIDESC.STR:ABILITY.ADF:10
+msgctxt "ability name"
+msgid "心眼"
+msgstr "Mind's Eye"
+
+#. Field: ability effect
+#. Room: 3 lines, 275 px wide
+#: AI/AIDESC.STR:ABILITY.ADF:10
+msgctxt "ability effect"
+msgid "敵の命中率が50％減少"
+msgstr "Enemy accuracy -50%"
+
+#. Field: ability name
+#. Room: 1 line, 126 px wide
+#: AI/AIDESC.STR:ABILITY.ADF:11
+msgctxt "ability name"
+msgid "ガッツ"
+msgstr "Guts"
+
+#. Field: ability effect
+#. Room: 3 lines, 275 px wide
+#: AI/AIDESC.STR:ABILITY.ADF:11
+msgctxt "ability effect"
+msgid ""
+"HPが0になっても\n"
+"20％の確率で復活する"
+msgstr ""
+"20% chance to revive\n"
+"when HP hits 0"
+
+#. Field: ability name
+#. Room: 1 line, 126 px wide
+#: AI/AIDESC.STR:ABILITY.ADF:12
+msgctxt "ability name"
+msgid "鼓舞"
+msgstr "Rally"
+
+#. Field: ability effect
+#. Room: 3 lines, 275 px wide
+#: AI/AIDESC.STR:ABILITY.ADF:12
+msgctxt "ability effect"
+msgid ""
+"行動による士気上昇値が\n"
+"2倍になる"
+msgstr ""
+"Morale gained from\n"
+"actions is doubled"
+
+#. Field: ability name
+#. Room: 1 line, 126 px wide
+#: AI/AIDESC.STR:ABILITY.ADF:13
+msgctxt "ability name"
+msgid "カリスマ"
+msgstr "Charisma"
+
+#. Field: ability effect
+#. Room: 3 lines, 275 px wide
+#: AI/AIDESC.STR:ABILITY.ADF:13
+msgctxt "ability effect"
+msgid "出撃時の初期士気値＋5"
+msgstr ""
+"Starting morale +5\n"
+"when deployed"
+
+#. Field: ability name
+#. Room: 1 line, 126 px wide
+#: AI/AIDESC.STR:ABILITY.ADF:14
+msgctxt "ability name"
+msgid "百発百中"
+msgstr "Sure Shot"
+
+#. Field: ability effect
+#. Room: 3 lines, 275 px wide
+#: AI/AIDESC.STR:ABILITY.ADF:14
+msgctxt "ability effect"
+msgid "命中率が100％になる"
+msgstr "Accuracy becomes 100%"
+
+#. Field: ability name
+#. Room: 1 line, 126 px wide
+#: AI/AIDESC.STR:ABILITY.ADF:15
+msgctxt "ability name"
+msgid "逆境"
+msgstr "Adversity"
+
+#. Field: ability condition
+#. Room: 1 line, 153 px wide
+#: AI/AIDESC.STR:ABILITY.ADF:15
+#: AI/AIDESC.STR:ABILITY.ADF:16
+msgctxt "ability condition"
+msgid "士気が80以下"
+msgstr "Morale 80-"
+
+#. Field: ability effect
+#. Room: 3 lines, 275 px wide
+#: AI/AIDESC.STR:ABILITY.ADF:15
+msgctxt "ability effect"
+msgid "物理系の攻撃値が50％上昇"
+msgstr "Physical attack +50%"
+
+#. Field: ability name
+#. Room: 1 line, 126 px wide
+#: AI/AIDESC.STR:ABILITY.ADF:16
+msgctxt "ability name"
+msgid "背水"
+msgstr "Last Ditch"
+
+#. Field: ability effect
+#. Room: 3 lines, 275 px wide
+#: AI/AIDESC.STR:ABILITY.ADF:16
+msgctxt "ability effect"
+msgid "受けたダメージが50％減少"
+msgstr "Damage taken -50%"
+
+#. Field: ability name
+#. Room: 1 line, 126 px wide
+#: AI/AIDESC.STR:ABILITY.ADF:17
+msgctxt "ability name"
+msgid "体力増幅"
+msgstr "Vitality"
+
+#. Field: ability effect
+#. Room: 3 lines, 275 px wide
+#: AI/AIDESC.STR:ABILITY.ADF:17
+msgctxt "ability effect"
+msgid "HPの上限が20％上昇"
+msgstr "Max HP +20%"
+
+#. Field: ability name
+#. Room: 1 line, 126 px wide
+#: AI/AIDESC.STR:ABILITY.ADF:18
+msgctxt "ability name"
+msgid "臨界突破"
+msgstr "Overdrive"
+
+#. Field: ability effect
+#. Room: 3 lines, 275 px wide
+#: AI/AIDESC.STR:ABILITY.ADF:18
+#: AI/AIDESC.STR:ABILITY.ADF:20
+msgctxt "ability effect"
+msgid ""
+"あらゆる攻撃のダメージが\n"
+"50％上昇"
+msgstr ""
+"All attack\n"
+"damage +50%"
+
+#. Field: ability name
+#. Room: 1 line, 126 px wide
+#: AI/AIDESC.STR:ABILITY.ADF:19
+msgctxt "ability name"
+msgid "食いしばり"
+msgstr "Grit"
+
+#. Field: ability effect
+#. Room: 3 lines, 275 px wide
+#: AI/AIDESC.STR:ABILITY.ADF:19
+msgctxt "ability effect"
+msgid ""
+"ある確率で\n"
+"受けたダメージを無効にする"
+msgstr ""
+"A chance to nullify\n"
+"damage taken"
+
+#. Field: ability name
+#. Room: 1 line, 126 px wide
+#: AI/AIDESC.STR:ABILITY.ADF:20
+msgctxt "ability name"
+msgid "爆炎の申し子"
+msgstr "Blazeborn"
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:1
+#: AI/AIDESC.STR:CHAR.ADF:126
+msgctxt "character name"
+msgid "ヒロ"
+msgstr "Hiro"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:1
+#: AI/AIDESC.STR:CHAR.ADF:126
+msgctxt "character profile"
+msgid ""
+"大魔王ジャネスと人間の娘マリアとの間に生まれる。\n"
+"魔族でありながら、その身に人間の血を宿すため人としての心も持ち合わせる。"
+msgstr ""
+"Born to the demon\n"
+"lord Janess and Maria,\n"
+"a human girl.\n"
+"A demon with human\n"
+"blood, she also has a\n"
+"human heart."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:2
+msgctxt "character name"
+msgid "プラーナ"
+msgstr "Prana"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:2
+msgctxt "character profile"
+msgid ""
+"天界で軍神ジャネスと\n"
+"慈愛の神ヒュリナスとの間に生まれた子供とされている。\n"
+"父ジャネスが地上に降臨したときから従い、側近にして最大の理解者。\n"
+"五魔将のリーダー格でもあった。"
+msgstr ""
+"Said to be the child of\n"
+"the war god Janess\n"
+"and Hyurinas, goddess\n"
+"of mercy.\n"
+"She followed Janess\n"
+"down from heaven as\n"
+"his aide and closest\n"
+"confidant, and led the\n"
+"Five Demon Generals."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:3
+msgctxt "character name"
+msgid "ジャネス"
+msgstr "Janess"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:3
+msgctxt "character profile"
+msgid ""
+"魔族の王として、側近の五魔将と共に永きにわたり地上を支配してきた。\n"
+"もともと聖神コリーアに従う軍神だったが、世界の存続に危機を感じ、自らが世界のバランスを取ろうと決意。\n"
+"魔族を率いて天界から地上に降りてきた。"
+msgstr ""
+"King of the demons,\n"
+"he ruled the earth for\n"
+"ages with the Five\n"
+"Demon Generals.\n"
+"Once a war god\n"
+"serving Coria, he led\n"
+"the demons down\n"
+"from heaven to\n"
+"restore the world's\n"
+"balance himself."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:4
+#: AI/AIDESC.STR:CHAR.ADF:127
+msgctxt "character name"
+msgid "サトー"
+msgstr "Sato"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:4
+#: AI/AIDESC.STR:CHAR.ADF:127
+msgctxt "character profile"
+msgid ""
+"元月組忍軍のニンジャ。\n"
+"かつて東方で起こった戦「ムロマチ統一戦」で敗れ、在野へと落ちのび、その後傭兵となる。"
+msgstr ""
+"A former ninja of the\n"
+"Moon Clan.\n"
+"Defeated in\n"
+"Muromachi's War of\n"
+"Unification in the east,\n"
+"she fled into hiding\n"
+"and became a\n"
+"mercenary."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:5
+#: AI/AIDESC.STR:CHAR.ADF:129
+msgctxt "character name"
+msgid "ザキフォン"
+msgstr "Zakifon"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:5
+#: AI/AIDESC.STR:CHAR.ADF:129
+msgctxt "character profile"
+msgid ""
+"大振りの剣を携える重剣士。\n"
+"かつては聖神コリーアを崇める騎士団シリニーグの騎士だったが、コリーア信仰の真実を知り、\n"
+"ショックを受ける。\n"
+"その後国を捨てて傭兵になった。"
+msgstr ""
+"A heavy swordsman\n"
+"with a huge blade.\n"
+"Once a knight of\n"
+"Sirinig, an order\n"
+"devoted to Coria, he\n"
+"learned the truth of\n"
+"that faith, left his\n"
+"country, and became a\n"
+"mercenary."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:6
+#: AI/AIDESC.STR:CHAR.ADF:128
+msgctxt "character name"
+msgid "チク"
+msgstr "Chiku"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:6
+#: AI/AIDESC.STR:CHAR.ADF:128
+msgctxt "character profile"
+msgid ""
+"科学を使った攻撃を得意としていて、私生活では自室にこもって新たな開発・研究に余念がない。\n"
+"彼が生まれた祖国ドウム戦闘国家では、国で行われていた教育プログラムについて行けず、総司令であった父の元を離れ、傭兵になった。"
+msgstr ""
+"A master of\n"
+"science-based attacks\n"
+"who spends his days\n"
+"inventing in his room.\n"
+"Unable to keep up\n"
+"with the schooling of\n"
+"his homeland, the\n"
+"Doum war nation, he\n"
+"left his father, its\n"
+"supreme commander,\n"
+"to become a\n"
+"mercenary."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:7
+#: AI/AIDESC.STR:CHAR.ADF:8
+#: AI/AIDESC.STR:CHAR.ADF:9
+msgctxt "character name"
+msgid "ゾンビ"
+msgstr "Zombie"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:7
+#: AI/AIDESC.STR:CHAR.ADF:8
+#: AI/AIDESC.STR:CHAR.ADF:9
+msgctxt "character profile"
+msgid ""
+"カイゼルオーン地方に突如現れた死霊。\n"
+"民家などを襲っては、\n"
+"無差別に殺戮を繰り返している。"
+msgstr ""
+"Undead that suddenly\n"
+"appeared in the\n"
+"Kaiseroon region.\n"
+"They attack homes\n"
+"and kill without mercy."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:10
+msgctxt "character name"
+msgid "ポル"
+msgstr "Pol"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:10
+msgctxt "character profile"
+msgid ""
+"森などに出現する死霊のポルターガイスト。\n"
+"まだ生まれて間もなく、知能が低い。"
+msgstr ""
+"A poltergeist that\n"
+"appears in forests and\n"
+"such.\n"
+"Newly born, and not\n"
+"very bright."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:11
+msgctxt "character name"
+msgid "ポルポル"
+msgstr "Polpol"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:11
+msgctxt "character profile"
+msgid ""
+"ポルターガイスト達の中では一番の小心者。\n"
+"心配事がつきず、いつも無い胃を痛めている。"
+msgstr ""
+"The most timid of the\n"
+"poltergeists.\n"
+"Always worried, its\n"
+"missing stomach\n"
+"always aches."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:12
+msgctxt "character name"
+msgid "ビッグ・ポル"
+msgstr "Big Pol"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:12
+msgctxt "character profile"
+msgid ""
+"森の死霊達の実質的な\n"
+"リーダーで、ジャネスら魔王軍に対する忠義心が厚く、とても男気にあふれている。"
+msgstr ""
+"The real leader of the\n"
+"forest undead.\n"
+"Deeply loyal to\n"
+"Janess's demon army,\n"
+"and very manly."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:13
+msgctxt "character name"
+msgid "シフォン"
+msgstr "Chiffon"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:13
+msgctxt "character profile"
+msgid ""
+"「三勇者」と呼ばれている者たちの一人。\n"
+"大魔王ジャネスを討ったことにより、結果的には大戦の引き金を引く事になった。\n"
+"平和のためと信じて戦っているが、様々な人達と関わりあって行くにつれて、自分の行動が正義なのか深く悩み始める。"
+msgstr ""
+"One of the \"Three\n"
+"Heroes\". By slaying\n"
+"Janess he ended up\n"
+"starting the war.\n"
+"He fights believing it is\n"
+"for peace, but as he\n"
+"meets more people he\n"
+"begins to doubt\n"
+"whether he is truly\n"
+"just."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:14
+msgctxt "character name"
+msgid "クリス"
+msgstr "Chris"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:14
+msgctxt "character profile"
+msgid ""
+"「三勇者」と呼ばれている者たちの一人。\n"
+"同じ三勇者のシフォンをライバル視していて、彼に比べ自分に実績が無い事を気にしている。\n"
+"最大の弱点は、天才的な会話の間の悪さ。"
+msgstr ""
+"One of the \"Three\n"
+"Heroes\".\n"
+"He sees fellow hero\n"
+"Chiffon as a rival and\n"
+"worries that he has\n"
+"achieved less. His\n"
+"great weakness:\n"
+"genius-level bad\n"
+"timing."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:15
+msgctxt "character name"
+msgid "ランジェ"
+msgstr "Lange"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:15
+msgctxt "character profile"
+msgid ""
+"「三勇者」と呼ばれている者たちの一人。\n"
+"天性の才能を持っており\n"
+"回復系の魔法を得意としている。\n"
+"かつてはラーデゥイに師事をしており、その頃にシフォンやクリスと出会っている。\n"
+"勇者として名を成そうと\n"
+"少しだけ野心も持っている。"
+msgstr ""
+"One of the \"Three\n"
+"Heroes\", a natural\n"
+"talent at healing\n"
+"magic.\n"
+"She once studied\n"
+"under Radwi, where\n"
+"she met Chiffon and\n"
+"Chris.\n"
+"She has a little\n"
+"ambition to make her\n"
+"name as a hero."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:16
+msgctxt "character name"
+msgid "人間剣士"
+msgstr "Swordsman"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:16
+msgctxt "character profile"
+msgid ""
+"人間達の軍の主力兵。\n"
+"戦闘力はさほど高くないが、あらゆる戦局において力を発揮する。"
+msgstr ""
+"The core soldiers of\n"
+"the human armies.\n"
+"Not very strong, but\n"
+"useful in any battle."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:17
+msgctxt "character name"
+msgid "人間アーチャー"
+msgstr "Human Archer"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:17
+msgctxt "character profile"
+msgid ""
+"人間達の軍の弓矢兵。\n"
+"主に間接支援に徹する後衛の兵隊。"
+msgstr ""
+"Bowmen of the\n"
+"human armies.\n"
+"Rear-line soldiers who\n"
+"give support from\n"
+"afar."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:18
+msgctxt "character name"
+msgid "人間魔法使い"
+msgstr "Human Mage"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:18
+msgctxt "character profile"
+msgid ""
+"魔力を持つ人間の兵士。\n"
+"強力な魔法を使用する事はできないが、集中して狙われると脅威となる。"
+msgstr ""
+"Human soldiers with\n"
+"magic.\n"
+"Their spells are weak,\n"
+"but in numbers they\n"
+"are a threat."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:19
+msgctxt "character name"
+msgid "人間僧侶"
+msgstr "Human Priest"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:19
+msgctxt "character profile"
+msgid ""
+"主に回復を得意とする\n"
+"人間の僧侶。\n"
+"戦場には欠かせない存在として重宝されている。"
+msgstr ""
+"Human priests skilled\n"
+"at healing.\n"
+"Valued as essential on\n"
+"any battlefield."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:20
+msgctxt "character name"
+msgid "ブリモリン"
+msgstr "Brimorin"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:20
+msgctxt "character profile"
+msgid ""
+"バルハラ地方に存在する\n"
+"「ゴブリンタワー」を\n"
+"根城にする蛮族の王。\n"
+"かつてスペクトラルタワーに挑み、生還を果たした後、同胞を集めてゴブリン軍を結成した。"
+msgstr ""
+"Barbarian king based\n"
+"in the Goblin Tower in\n"
+"the Valhalla region.\n"
+"He once challenged\n"
+"the Spectral Tower\n"
+"and returned alive,\n"
+"then gathered his kin\n"
+"into the goblin army."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:21
+msgctxt "character name"
+msgid "ブリガトー"
+msgstr "Brigato"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:21
+msgctxt "character profile"
+msgid ""
+"ゴブリン軍の将。\n"
+"ブリモリンの右腕的な存在で、ゴブリン軍の中核を担っている。\n"
+"頭はさほど良くないが、怪力の持ち主。"
+msgstr ""
+"A general of the goblin\n"
+"army and Brimorin's\n"
+"right hand.\n"
+"Not too bright, but\n"
+"monstrously strong."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:22
+msgctxt "character name"
+msgid "ノグノグ"
+msgstr "Nognog"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:22
+msgctxt "character profile"
+msgid ""
+"名も無き兵士から成り上がった若きゴブリン。\n"
+"狡猾さと残忍さを持ち合わせており、ゴブリン界のホープとして将来を期待されている。"
+msgstr ""
+"A young goblin who\n"
+"rose from the\n"
+"nameless ranks.\n"
+"Cunning and cruel, he\n"
+"is seen as the hope of\n"
+"goblinkind."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:23
+#: AI/AIDESC.STR:CHAR.ADF:113
+msgctxt "character name"
+msgid "グロミュー"
+msgstr "Gromew"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:23
+msgctxt "character profile"
+msgid ""
+"かつてジャネス率いる\n"
+"魔王軍と戦った、伝説の「五勇者」の一人。\n"
+"その時に負った怪我のせいで、記憶を失ってしまう。　"
+msgstr ""
+"One of the legendary\n"
+"\"Five Heroes\" who\n"
+"fought Janess's\n"
+"demon army.\n"
+"He lost his memory\n"
+"from a wound\n"
+"suffered back then."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:24
+msgctxt "character name"
+msgid "ゴブリン兵"
+msgstr "Goblin Soldier"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:24
+msgctxt "character profile"
+msgid ""
+"獰猛なゴブリン軍の主力兵。\n"
+"力が強く、直接攻撃を得意としている。"
+msgstr ""
+"Core soldiers of the\n"
+"fierce goblin army.\n"
+"Strong, and good at\n"
+"direct attacks."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:25
+msgctxt "character name"
+msgid "ビッグママ"
+msgstr "Big Mama"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:25
+msgctxt "character profile"
+msgid ""
+"ゴブリン達の王であるブリモリンの妻。\n"
+"ゴブリン族一の怪力の持ち主で、気が強く、夫のブリモリンでさえ彼女にはまったく逆らうことができない。"
+msgstr ""
+"Wife of Brimorin, king\n"
+"of the goblins, and the\n"
+"strongest goblin of all.\n"
+"So fierce that even\n"
+"her husband Brimorin\n"
+"can't defy her."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:26
+msgctxt "character name"
+msgid "バイアード"
+msgstr "Byard"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:26
+msgctxt "character profile"
+msgid ""
+"元ジャネスの腹心で、\n"
+"五魔将の一人。\n"
+"「暗黒の吸血鬼」として戦場で恐れられていた。\n"
+"ジャネス消滅の後に暗黒不死団を旗揚げしたが、本来は話し合いを良しとする理知的な人物。"
+msgstr ""
+"Once Janess's\n"
+"confidant and one of\n"
+"the Five Demon\n"
+"Generals, feared as\n"
+"the \"Dark Vampire\".\n"
+"After Janess fell he\n"
+"founded the Dark\n"
+"Undying Legion, but\n"
+"he is a reasonable\n"
+"man who prefers talk."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:27
+msgctxt "character name"
+msgid "メイミー"
+msgstr "Mamie"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:27
+msgctxt "character profile"
+msgid ""
+"バンパイアの王族、バイアード家の娘で、ヒロの幼馴染。\n"
+"幼少期、ヒロと町に出かけた時に人間に襲われ、メイミーをかばったヒロは左腕を失うことになった。\n"
+"今でも彼女は魔族と人間との共存を信じている。"
+msgstr ""
+"Daughter of the\n"
+"vampire house of\n"
+"Byard and Hiro's\n"
+"childhood friend.\n"
+"As children they were\n"
+"attacked by humans,\n"
+"and Hiro lost her left\n"
+"arm shielding her. She\n"
+"still believes demons\n"
+"and humans can live\n"
+"together."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:28
+msgctxt "character name"
+msgid "グラウス"
+msgstr "Graus"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:28
+msgctxt "character profile"
+msgid ""
+"誇り高きバンパイアロード。\n"
+"魔王軍時代は先陣を務めると共に、ヒロの教育係でもあった。"
+msgstr ""
+"A proud vampire lord.\n"
+"In the old demon army\n"
+"he led the vanguard\n"
+"and was Hiro's tutor."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:29
+msgctxt "character name"
+msgid "バンパイア兵"
+msgstr "Vampire Soldier"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:29
+msgctxt "character profile"
+msgid ""
+"旧魔王軍「死霊部隊」の主力兵。\n"
+"バンパイアの高い生命力と高い知能を駆使して数々の勲功を上げている。"
+msgstr ""
+"Core soldiers of the\n"
+"old demon army's\n"
+"undead corps.\n"
+"Their vampire vitality\n"
+"and intellect have won\n"
+"them many honors."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:30
+msgctxt "character name"
+msgid "マンビー"
+msgstr "Manbee"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:30
+msgctxt "character profile"
+msgid ""
+"勇魔戦争時に名を馳せた大盗賊。\n"
+"戦争の混乱に乗じて、自ら勇者を名乗りネバーランド南部を支配する。\n"
+"名前は泥棒の神ドマンピーから取った名を、名乗っている。"
+msgstr ""
+"A great bandit who\n"
+"made his name in the\n"
+"Hero-Demon War.\n"
+"Using the chaos, he\n"
+"called himself a hero\n"
+"and took the south of\n"
+"Neverland.\n"
+"He named himself\n"
+"after Domanpy, the\n"
+"god of thieves."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:31
+msgctxt "character name"
+msgid "ギャプ"
+msgstr "Gyap"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:31
+msgctxt "character profile"
+msgid ""
+"大陸屈指の剣士で、スペクトラルタワーに挑んだこともある。\n"
+"マンビーの傘下に入っているが、配下というよりはお互いに牽制し合い利用し合う関係。"
+msgstr ""
+"One of the continent's\n"
+"finest swordsmen, he\n"
+"once challenged the\n"
+"Spectral Tower. He\n"
+"serves Manbee, but\n"
+"the two mostly watch\n"
+"and use each other."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:32
+msgctxt "character name"
+msgid "リュウ"
+msgstr "Ryu"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:32
+msgctxt "character profile"
+msgid ""
+"戦争により両親を無くした戦災孤児であり、\n"
+"ヴァングル盗賊団名うての窃盗師。\n"
+"盗みの腕に関しては、\n"
+"マンビーも舌を巻くほどの腕の持ち主。"
+msgstr ""
+"A war orphan who\n"
+"lost both parents to\n"
+"the war, and a famed\n"
+"thief of the Vangle\n"
+"bandits.\n"
+"Even Manbee marvels\n"
+"at her skill."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:33
+msgctxt "character name"
+msgid "エンジェル砲"
+msgstr "Angel Cannon"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:33
+msgctxt "character profile"
+msgid ""
+"マンビーらによって囚われた天使。\n"
+"逃げられないように翼をもがれ、鎖で繋がれている。"
+msgstr ""
+"An angel captured by\n"
+"Manbee's band.\n"
+"Her wings were torn\n"
+"off and she is chained\n"
+"so she can't escape."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:34
+msgctxt "character name"
+msgid "盗賊"
+msgstr "Bandit"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:34
+msgctxt "character profile"
+msgid ""
+"マンビー達の主力兵隊。\n"
+"大盗賊であるマンビーに招集され、金目当てに戦っている。"
+msgstr ""
+"Manbee's core troops.\n"
+"Gathered by the great\n"
+"bandit, they fight for\n"
+"money."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:35
+msgctxt "character name"
+msgid "覚醒バイアード"
+msgstr "Byard (Woke)"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:35
+msgctxt "character profile"
+msgid ""
+"バンパイアの持つ能力を全て開放した状態。\n"
+"知性を失う代わりに戦闘能力が飛躍的にアップする。"
+msgstr ""
+"A vampire with all its\n"
+"powers unleashed.\n"
+"It loses its reason, but\n"
+"its fighting power\n"
+"soars."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:36
+msgctxt "character name"
+msgid "リューハイン"
+msgstr "Ryuhain"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:36
+msgctxt "character profile"
+msgid ""
+"ネバーランド北方の島国を統治してきた王。\n"
+"政治的背景により皇帝に選ばれたのは７歳の時。\n"
+"彼を始め、国民のほとんどは大陸の者達の浪費こそ、自国の貧困の原因だと信じて疑わない。"
+msgstr ""
+"King of the island\n"
+"nation north of\n"
+"Neverland, made\n"
+"emperor at age 7.\n"
+"He and most of his\n"
+"people believe the\n"
+"mainland's waste is\n"
+"the cause of their\n"
+"country's poverty."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:37
+msgctxt "character name"
+msgid "チコル"
+msgstr "Chicol"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:37
+msgctxt "character profile"
+msgid ""
+"フレッドバーン地方出身の魔法剣士。\n"
+"かつて国王であるリューハインと恋仲にあったが彼の正妃には別の女性が選ばれ身を引く。\n"
+"その妃が謎の死を遂げた後、次の妃になることを国に薦められたが、彼女はなぜか頑なに断っている。"
+msgstr ""
+"A magic\n"
+"swordswoman of\n"
+"Fredburn, once\n"
+"Ryuhain's lover.\n"
+"Another woman\n"
+"became his queen, so\n"
+"she stepped back.\n"
+"After the queen's\n"
+"mysterious death she\n"
+"was urged to take her\n"
+"place, but she refuses."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:38
+msgctxt "character name"
+msgid "バンバン"
+msgstr "Banban"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:38
+msgctxt "character profile"
+msgid ""
+"フレッドバーン北方の大地に生息する雪男。\n"
+"彼らのように北に暮らす猿人を雪男（＝サスカッチ）と呼ぶ。\n"
+"魔法弾が飛び交う戦場において、フレッドバーンの民は彼らを尖兵として利用し続けている。"
+msgstr ""
+"A yeti of the lands\n"
+"north of Fredburn, an\n"
+"ape-man of the north\n"
+"called a sasquatch.\n"
+"The people of\n"
+"Fredburn use them as\n"
+"the vanguard in\n"
+"battles full of magic\n"
+"fire."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:39
+msgctxt "character name"
+msgid "白竜フェンリル"
+msgstr "Fenrir"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:39
+msgctxt "character profile"
+msgid ""
+"古からフレッドバーン地方を守護している伝説の神獣で、普段は狼の姿をしている。\n"
+"契約を交わした者にしか従わない。"
+msgstr ""
+"A legendary holy beast\n"
+"that has guarded\n"
+"Fredburn since\n"
+"ancient times, usually\n"
+"in the form of a wolf.\n"
+"It obeys only those\n"
+"who make a pact with\n"
+"it."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:40
+msgctxt "character name"
+msgid "マユラ"
+msgstr "Mayura"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:40
+msgctxt "character profile"
+msgid ""
+"純粋な魔族として生まれながら、人間になる事を望み、人間に強い憧れを持っている。\n"
+"あらゆる魔法を使いこなすが、特に氷結呪文は群を抜いており、銀色の美しい髪を持つことから、「氷の魔女」と呼ばれている。"
+msgstr ""
+"Born a pure demon,\n"
+"she longs to become\n"
+"human.\n"
+"She masters all magic,\n"
+"ice above all, and her\n"
+"beautiful silver hair\n"
+"earned her the name\n"
+"\"Ice Witch\"."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:41
+msgctxt "character name"
+msgid "スガタ"
+msgstr "Sugata"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:41
+msgctxt "character profile"
+msgid ""
+"元魔王軍の女戦士。\n"
+"大魔王ジャネスより直接秘術を授かったほどのエリート魔族。\n"
+"ヒロが新生魔王軍を結成するまでは軍内で幅をきかせていたが、人間と交わるヒロを嫌い出奔してしまう。"
+msgstr ""
+"A woman warrior of\n"
+"the old demon army,\n"
+"taught secret arts by\n"
+"Janess himself.\n"
+"She held sway in the\n"
+"army until Hiro formed\n"
+"the new one, but left\n"
+"in disgust at Hiro's\n"
+"dealings with humans."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:42
+msgctxt "character name"
+msgid "ラミア"
+msgstr "Lamia"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:42
+msgctxt "character profile"
+msgid ""
+"夢の世界で人を殺めるという、無界に通じる幻術を使う魔族。\n"
+"仲間のスガタと同様に、新生魔王軍への参加を拒否した。"
+msgstr ""
+"A demon who uses\n"
+"illusions to kill people\n"
+"in their dreams.\n"
+"Like her ally Sugata,\n"
+"she refused to join the\n"
+"new demon army."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:43
+msgctxt "character name"
+msgid "魔族剣士"
+msgstr "Demon Sword"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:43
+msgctxt "character profile"
+msgid ""
+"魔族の戦士。\n"
+"魔族達の能力は総じて高く、兵隊として戦地に赴くと強力な戦力となる。"
+msgstr ""
+"Demon warriors.\n"
+"Demons are able all\n"
+"round and make\n"
+"strong troops."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:44
+msgctxt "character name"
+msgid "魔族アーチャー"
+msgstr "Demon Archer"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:44
+msgctxt "character profile"
+msgid ""
+"魔族の弓矢兵。\n"
+"弓矢を引く力は人間に比べ高い。"
+msgstr ""
+"Demon bowmen.\n"
+"They draw a bow\n"
+"harder than humans\n"
+"can."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:45
+msgctxt "character name"
+msgid "魔族魔法使い"
+msgstr "Demon Mage"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:45
+msgctxt "character profile"
+msgid "魔族特有の高い魔力を用い、魔法攻撃を仕掛けてくる魔術師。"
+msgstr ""
+"Demon magicians who\n"
+"attack with the high\n"
+"magic power of their\n"
+"kind."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:46
+msgctxt "character name"
+msgid "魔族僧侶"
+msgstr "Demon Priest"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:46
+msgctxt "character profile"
+msgid ""
+"魔族の中でも主に回復系の魔法に秀でた者がなる職業。\n"
+"僧侶といっても信仰を持っている者は少ない。"
+msgstr ""
+"Demons gifted at\n"
+"healing magic.\n"
+"Few of these \"priests\"\n"
+"have any faith."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:47
+msgctxt "character name"
+msgid "ヨファン"
+msgstr "Yofan"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:47
+msgctxt "character profile"
+msgid ""
+"歴史上、表舞台にその名を残すことのなかった兵士のひとり。\n"
+"大戦時、まだ少年であった息子のボラは、やがてフクロウの名で各国を渡り歩く腕利きの傭兵へと成長する。\n"
+"また、ヨファンの防具と武器は、孫のエリルへと受け継がれ、次の大戦でその真価を発揮することとなる。"
+msgstr ""
+"A soldier whose name\n"
+"history never recorded.\n"
+"His son Bora grew up\n"
+"to be a famed\n"
+"mercenary, \"the Owl\",\n"
+"and his arms passed\n"
+"to his grandson Eril\n"
+"for the next great war."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:48
+msgctxt "character name"
+msgid "ラーデゥイ"
+msgstr "Radwi"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:48
+msgctxt "character profile"
+msgid ""
+"勇魔戦争において、数々の功績を残し、常に先陣にたって戦い続ける五勇者の一人。\n"
+"その苛烈な戦いぶりから「武神」と呼ばれる。\n"
+"シフォンたち三勇者の師匠でもあり、ジャネスの死後、憎き魔族の殲滅のため、義勇軍を結成し、己の正義を信じて突き進んでいる。"
+msgstr ""
+"One of the Five\n"
+"Heroes, always at the\n"
+"front in the\n"
+"Hero-Demon War,\n"
+"called the \"War God\".\n"
+"Teacher of the Three\n"
+"Heroes, he formed a\n"
+"volunteer army after\n"
+"Janess's death to wipe\n"
+"out the hated demons."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:49
+msgctxt "character name"
+msgid "コリーア"
+msgstr "Coria"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:49
+msgctxt "character profile"
+msgid ""
+"ネバーランドの人々に崇拝される聖神。\n"
+"空より高き処、天界より常に下界の様子を見守っている。\n"
+"その正体は、天魔剣により大地の意思「ヘルガイア」を封じ、最初に神を名乗った人間で、地上に残っていた高度文明を独占し、取り巻きを引き連れ天界へと昇った女性。"
+msgstr ""
+"The holy god\n"
+"worshipped across\n"
+"Neverland, watching\n"
+"from heaven.\n"
+"In truth a human\n"
+"woman who sealed\n"
+"the earth's will,\n"
+"Hellgaia, took the old\n"
+"civilization for herself,\n"
+"and rose to heaven."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:50
+msgctxt "character name"
+msgid "イプシロン"
+msgstr "Epsilon"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:50
+msgctxt "character profile"
+msgid ""
+"智恵と冒険の神。\n"
+"己を高める者を導くと言われている。\n"
+"この属性ゆえに危険に挑む冒険者たちに崇められることが多い。\n"
+"彼が奇跡を起こし、洪水から救った土地をイプシロイアと呼んだり、智恵の神から転じて、町や村にいる長老をイプシロンと呼ぶ場合もある。"
+msgstr ""
+"God of wisdom and\n"
+"adventure, said to\n"
+"guide those who\n"
+"better themselves, so\n"
+"adventurers often\n"
+"worship him. Elders in\n"
+"towns are sometimes\n"
+"called \"Epsilon\" after\n"
+"him."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:51
+msgctxt "character name"
+msgid "ユーロ"
+msgstr "Euro"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:51
+msgctxt "character profile"
+msgid ""
+"コリーア直属の側近である美しき「双女神」の一人。\n"
+"時空を操る力を持っているといわれている。\n"
+"エルフの女王アゼレアを「滅び行く大地の救世主」として期待をかけている。"
+msgstr ""
+"One of Coria's\n"
+"beautiful \"Twin\n"
+"Goddesses\", said to\n"
+"control time and\n"
+"space.\n"
+"She hopes the elf\n"
+"queen Azelea will save\n"
+"the dying land."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:52
+msgctxt "character name"
+msgid "メルセドア"
+msgstr "Mercedoa"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:52
+msgctxt "character profile"
+msgid ""
+"コリーア直属の側近である美しき「双女神」の一人。\n"
+"時空を操る力を持っているといわれている。\n"
+"コリーアに比べ彼女たち双子は地上の人間に対して少し同情的な面を持っている。"
+msgstr ""
+"One of Coria's\n"
+"beautiful \"Twin\n"
+"Goddesses\", said to\n"
+"control time and\n"
+"space.\n"
+"Unlike Coria, the twins\n"
+"feel some sympathy\n"
+"for the humans below."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:53
+msgctxt "character name"
+msgid "アイラ"
+msgstr "Aira"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:53
+msgctxt "character profile"
+msgid ""
+"コリーアはヒロを抹殺しようと、死んだヒロの母親（マリア）の体を利用した戦士を作り出した。\n"
+"アイラと名づけられた彼女は優秀な戦士で、神に与えられた魔力と「神槍ハーケン・メテオール」を自在に操る。"
+msgstr ""
+"To kill Hiro, Coria\n"
+"made a warrior from\n"
+"the body of Hiro's\n"
+"dead mother, Maria.\n"
+"Named Aira, she\n"
+"wields god-given\n"
+"magic and the divine\n"
+"spear Haken Meteor."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:54
+msgctxt "character name"
+msgid "バードマン"
+msgstr "Birdman"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:54
+msgctxt "character profile"
+msgid ""
+"バードマン達の主力兵。\n"
+"背中の翼で飛行する事ができ、槍攻撃を得意としている。"
+msgstr ""
+"Core soldiers of the\n"
+"birdmen.\n"
+"They fly on the wings\n"
+"on their backs and\n"
+"fight with spears."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:55
+msgctxt "character name"
+msgid "ブルマク"
+msgstr "Burumak"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:55
+msgctxt "character profile"
+msgid ""
+"かつてはボルホコ山に住むバードマンたちの長だったが、現在は崇拝する神コリーアの使徒として戦いに参加している。\n"
+"人間達に関わることを嫌い、姿を現すことは滅多にない。"
+msgstr ""
+"Once chief of the\n"
+"birdmen of Mt.\n"
+"Borhoko, now he\n"
+"fights as an apostle of\n"
+"Coria, the god he\n"
+"worships. He hates\n"
+"dealing with humans\n"
+"and rarely shows\n"
+"himself."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:56
+msgctxt "character name"
+msgid "タレル"
+msgstr "Tarel"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:56
+msgctxt "character profile"
+msgid ""
+"バードマンたちをまとめる部隊長でブルマクの補佐として活躍している。\n"
+"風の声を聞き、自由に操るという才覚を有している。"
+msgstr ""
+"A birdman captain\n"
+"who assists Burumak.\n"
+"He can hear the voice\n"
+"of the wind and\n"
+"command it."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:57
+msgctxt "character name"
+msgid "ジャールガ"
+msgstr "Jarga"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:57
+msgctxt "character profile"
+msgid ""
+"タレル同様にバードマンの部隊長の一人。\n"
+"黒服に身を包んで戦う姿は「ボルホコの黒鷲」と呼ばれ恐れられている。"
+msgstr ""
+"A birdman captain like\n"
+"Tarel. Clad in black in\n"
+"battle, he is feared as\n"
+"\"the Black Eagle of\n"
+"Borhoko\"."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:58
+msgctxt "character name"
+msgid "クールクム"
+msgstr "Kurukum"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:58
+msgctxt "character profile"
+msgid ""
+"ブルマクをバードマンの長として慕う元気な娘。\n"
+"地に足の付かない性格そのままに、いつも風に身を委ねての散歩を楽しんでいる。\n"
+"聖域ボルホコを長い間守ってきた名家の出身。"
+msgstr ""
+"A lively girl who\n"
+"adores Burumak as\n"
+"chief of the birdmen.\n"
+"As flighty as she\n"
+"seems, she loves\n"
+"drifting on the wind.\n"
+"She comes from a\n"
+"family that has long\n"
+"guarded holy Borhoko."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:59
+msgctxt "character name"
+msgid "大蛇丸"
+msgstr "Orochimaru"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:59
+msgctxt "character profile"
+msgid ""
+"人呼んで「極東の飛竜」\n"
+"性格は豪放磊落で細かいことは気にしない。\n"
+"酒と女を好む遊び人気質だが、愛刀「昇陽」を握らせたらケンカで右に出る者は無いほどの豪傑。"
+msgstr ""
+"Called \"the Far East\n"
+"Wyvern\", bold and\n"
+"carefree.\n"
+"He loves wine and\n"
+"women, but with his\n"
+"sword Shoyo in hand\n"
+"no one can beat him\n"
+"in a fight."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:60
+msgctxt "character name"
+msgid "蓮撃"
+msgstr "Rengeki"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:60
+msgctxt "character profile"
+msgid ""
+"大蛇丸に幼い頃からお目付け役として仕えている腹心。\n"
+"大蛇丸を君主にまで導いた歴戦の参謀で、主が最も信頼を置く人物。\n"
+"かつてのムロマチ統一戦において、サトーと戦い左目を奪われた。"
+msgstr ""
+"Orochimaru's guardian\n"
+"since childhood and\n"
+"his most trusted aide.\n"
+"A veteran strategist\n"
+"who made him a ruler,\n"
+"he lost his left eye to\n"
+"Sato in Muromachi's\n"
+"War of Unification."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:61
+msgctxt "character name"
+msgid "新山"
+msgstr "Niiyama"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:61
+msgctxt "character profile"
+msgid ""
+"ムロマチ出身の破戒僧。\n"
+"戦いを好み、ムロマチ統一戦では大蛇丸に破れ、それ以来、臣下として従っている。"
+msgstr ""
+"A renegade monk\n"
+"from Muromachi who\n"
+"loves to fight.\n"
+"Beaten by Orochimaru\n"
+"in the War of\n"
+"Unification, he has\n"
+"served him since."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:62
+msgctxt "character name"
+msgid "不如帰"
+msgstr "Hototogisu"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:62
+msgctxt "character profile"
+msgid ""
+"大蛇丸に仕えるくノ一。\n"
+"常に影ながら大蛇丸を支えている。\n"
+"かつて独立勢力であった月組忍軍に所属しており\n"
+"同軍にいたサトーと恋仲にあった。\n"
+"そしてムロマチ統一戦に破れた月組は大蛇丸の傘下へ入った。"
+msgstr ""
+"A kunoichi who\n"
+"supports Orochimaru\n"
+"from the shadows.\n"
+"Once of the Moon\n"
+"Clan and Sato's lover\n"
+"there, she joined\n"
+"Orochimaru when the\n"
+"Moon Clan lost the\n"
+"war."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:63
+msgctxt "character name"
+msgid "忍者"
+msgstr "Ninja"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:63
+msgctxt "character profile"
+msgid ""
+"極東の島国ムロマチに存在する特殊な兵隊。\n"
+"主に隠密行動を得意としているが、戦闘時にも貴重な戦力として扱われている。"
+msgstr ""
+"Special troops of\n"
+"Muromachi, the island\n"
+"nation of the Far East.\n"
+"Masters of stealth,\n"
+"also valued in open\n"
+"battle."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:64
+msgctxt "character name"
+msgid "足軽"
+msgstr "Ashigaru"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:64
+msgctxt "character profile"
+msgid ""
+"ムロマチ国の主力兵。\n"
+"どんな戦場においても恐れることなく、主人に命を捧げる。"
+msgstr ""
+"Core soldiers of\n"
+"Muromachi.\n"
+"Fearless on any\n"
+"battlefield, they give\n"
+"their lives for their\n"
+"lord."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:65
+msgctxt "character name"
+msgid "火縄兵"
+msgstr "Musketeer"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:65
+msgctxt "character profile"
+msgid ""
+"ムロマチ国が生み出した特殊な銃器「火縄銃」を用いて戦闘する兵隊。\n"
+"間接攻撃を得意とする。"
+msgstr ""
+"Soldiers who fight\n"
+"with the matchlock, a\n"
+"special gun made in\n"
+"Muromachi.\n"
+"Good at attacking\n"
+"from range."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:66
+msgctxt "character name"
+msgid "ムロマチ僧"
+msgstr "Monk"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:66
+msgctxt "character profile"
+msgid "彼等ムロマチ僧は他国の「僧」たちとは異なり、肉弾戦に特化した能力を備えている。"
+msgstr ""
+"Unlike monks\n"
+"elsewhere, the monks\n"
+"of Muromachi are\n"
+"trained for\n"
+"hand-to-hand\n"
+"combat."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:67
+msgctxt "character name"
+msgid "ザーフラク"
+msgstr "Zarflak"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:67
+msgctxt "character profile"
+msgid ""
+"ネバーランド随一の強国\n"
+"「フラウスター」の王。\n"
+"軍略、知略、武芸など、あらゆる才覚に長けた乱世の雄で、「覇王」と称されている。\n"
+"大魔王ジャネスの死によって、魔物の襲撃がなくなったのを機に、大帝国建設のため、大陸の領土拡大を狙っている。"
+msgstr ""
+"King of Flaustar, the\n"
+"mightiest nation in\n"
+"Neverland, called \"the\n"
+"Overlord\"\n"
+"for his gifts in war,\n"
+"strategy and arms.\n"
+"With Janess dead and\n"
+"the monsters quiet, he\n"
+"seeks to build a great\n"
+"empire."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:68
+msgctxt "character name"
+msgid "グリドフ"
+msgstr "Gridov"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:68
+msgctxt "character profile"
+msgid ""
+"フラウスター兵団第一突撃騎兵団長。\n"
+"兵団の誇る大騎士団を統率する有能な上官であるとともに、ザーフラクが最も信頼する部下。\n"
+"彼の祖父は魔族であり、彼の中には魔族の血が流れている。"
+msgstr ""
+"Captain of Flaustar's\n"
+"1st Assault Cavalry\n"
+"and Zarflak's most\n"
+"trusted man.\n"
+"He leads the army's\n"
+"great knights. His\n"
+"grandfather was a\n"
+"demon, so demon\n"
+"blood runs in him."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:69
+msgctxt "character name"
+msgid "ドミニム"
+msgstr "Dominim"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:69
+msgctxt "character profile"
+msgid ""
+"フラウスター兵団第一重装歩兵団長。\n"
+"グリドフの後方をささえる部隊長の一人。\n"
+"交渉能力に長けており、軍事だけでなく政治の面でも活躍している。"
+msgstr ""
+"Captain of Flaustar's\n"
+"1st Heavy Infantry,\n"
+"backing up Gridov.\n"
+"A skilled negotiator, he\n"
+"shines in politics as\n"
+"well as war."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:70
+msgctxt "character name"
+msgid "ゲムルグ"
+msgstr "Gemlug"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:70
+msgctxt "character profile"
+msgid ""
+"フラウスター兵団第二重装歩兵団長。\n"
+"兵力に任せた力押しを得意としている。"
+msgstr ""
+"Captain of Flaustar's\n"
+"2nd Heavy Infantry.\n"
+"He prefers to win by\n"
+"sheer numbers."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:71
+msgctxt "character name"
+msgid "ギャリン"
+msgstr "Gyarin"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:71
+msgctxt "character profile"
+msgid ""
+"フラウスター兵団第二突撃騎兵団長。\n"
+"高い外交手腕をザーフラクに買われている。"
+msgstr ""
+"Captain of Flaustar's\n"
+"2nd Assault Cavalry.\n"
+"Zarflak values his\n"
+"diplomatic skill."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:72
+msgctxt "character name"
+msgid "ジルオン"
+msgstr "Zillion"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:72
+msgctxt "character profile"
+msgid ""
+"フラウスター兵団の参謀で君主ザーフラクの智恵袋として活躍している。\n"
+"自らが前線に立って戦うことは滅多にない。"
+msgstr ""
+"Flaustar's strategist\n"
+"and Zarflak's chief\n"
+"advisor.\n"
+"He rarely fights on the\n"
+"front line himself."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:73
+msgctxt "character name"
+msgid "ジャドウ"
+msgstr "Jadow"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:73
+msgctxt "character profile"
+msgid ""
+"大魔王ジャネスの負の念から生まれた魔界獣。\n"
+"幼い頃に捨てられ、拾って育ててくれた母親も人間の迫害を受けて殺されている。\n"
+"それによって人間に深い憎しみを抱くようになり\n"
+"自らを魔王と称して軍を結集させる。"
+msgstr ""
+"A demon beast born\n"
+"of Janess's dark\n"
+"thoughts. Abandoned\n"
+"as a child, he saw the\n"
+"mother who raised\n"
+"him killed by humans.\n"
+"Hating humans, he\n"
+"named himself Demon\n"
+"King and raised an\n"
+"army."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:74
+msgctxt "character name"
+msgid "リトル・スノー"
+msgstr "Little Snow"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:74
+msgctxt "character profile"
+msgid ""
+"本名「斎藤小雪」。\n"
+"異界チキュウの女子高生だったが、ネバーランドに召喚され、ルネージュ国の女王となる。\n"
+"当初はジャドウを恐れていたが、次第に彼の奔放な生き方に惹かれていく事になる。"
+msgstr ""
+"Real name Koyuki\n"
+"Saito. A schoolgirl\n"
+"from the other world,\n"
+"Earth, summoned to\n"
+"Neverland to be\n"
+"queen of Lunage. She\n"
+"feared Jadow at first,\n"
+"but came to love his\n"
+"free way of life."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:75
+msgctxt "character name"
+msgid "ウルフマン"
+msgstr "Wolfman"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:75
+msgctxt "character profile"
+msgid ""
+"森に住む半人半獣のモンスター。\n"
+"常に餌を求めて森を彷徨い、抵抗力の弱い人間を好んで襲う。"
+msgstr ""
+"A half-beast monster\n"
+"of the forest. It roams\n"
+"for food and likes to\n"
+"attack weak humans."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:76
+msgctxt "character name"
+msgid "グリーザ"
+msgstr "Greeza"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:76
+msgctxt "character profile"
+msgid ""
+"コリーア神を盲信する聖騎士で、魔族打倒に邁進する大陸屈指の武人。\n"
+"戦場では第一聖騎士団を率い、自らも剣を取り先陣を切る。\n"
+"元聖騎士で、新生魔王軍のザキフォンとは、かつて親友だったが、コリーアに対する意見の食い違いから、袂を分つ。"
+msgstr ""
+"A holy knight blindly\n"
+"devoted to Coria, one\n"
+"of the continent's best,\n"
+"who leads the 1st\n"
+"Holy Knights against\n"
+"the demons. He and\n"
+"Zakifon were close\n"
+"friends until they split\n"
+"over Coria."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:77
+msgctxt "character name"
+msgid "シャロン"
+msgstr "Sharon"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:77
+msgctxt "character profile"
+msgid ""
+"騎士団シリニーグに所属する神官兵。ザキフォンやリガインは彼女を慕っていたが、彼女自身はグリーザに抱いているほのかな慕情を伝えられずにいた。\n"
+"後に地域紛争に巻き込まれ生涯を閉じるが、その間際に娘ロージィを、戦友リューハインに託す。"
+msgstr ""
+"A priest-soldier of\n"
+"Sirinig, loved by\n"
+"Zakifon and Rigain,\n"
+"who never told Greeza\n"
+"of her feelings for him.\n"
+"Dying in a border war,\n"
+"she left her daughter\n"
+"Rosie to her comrade\n"
+"Ryuhain."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:78
+msgctxt "character name"
+msgid "リガイン"
+msgstr "Rigain"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:78
+msgctxt "character profile"
+msgid ""
+"騎士団シリニーグ、第二聖騎士団を率いる槍術使い。\n"
+"性格には多少難があるが\n"
+"その確かな実力で騎士団を支えている。\n"
+"自分とは正反対な性格のグリーザを尊敬してる。"
+msgstr ""
+"A lancer who leads\n"
+"Sirinig's 2nd Holy\n"
+"Knights.\n"
+"Difficult, but his real\n"
+"skill holds the order\n"
+"up.\n"
+"He admires Greeza, his\n"
+"opposite in every way."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:79
+msgctxt "character name"
+msgid "ナイト"
+msgstr "Knight"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:79
+msgctxt "character profile"
+msgid "人間の兵士達の中で武勲を上げた者達は、「ナイト」と呼ばれ部隊長などの役職を与えられてる。"
+msgstr ""
+"Human soldiers who\n"
+"earn honors in battle\n"
+"are called \"knights\"\n"
+"and made captains\n"
+"and such."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:80
+msgctxt "character name"
+msgid "魔族市民（母）"
+msgstr "Citizen (Mom)"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:80
+#: AI/AIDESC.STR:CHAR.ADF:81
+#: AI/AIDESC.STR:CHAR.ADF:82
+#: AI/AIDESC.STR:CHAR.ADF:83
+msgctxt "character profile"
+msgid "小さな村で平和に暮らしている魔族の一家。"
+msgstr ""
+"A demon family living\n"
+"in peace in a small\n"
+"village."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:81
+msgctxt "character name"
+msgid "魔族市民（男）"
+msgstr "Citizen (Man)"
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:82
+msgctxt "character name"
+msgid "魔族市民（女）"
+msgstr "Citizen (Wom.)"
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:83
+msgctxt "character name"
+msgid "魔族市民（子供）"
+msgstr "Citizen (Kid)"
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:84
+msgctxt "character name"
+msgid "真ジャドウ"
+msgstr "True Jadow"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:84
+msgctxt "character profile"
+msgid "ジャドウが憎しみの感情に飲み込まれた時、体に変化が起こり、魔界獣としての強暴な本性をさらけ出す。"
+msgstr ""
+"When hatred swallows\n"
+"Jadow, his body\n"
+"changes and bares his\n"
+"savage nature as a\n"
+"demon beast."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:85
+msgctxt "character name"
+msgid "アゼレア"
+msgstr "Azelea"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:85
+msgctxt "character profile"
+msgid ""
+"人との交わりを絶っている「ウッドエルフ族」の司祭長。\n"
+"魔力に秀でるエルフの中でも彼女の才能は他の追随を許さない。\n"
+"その絶大な魔力から、奇跡を呼ぶ「森の聖女」と呼ばれており、見かけに寄らず軍略の才も備えている。"
+msgstr ""
+"High priestess of the\n"
+"Wood Elves, who shun\n"
+"humans.\n"
+"Unmatched in magic\n"
+"even among elves, she\n"
+"is called the\n"
+"miracle-working\n"
+"\"Forest Saint\", and is a\n"
+"fine strategist besides."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:86
+msgctxt "character name"
+msgid "ファバージュ"
+msgstr "Faberge"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:86
+msgctxt "character profile"
+msgid ""
+"深緑エルフ軍の主力歩兵部隊を率いる部隊長。\n"
+"才能はあるが、実戦経験が少ないため、アゼレアの兄アイスバーグのように強くなりたいと思っている。"
+msgstr ""
+"Captain of the elf\n"
+"army's main infantry.\n"
+"Talented but green,\n"
+"she wants to become\n"
+"as strong as Azelea's\n"
+"brother Iceberg."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:87
+msgctxt "character name"
+msgid "スタリナ"
+msgstr "Starina"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:87
+msgctxt "character profile"
+msgid ""
+"森の古木から生まれた幼い妖精。\n"
+"アゼレア、ファバージュになついている。\n"
+"森の動物達とは友達で、\n"
+"いつも彼女の周囲には、\n"
+"たくさんの動物がついてまわっている。"
+msgstr ""
+"A young fairy born\n"
+"from an old forest\n"
+"tree, fond of Azelea\n"
+"and Faberge. She is\n"
+"friends with the forest\n"
+"animals, and many\n"
+"always follow her\n"
+"around."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:88
+msgctxt "character name"
+msgid "アイスバーグ"
+msgstr "Iceberg"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:88
+msgctxt "character profile"
+msgid ""
+"女王アゼレアの実の兄で\n"
+"妹を影で支えている参謀役。\n"
+"現在エルフ軍は二つに分かれているが、敵であるダークエルフの女王リーガルリリーとは相思相愛の仲。"
+msgstr ""
+"Queen Azelea's\n"
+"brother, who supports\n"
+"her from the shadows.\n"
+"The elves are split, yet\n"
+"he and Regal Lily,\n"
+"queen of the enemy\n"
+"Dark Elves, love each\n"
+"other."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:89
+msgctxt "character name"
+msgid "プロミネント"
+msgstr "Prominent"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:89
+msgctxt "character profile"
+msgid ""
+"かつてウッドエルフに反旗をひるがえし、独立をしたダークエルフの王。\n"
+"妹のリーガルリリーの失踪をアゼレアやアイスバーグらウッドエルフの謀略だと決め付け、彼らを殲滅せんと戦いを続けてきた。"
+msgstr ""
+"King of the Dark\n"
+"Elves, who broke away\n"
+"from the Wood Elves.\n"
+"Sure that his sister\n"
+"Regal Lily's\n"
+"disappearance was\n"
+"their plot, he fights to\n"
+"wipe them out."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:90
+msgctxt "character name"
+msgid "ブルームーン"
+msgstr "Blue Moon"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:90
+msgctxt "character profile"
+msgid ""
+"ダークエルフ軍の部隊長の一人。\n"
+"同じ部隊長でもあるシーフォームをライバル視しており、戦いに自分なりの美学を持っている。"
+msgstr ""
+"A Dark Elf captain\n"
+"who sees fellow\n"
+"captain Seafoam as a\n"
+"rival.\n"
+"He has his own\n"
+"aesthetic of battle."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:91
+msgctxt "character name"
+msgid "シーフォーム"
+msgstr "Seafoam"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:91
+msgctxt "character profile"
+msgid ""
+"ダークエルフ軍の部隊長の一人。\n"
+"人を殺すことに快感を覚え、興奮すると誰も手が付けられなくなる。\n"
+"この凶暴性により、仲間内でも好んで近づくものがいない。"
+msgstr ""
+"A Dark Elf captain\n"
+"who enjoys killing;\n"
+"once excited, no one\n"
+"can stop her. Even her\n"
+"comrades keep their\n"
+"distance."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:92
+msgctxt "character name"
+msgid "ゲラ"
+msgstr "Gera"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:92
+msgctxt "character profile"
+msgid ""
+"「死神」の異名を持つ、魔族の密偵。\n"
+"元魔将軍ルドーラの命を受け、ダークエルフ軍に身をおいている。\n"
+"彼に与えられた使命は\n"
+"プロミネントを利用し、アゼレアを手中に収めるというもの。"
+msgstr ""
+"A demon spy called\n"
+"\"the Reaper\". On the\n"
+"orders of Rudora, he\n"
+"joined the Dark Elves\n"
+"to use Prominent to\n"
+"get Azelea into his\n"
+"hands."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:93
+msgctxt "character name"
+msgid "エルフ兵"
+msgstr "Elf Soldier"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:93
+msgctxt "character profile"
+msgid "強力な魔力と高い知能、すばやい攻撃を得意とするエルフたちの主力兵。"
+msgstr ""
+"Core elf troops with\n"
+"strong magic, high\n"
+"intellect and quick\n"
+"attacks."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:94
+msgctxt "character name"
+msgid "エルフ僧"
+msgstr "Elf Priest"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:94
+msgctxt "character profile"
+msgid "元々、回復魔法の得意なエルフ達の中でも、特に秀でた能力を持った者たち。"
+msgstr ""
+"The most gifted of the\n"
+"elves, who are already\n"
+"skilled at healing\n"
+"magic."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:95
+msgctxt "character name"
+msgid "ダークエルフ兵"
+msgstr "Dark Elf Soldier"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:95
+msgctxt "character profile"
+msgid ""
+"本来戦闘を嫌うエルフ族\n"
+"の中でも、好戦的である\n"
+"ダークエルフ達。\n"
+"戦士になる事を望む彼ら\n"
+"は総じて能力が高い。"
+msgstr ""
+"Dark Elves are the\n"
+"warlike ones among\n"
+"the peace-loving elves.\n"
+"Those who become\n"
+"warriors are very able."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:96
+msgctxt "character name"
+msgid "ダークエルフ僧"
+msgstr "Dark Elf Priest"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:96
+msgctxt "character profile"
+msgid "ダークエルフ達の中で魔力の高い者しかなれない僧侶。"
+msgstr ""
+"Priests only Dark Elves\n"
+"with high magic can\n"
+"become."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:97
+#: AI/AIDESC.STR:CHAR.ADF:98
+#: AI/AIDESC.STR:CHAR.ADF:99
+msgctxt "character name"
+msgid "魔族兵"
+msgstr "Demon Soldier"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:97
+#: AI/AIDESC.STR:CHAR.ADF:98
+#: AI/AIDESC.STR:CHAR.ADF:99
+msgctxt "character profile"
+msgid ""
+"高等な魔族達の使い魔。\n"
+"怪力の持ち主で、強力な打撃を武器に襲いかかってくる。"
+msgstr ""
+"Familiars of high\n"
+"demons.\n"
+"Monstrously strong,\n"
+"they attack with heavy\n"
+"blows."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:100
+msgctxt "character name"
+msgid "ルドーラ"
+msgstr "Rudora"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:100
+msgctxt "character profile"
+msgid ""
+"魔王軍五魔将の一人。\n"
+"天界にいた頃から大魔王ジャネスの側近として活躍していた。昔から、術者の魂と己を重ね合わせる事で力を得る秘術「強制進化（操魂）」を繰り返しており、自分好みの美しい女性と「強制進化（操魂）」を遂げることに執着している。"
+msgstr ""
+"One of the Five\n"
+"Demon Generals,\n"
+"Janess's aide since\n"
+"heaven.\n"
+"He gains power by\n"
+"\"forced evolution\",\n"
+"fusing with souls, and\n"
+"is obsessed with doing\n"
+"it with beautiful\n"
+"women."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:101
+#: AI/AIDESC.STR:CHAR.ADF:102
+#: AI/AIDESC.STR:CHAR.ADF:103
+msgctxt "character name"
+msgid "重魔族兵"
+msgstr "Heavy Demon"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:101
+#: AI/AIDESC.STR:CHAR.ADF:102
+#: AI/AIDESC.STR:CHAR.ADF:103
+msgctxt "character profile"
+msgid ""
+"ルドーラ直属の魔族兵。\n"
+"分厚い肉厚を盾に、優れた耐久性を発揮する。\n"
+"知能が低く、力任せに攻撃を繰り出してくる。"
+msgstr ""
+"Rudora's own demon\n"
+"soldiers. Their thick\n"
+"flesh makes them very\n"
+"tough. Not bright, they\n"
+"attack with brute\n"
+"force."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:104
+msgctxt "character name"
+msgid "強化ルドーラ"
+msgstr "Rudora+"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:104
+msgctxt "character profile"
+msgid "エルフの女王アゼレアの力を吸収し、強制的に進化したルドーラの姿。"
+msgstr ""
+"Rudora after\n"
+"absorbing the elf\n"
+"queen Azelea's power\n"
+"through forced\n"
+"evolution."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:105
+msgctxt "character name"
+msgid "ドリファン帝"
+msgstr "Dorifan"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:105
+msgctxt "character profile"
+msgid ""
+"聖神コリーアを崇める、コリーア教徒の頂点にして光の法王。\n"
+"コリーアが密かに行っている「強制進化」の片棒を担ぎ、自らも恩恵を得て寿命を延ばしている。\n"
+"かつてはグリーザやザキフォンなども彼の配下であった。"
+msgstr ""
+"Pope of light and head\n"
+"of the Coria faith. He\n"
+"helps Coria with her\n"
+"secret \"forced\n"
+"evolution\" and uses it\n"
+"to extend his own life.\n"
+"Greeza and Zakifon\n"
+"once served him."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:106
+msgctxt "character name"
+msgid "ウェイブ"
+msgstr "Wave"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:106
+msgctxt "character profile"
+msgid ""
+"人間を極めし者、別名\n"
+"「闘神」。\n"
+"かつて登頂をしたスペクトラルタワーの頂上に辿り着き、強大な力と凄まじいまでの知識を得る。\n"
+"しかし、得た力が大きすぎて魔法力が暴走し、\n"
+"大陸の２５％と彼の精神\n"
+"を崩壊させてしまう。"
+msgstr ""
+"The pinnacle of\n"
+"humanity, the \"War\n"
+"God\". He reached the\n"
+"top of the Spectral\n"
+"Tower and gained\n"
+"vast power and\n"
+"knowledge, but it went\n"
+"wild, ruining a quarter\n"
+"of the land and his\n"
+"mind."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:107
+msgctxt "character name"
+msgid "ミューファ"
+msgstr "Myufa"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:107
+msgctxt "character profile"
+msgid ""
+"コリーア信仰の法王ドリファン帝に仕える神官。\n"
+"幼少の頃から教会に勤めており、若くして神官長補佐にまでなった優秀な女性。"
+msgstr ""
+"A priestess serving\n"
+"Pope Dorifan. In the\n"
+"church since\n"
+"childhood, she became\n"
+"assistant to the high\n"
+"priestess while still\n"
+"young."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:108
+msgctxt "character name"
+msgid "シズファ"
+msgstr "Shizfa"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:108
+msgctxt "character profile"
+msgid ""
+"二人の神官補佐である、ミューファとクレファをまとめる神官長。\n"
+"まだ幼さの残る二人を不安げに見つめているが、彼女たちの素質には全幅の信頼を寄せている。"
+msgstr ""
+"High priestess over\n"
+"her two assistants,\n"
+"Myufa and Clefa.\n"
+"She worries over the\n"
+"young pair, but fully\n"
+"trusts their talent."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:109
+msgctxt "character name"
+msgid "クレファ"
+msgstr "Clefa"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:109
+msgctxt "character profile"
+msgid ""
+"同い年のミューファと共にコリーア信仰の神官補佐を務めている。\n"
+"おてんばで何かと問題を起こすトラブルメーカーだが、武術の実力においては他の神官補佐より群を抜いて高い。"
+msgstr ""
+"Assistant priestess\n"
+"along with Myufa, who\n"
+"is her age.\n"
+"A tomboy and\n"
+"troublemaker, but far\n"
+"better at combat than\n"
+"the other assistants."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:110
+msgctxt "character name"
+msgid "聖騎士"
+msgstr "Holy Knight"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:110
+msgctxt "character profile"
+msgid ""
+"コリーア教を崇拝する騎士。\n"
+"コリーア神殿を守る彼らは、他の騎士とは異なり「聖騎士」と呼ばれている。"
+msgstr ""
+"Knights of the Coria\n"
+"faith who guard her\n"
+"temple, called \"holy\n"
+"knights\" unlike other\n"
+"knights."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:111
+#: AI/AIDESC.STR:CHAR.ADF:117
+#: AI/AIDESC.STR:CHAR.ADF:118
+#: AI/AIDESC.STR:CHAR.ADF:119
+msgctxt "character name"
+msgid "天使"
+msgstr "Angel"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:111
+#: AI/AIDESC.STR:CHAR.ADF:117
+#: AI/AIDESC.STR:CHAR.ADF:118
+#: AI/AIDESC.STR:CHAR.ADF:119
+msgctxt "character profile"
+msgid ""
+"聖神コリーアたちと共に天界に住む天使たち。\n"
+"コリーアの忠実な下僕として戦場に降臨する。"
+msgstr ""
+"Angels who live in\n"
+"heaven with Coria.\n"
+"Her loyal servants,\n"
+"they descend to the\n"
+"battlefield."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:112
+msgctxt "character name"
+msgid "アル"
+msgstr "Al"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:112
+msgctxt "character profile"
+msgid ""
+"サンライオ出身の少女。\n"
+"辛い毎日を過ごしていた彼女は、若き日のウェイブに励まされ、前を向き胸を張って生きて行くことを約束する。\n"
+"かつてウェイブもそんな彼女の姿を見て、タワーの踏破を決意した。"
+msgstr ""
+"A girl from Sunrio.\n"
+"Cheered on by the\n"
+"young Wave in her\n"
+"hard life, she promised\n"
+"to live with her head\n"
+"held high.\n"
+"Seeing her, Wave\n"
+"resolved to conquer\n"
+"the Tower."
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:113
+msgctxt "character profile"
+msgid ""
+"ブリモリンの洗脳が解けて正気を取り戻したグロミュー。\n"
+"伝説の五勇者の一人として、己の信念の元、他の勇者らと共に魔族の殲滅に命を掛ける。"
+msgstr ""
+"Gromew, freed from\n"
+"Brimorin's\n"
+"brainwashing.\n"
+"As one of the\n"
+"legendary Five Heroes,\n"
+"he stakes his life on\n"
+"wiping out the demons\n"
+"with the other heroes."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:114
+msgctxt "character name"
+msgid "グレイ"
+msgstr "Gray"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:114
+msgctxt "character profile"
+msgid ""
+"伝説の五勇者の一人で、結束の精神的支柱。\n"
+"その戦いぶりから「静かなる孤狼」の二つ名で呼ばれ、魔族から恐れられている。"
+msgstr ""
+"One of the legendary\n"
+"Five Heroes and their\n"
+"spiritual pillar.\n"
+"For how he fights,\n"
+"demons fear him as\n"
+"\"the Silent Lone Wolf\"."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:115
+msgctxt "character name"
+msgid "ザップ･ロイ"
+msgstr "Zap Roy"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:115
+msgctxt "character profile"
+msgid ""
+"かつて繰り広げられた魔族と人間との戦争「勇魔戦争」を戦い抜いた伝説の五勇者の一人。\n"
+"時と空間を操る時空魔導士。"
+msgstr ""
+"One of the legendary\n"
+"Five Heroes who\n"
+"fought through the\n"
+"Hero-Demon War. A\n"
+"sorcerer of time and\n"
+"space."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:116
+msgctxt "character name"
+msgid "ミリオン"
+msgstr "Million"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:116
+msgctxt "character profile"
+msgid ""
+"伝説の五勇者の一人で、メンバーの最年長。\n"
+"若き日のグレイやラーデゥイの才能を見抜き、勇者へと育て上げた。"
+msgstr ""
+"One of the legendary\n"
+"Five Heroes and the\n"
+"oldest.\n"
+"He saw the talent of\n"
+"young Gray and Radwi\n"
+"and raised them as\n"
+"heroes."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:120
+msgctxt "character name"
+msgid "強化コリーア"
+msgstr "Coria+"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:120
+msgctxt "character profile"
+msgid "イプシロン・ユーロ・メルセドアの三神を取り込み、強大な力を得たコリーア究極の姿。"
+msgstr ""
+"Coria's ultimate form,\n"
+"made mighty by\n"
+"absorbing the three\n"
+"gods Epsilon, Euro\n"
+"and Mercedoa."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:121
+msgctxt "character name"
+msgid "ネクスト"
+msgstr "Next"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:121
+msgctxt "character profile"
+msgid ""
+"自然のバランスを崩したネバーランドの淘汰を考える、大宇宙の意志が、人の姿となって現れた自然神。\n"
+"ネクストの存在と目的を知った、聖神コリーアやイプシロンは、彼への対応に頭を悩ましている。"
+msgstr ""
+"A nature god, the will\n"
+"of the cosmos in\n"
+"human form, who\n"
+"thinks to cull\n"
+"Neverland for\n"
+"upsetting nature's\n"
+"balance.\n"
+"Coria and Epsilon\n"
+"puzzle over how to\n"
+"deal with him."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:122
+msgctxt "character name"
+msgid "ロゼ"
+msgstr "Rose"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:122
+msgctxt "character profile"
+msgid ""
+"魔族の血を引く少女で、人間達の迫害に遭い最愛の義母と義妹を殺されている。\n"
+"その事件をきっかけに、彼女は世界を憎み、全ての者達を滅ぼすため戦いを始めた。"
+msgstr ""
+"A girl of demon blood\n"
+"whose beloved foster\n"
+"mother and sister\n"
+"were killed by humans.\n"
+"Since then she hates\n"
+"the world and fights\n"
+"to destroy everyone."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:123
+msgctxt "character name"
+msgid "エリル"
+msgstr "Eril"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:123
+msgctxt "character profile"
+msgid ""
+"フレッドバーン国の\n"
+"ロージィ姫と恋に落ちた\n"
+"一介の騎士。\n"
+"一度は国を治めようとしたが、国王という重圧に耐えられず逃げ出してしまう。"
+msgstr ""
+"A simple knight who\n"
+"fell in love with\n"
+"Princess Rosie of\n"
+"Fredburn.\n"
+"He tried to rule the\n"
+"country once, but\n"
+"could not bear the\n"
+"weight of the crown\n"
+"and ran away."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:124
+msgctxt "character name"
+msgid "ウェレス"
+msgstr "Welles"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:124
+msgctxt "character profile"
+msgid ""
+"海を渡った別大陸の王都リーディスの街を守る、リーディス警護団の団員で、戦時には王国軍の戦士として参戦する予備兵でもある。\n"
+"剣の腕は一流。\n"
+"その剣筋は疾風のごとく素早く、人々からは『戦場に吹く一陣の風』と呼ばれている。　"
+msgstr ""
+"A member of the\n"
+"Leadis Guard, who\n"
+"protect the royal city\n"
+"of Leadis across the\n"
+"sea. A first-class\n"
+"swordsman, his blade\n"
+"is so swift he is called\n"
+"\"a gust of wind on the\n"
+"battlefield\"."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:125
+msgctxt "character name"
+msgid "ジナ"
+msgstr "Gina"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:125
+msgctxt "character profile"
+msgid ""
+"ネバーランド大陸の東に位置する別大陸ロストグラウンド。\n"
+"その大陸にあるドラバニア帝国騎士団の第八部隊長を務めている女騎士。\n"
+"剣技に長けており、好戦的な性格を持つ。"
+msgstr ""
+"Captain of the 8th\n"
+"unit of the Dravanian\n"
+"Imperial Knights on\n"
+"Lost Ground, a\n"
+"continent east of\n"
+"Neverland.\n"
+"A skilled and warlike\n"
+"swordswoman."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:130
+msgctxt "character name"
+msgid "魔族狂戦士"
+msgstr "Demon Fury"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:130
+msgctxt "character profile"
+msgid "魔族の戦士達の中でも特に優れた戦闘能力を持つ者がなるエリート戦士。"
+msgstr ""
+"Elite warriors chosen\n"
+"from the most able of\n"
+"the demon fighters."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:131
+msgctxt "character name"
+msgid "アリウェス"
+msgstr "Ariwes"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:131
+msgctxt "character profile"
+msgid ""
+"ジャドウにより送り込まれた、ヒロたちを狙う刺客の一人。\n"
+"一見物静かな騎士だが、秘めている実力は五魔将にひけをとらない。"
+msgstr ""
+"An assassin sent by\n"
+"Jadow after Hiro and\n"
+"the others.\n"
+"A quiet-looking knight\n"
+"whose hidden power\n"
+"rivals the Five Demon\n"
+"Generals."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:132
+msgctxt "character name"
+msgid "シーグライド"
+msgstr "Seaglide"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:132
+msgctxt "character profile"
+msgid ""
+"ジャドウにより送り込まれた、ヒロたちを狙う刺客の一人。\n"
+"普段は冷静沈着だが、名のある武人に出会うと自らの沸き立つ血を抑えられなくなる。"
+msgstr ""
+"An assassin sent by\n"
+"Jadow after Hiro and\n"
+"the others.\n"
+"Usually calm, but\n"
+"when he meets a\n"
+"famed warrior he\n"
+"cannot hold back his\n"
+"boiling blood."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:133
+#: AI/AIDESC.STR:CHAR.ADF:150
+msgctxt "character name"
+msgid "シンバ"
+msgstr "Shinba"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:133
+#: AI/AIDESC.STR:CHAR.ADF:150
+msgctxt "character profile"
+msgid ""
+"自然を守護する竜の力（ガジュウ）を自在に操ることが出来る少年。\n"
+"元はムロマチの村に住む普通の少年だったが、自然を守るため、戦争を終わらせるために反乱を起こす。\n"
+"その戦で敗北をするが、国王であった大蛇丸は、敗軍の将であるシンバに国を渡した。"
+msgstr ""
+"A boy who commands\n"
+"Gajuu, the dragon\n"
+"power that guards\n"
+"nature.\n"
+"He rose up to save\n"
+"nature and end the\n"
+"war. He lost, yet the\n"
+"king, Orochimaru,\n"
+"handed the country to\n"
+"him."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:134
+#: AI/AIDESC.STR:CHAR.ADF:143
+msgctxt "character name"
+msgid "ソルティ"
+msgstr "Salty"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:134
+#: AI/AIDESC.STR:CHAR.ADF:143
+msgctxt "character profile"
+msgid ""
+"身の丈以上の長剣を操る剣士。\n"
+"シンバとは親友で、共に大陸統一のために戦いを続ける。\n"
+"理知的で頭が良く、新生ムロマチ国の軍師も務めている。"
+msgstr ""
+"A swordsman with a\n"
+"glaive taller than\n"
+"himself, Shinba's best\n"
+"friend, fighting with\n"
+"him to unite the\n"
+"continent.\n"
+"Wise and clever, he is\n"
+"the new Muromachi's\n"
+"strategist."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:135
+msgctxt "character name"
+msgid "アフラン"
+msgstr "Afran"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:135
+msgctxt "character profile"
+msgid ""
+"ムロマチ国に参戦している若き騎士で、ディプ・ケイファルオンと同じ理想の元、シンバに仕えている。\n"
+"後に、シンバ帝国軍総司令官兼国務相にまで上り詰め、事実上、帝国の実権を全て握る男。"
+msgstr ""
+"A young knight\n"
+"serving Shinba with\n"
+"Dip and Keifaruon,\n"
+"sharing their ideals.\n"
+"Later he becomes\n"
+"supreme commander\n"
+"and minister of the\n"
+"Shinba Empire,\n"
+"holding all its real\n"
+"power."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:136
+msgctxt "character name"
+msgid "ディプ"
+msgstr "Dip"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:136
+msgctxt "character profile"
+msgid ""
+"ムロマチ国に参戦している若き騎士で、アフラン・ケイファルオンと同じ理想の元、シンバに仕えている。\n"
+"後に、シンバ帝国元老院議長にまで上り詰め、国を掌握しようと企むが失敗。\n"
+"「ソルティ解放軍」という軍を立ち上げることになる。"
+msgstr ""
+"A young knight\n"
+"serving Shinba with\n"
+"Afran and Keifaruon.\n"
+"Later he rises to head\n"
+"the Empire's senate,\n"
+"fails to seize the\n"
+"country, and raises the\n"
+"\"Salty Liberation\n"
+"Army\"."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:137
+msgctxt "character name"
+msgid "ケイファルオン"
+msgstr "Keifaruon"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:137
+msgctxt "character profile"
+msgid ""
+"ムロマチ国に参戦している若き騎士で、アフラン・ディプと同じ理想の元シンバに仕えている。\n"
+"後に、シンバ帝国西部方面軍司令官まで上り詰める。"
+msgstr ""
+"A young knight\n"
+"serving Shinba with\n"
+"Afran and Dip, sharing\n"
+"their ideals. Later he\n"
+"becomes commander\n"
+"of the Shinba Empire's\n"
+"western army."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:138
+msgctxt "character name"
+msgid "ムロマチ兵"
+msgstr "Muromachi"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:138
+msgctxt "character profile"
+msgid ""
+"新たなムロマチの王シンバに徴兵された、新生ムロマチ国の主力兵隊。\n"
+"従来の足軽兵に比べ重装備になった分、耐久性が増した。"
+msgstr ""
+"Core troops of the\n"
+"new Muromachi,\n"
+"drafted by its new king\n"
+"Shinba.\n"
+"Better armored than\n"
+"the old ashigaru, so\n"
+"tougher."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:139
+msgctxt "character name"
+msgid "ザラック"
+msgstr "Zarak"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:139
+msgctxt "character profile"
+msgid ""
+"魔王軍五魔将の一人。\n"
+"彼が仮面をかぶる理由は\n"
+"勇魔戦争時に受けた屈辱的な傷を隠すためだと云われている。"
+msgstr ""
+"One of the Five\n"
+"Demon Generals. They\n"
+"say he wears a mask\n"
+"to hide a humiliating\n"
+"wound from the\n"
+"Hero-Demon War."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:140
+msgctxt "character name"
+msgid "ゴルベリアス"
+msgstr "Golbelius"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:140
+msgctxt "character profile"
+msgid ""
+"ジャドウに仕える五魔将の一人。\n"
+"牙獣の力を使いこなす事は出来なかったが、己の身体に呪術を施す事で、牙獣と一体化している。\n"
+"通常は人の姿であるが、戦場では龍に姿を変えることもある。"
+msgstr ""
+"One of Jadow's Five\n"
+"Demon Generals.\n"
+"Unable to master the\n"
+"fang beast's power, he\n"
+"cursed his own body\n"
+"to merge with it.\n"
+"He looks human, but\n"
+"can become a dragon\n"
+"in battle."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:141
+msgctxt "character name"
+msgid "アレース"
+msgstr "Ares"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:141
+msgctxt "character profile"
+msgid ""
+"呪われし魔剣を操る黒騎士。\n"
+"剣の腕は並ぶ者がいないほど鋭い。\n"
+"戦場に赴くたびに、自分の死に様を思い浮かべては微笑んでいる。\n"
+"出身はネバーランド大陸ではなく、別の大陸から来たと云われている。"
+msgstr ""
+"A black knight with a\n"
+"cursed sword,\n"
+"unmatched in skill.\n"
+"Before every battle he\n"
+"pictures his own death\n"
+"and smiles.\n"
+"He is said to come\n"
+"from another\n"
+"continent."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:142
+msgctxt "character name"
+msgid "呪竜ゴルベリアス"
+msgstr "Golbelius+"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:142
+msgctxt "character profile"
+msgid "五魔将であるゴルベリアスが、己に掛けている呪術の力を開放した姿。"
+msgstr ""
+"Golbelius with the\n"
+"curse on his body fully\n"
+"unleashed."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:144
+msgctxt "character name"
+msgid "反乱兵"
+msgstr "Rebel"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:144
+msgctxt "character profile"
+msgid ""
+"ソルティの考えに同調し\n"
+"アフランら三騎士と共にムロマチ国に反旗をひるがえした反乱兵。"
+msgstr ""
+"Rebels who share\n"
+"Salty's views and rose\n"
+"against Muromachi\n"
+"with Afran and the\n"
+"other two knights."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:145
+msgctxt "character name"
+msgid "レイン"
+msgstr "Rain"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:145
+msgctxt "character profile"
+msgid ""
+"デュークランド大陸の強国ゾディアからの幼き密偵。\n"
+"ムロマチ軍の軍師であるソルティとは、彼がゾディアにいた頃、実の兄弟のように暮らしていた。\n"
+"ゾディアは彼の母親を捕らえており、幼いレインを脅迫しソルティへの密偵として海を渡らせた。"
+msgstr ""
+"A young spy from\n"
+"Zodia, a power on the\n"
+"Dukeland continent.\n"
+"He lived like a brother\n"
+"with Salty in Zodia.\n"
+"Zodia holds his mother\n"
+"and forced him across\n"
+"the sea to spy on\n"
+"Salty."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:146
+msgctxt "character name"
+msgid "ムゲン"
+msgstr "Mugen"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:146
+msgctxt "character profile"
+msgid ""
+"冥界を統べる長であり、魂を管理する者。\n"
+"この世の全てを冥界に取り込もうとしている。大昔に大魔王ジャネスと死闘を繰り広げ、敗北した過去を持つ。魂を自在に操る能力を持っているため、人間の中でも崇拝する者も多く、それらの信者は「ムゲン信者」と呼ばれている。"
+msgstr ""
+"Lord of the\n"
+"underworld and\n"
+"keeper of souls, who\n"
+"would drag all the\n"
+"world into it. He once\n"
+"lost a deadly fight with\n"
+"Janess.\n"
+"Many humans worship\n"
+"him; they are called\n"
+"\"Mugenists\"."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:147
+msgctxt "character name"
+msgid "ブレイク"
+msgstr "Break"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:147
+msgctxt "character profile"
+msgid ""
+"魂の罪人として終わる事の無い、幻の世界で彷徨い続ける悲しき狂戦士。\n"
+"冥界王ムゲンの力によって、冥界より蘇った罪人たちの長となる。"
+msgstr ""
+"A sad berserker, a\n"
+"sinner of the soul lost\n"
+"forever in a world of\n"
+"illusion. Mugen's power\n"
+"made him leader of\n"
+"the sinners risen from\n"
+"the underworld."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:148
+msgctxt "character name"
+msgid "カミシア"
+msgstr "Kamisia"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:148
+msgctxt "character profile"
+msgid ""
+"天魔剣の封印を解いた罪深き罪人。\n"
+"その罪により、哀しき魂は死後も安らぎを得ることはできず、冥界を彷徨っている。生前は五勇者の一人、グレイの恋人だった。"
+msgstr ""
+"The sinner who broke\n"
+"the seal of the\n"
+"Heaven-Demon\n"
+"Sword. For that, her\n"
+"sad soul finds no rest\n"
+"and roams the\n"
+"underworld.\n"
+"In life she was the\n"
+"lover of Gray, one of\n"
+"the Five Heroes."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:149
+msgctxt "character name"
+msgid "ギガス"
+msgstr "Gigas"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:149
+msgctxt "character profile"
+msgid ""
+"過去と未来の知識を集めた「アカシックレコード」の欠片を世に解き放った罪人。\n"
+"その罪により炎から生まれた魔界の狼の姿にされてしまう。\n"
+"前世の彼は偉大な学者だった。"
+msgstr ""
+"A sinner who loosed\n"
+"shards of the Akashic\n"
+"Record, all knowledge\n"
+"of past and future.\n"
+"For that he was made\n"
+"a demon wolf born of\n"
+"flame. In life he was a\n"
+"great scholar."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:151
+msgctxt "character name"
+msgid "ヒヨコ虫"
+msgstr "Chick Bug"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:151
+msgctxt "character profile"
+msgid ""
+"古くから大陸に生息している珍獣モンスター。\n"
+"心を通わせると、友達になる事もできる。"
+msgstr ""
+"A rare monster that\n"
+"has lived on the\n"
+"continent since\n"
+"ancient times.\n"
+"Open your heart to it\n"
+"and it may become\n"
+"your friend."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:152
+msgctxt "character name"
+msgid "地獄のトサカ"
+msgstr "Hell Crest"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:152
+msgctxt "character profile"
+msgid ""
+"凶暴で大型のヒヨコ虫。\n"
+"雑食で何でも食べる。"
+msgstr ""
+"A large, vicious chick\n"
+"bug.\n"
+"It eats anything."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:153
+msgctxt "character name"
+msgid "毒虫"
+msgstr "Poison Bug"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:153
+msgctxt "character profile"
+msgid ""
+"体内に毒を有したヒヨコ虫。\n"
+"噛まれると非常に危険。"
+msgstr ""
+"A chick bug with\n"
+"poison inside.\n"
+"Its bite is very\n"
+"dangerous."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:154
+msgctxt "character name"
+msgid "鋼鉄虫"
+msgstr "Steel Bug"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:154
+msgctxt "character profile"
+msgid ""
+"皮膚の組織が異常に発達し、硬質化したヒヨコ虫の一種。\n"
+"防御力が非常に高い。"
+msgstr ""
+"A kind of chick bug\n"
+"whose skin has grown\n"
+"hard.\n"
+"Very high defense."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:155
+msgctxt "character name"
+msgid "キラービー"
+msgstr "Killer Bee"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:155
+msgctxt "character profile"
+msgid ""
+"獰猛で巨大な蜂。\n"
+"時々人間や動物を襲うこともある。"
+msgstr ""
+"A huge, fierce bee.\n"
+"Sometimes it attacks\n"
+"people and animals."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:156
+msgctxt "character name"
+msgid "チョリッパー"
+msgstr "Chopper"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:156
+msgctxt "character profile"
+msgid ""
+"キラービーより凶暴な殺人蜂。\n"
+"自分の縄張りに入ったものを容赦なく攻撃する。"
+msgstr ""
+"A murder bee more\n"
+"vicious than the killer\n"
+"bee.\n"
+"It attacks anything\n"
+"that enters its territory."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:157
+msgctxt "character name"
+msgid "軍隊蜂"
+msgstr "Army Bee"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:157
+msgctxt "character profile"
+msgid ""
+"軍隊の様に規律よく集団で攻撃することから名づけられた蜂。\n"
+"一度に相手をすると非常に危険。"
+msgstr ""
+"Bees named for\n"
+"attacking in disciplined\n"
+"swarms like an army.\n"
+"Fighting them all at\n"
+"once is very\n"
+"dangerous."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:158
+msgctxt "character name"
+msgid "デスキラービー"
+msgstr "Death Bee"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:158
+msgctxt "character profile"
+msgid "攻撃に特化し、獲物を殺す事にのみ進化したキラービー。"
+msgstr ""
+"A killer bee evolved\n"
+"only to attack and kill\n"
+"its prey."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:159
+msgctxt "character name"
+msgid "ドッグマン"
+msgstr "Dogman"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:159
+msgctxt "character profile"
+msgid ""
+"獣人の末裔であるとされる一族。\n"
+"知能はあまり高くないが兵隊として統率を取り行動することができる。"
+msgstr ""
+"A clan said to descend\n"
+"from beastmen.\n"
+"Not very bright, but\n"
+"able to act as\n"
+"disciplined troops."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:160
+msgctxt "character name"
+msgid "ワーウルフ"
+msgstr "Werewolf"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:160
+msgctxt "character profile"
+msgid ""
+"古の獣人の血を色濃く受け継いでいる種族。\n"
+"凶暴性が高く、人間達から恐れられている。"
+msgstr ""
+"A race with strong\n"
+"ancient beastman\n"
+"blood.\n"
+"Very violent and\n"
+"feared by humans."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:161
+msgctxt "character name"
+msgid "ウルフデッド"
+msgstr "Wolfdead"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:161
+msgctxt "character profile"
+msgid ""
+"肉体が死んでも魂が抜けずにいるワーウルフ。\n"
+"生への執着が高いものほどなりやすいとされている。"
+msgstr ""
+"A werewolf whose\n"
+"soul stayed after its\n"
+"body died.\n"
+"The more one clings to\n"
+"life, the likelier it\n"
+"happens."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:162
+msgctxt "character name"
+msgid "キングワーウルフ"
+msgstr "King Werewolf"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:162
+msgctxt "character profile"
+msgid "ワーウルフたちを統率するボスで、その力と凶暴性は他のモンスターたちと比較にならないほど強い。"
+msgstr ""
+"The boss of the\n"
+"werewolves, far\n"
+"stronger and more\n"
+"vicious than other\n"
+"monsters."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:163
+msgctxt "character name"
+msgid "オハナボウ"
+msgstr "Ohanabou"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:163
+msgctxt "character profile"
+msgid "大陸全土に生息する、意志を持った不思議な植物モンスター。"
+msgstr ""
+"A strange plant\n"
+"monster with a will of\n"
+"its own, found all over\n"
+"the continent."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:164
+msgctxt "character name"
+msgid "マンドラゴア"
+msgstr "Mandragora"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:164
+msgctxt "character profile"
+msgid "オハナボウと同じ種に属す植物。近づくと身を守るため胞子を飛ばして攻撃してくる。"
+msgstr ""
+"A plant of the same\n"
+"kind as the Ohanabou.\n"
+"Come near and it\n"
+"shoots spores to\n"
+"defend itself."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:165
+msgctxt "character name"
+msgid "コダマ"
+msgstr "Kodama"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:165
+msgctxt "character profile"
+msgid ""
+"豊富な知識と強大な力を持っているモンスター。\n"
+"寿命がとても長い。"
+msgstr ""
+"A monster of vast\n"
+"knowledge and great\n"
+"power.\n"
+"It lives a very long time."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:166
+msgctxt "character name"
+msgid "ラフレシア"
+msgstr "Rafflesia"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:166
+msgctxt "character profile"
+msgid "生命力が非常に強い、植物系最強のモンスター。"
+msgstr ""
+"The strongest plant\n"
+"monster, with\n"
+"enormous vitality."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:167
+msgctxt "character name"
+msgid "ダークナイト"
+msgstr "Dark Knight"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:167
+msgctxt "character profile"
+msgid ""
+"力を求める余り、闇に取り込まれてしまった哀しき騎士。\n"
+"ただ殺戮のみを求める狂戦士となっている。"
+msgstr ""
+"A sad knight\n"
+"swallowed by\n"
+"darkness in his hunger\n"
+"for power, now a\n"
+"berserker who seeks\n"
+"only slaughter."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:168
+msgctxt "character name"
+msgid "デビルナイト"
+msgstr "Devil Knight"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:168
+msgctxt "character profile"
+msgid "一度は冥界へと落ちた騎士たちが冥界王の忠実な下僕として蘇った姿。"
+msgstr ""
+"Knights who fell to the\n"
+"underworld once and\n"
+"rose again as loyal\n"
+"servants of its king."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:169
+msgctxt "character name"
+msgid "ガイコツ兵Ａ"
+msgstr "Skeleton A"
+
+#. Field: character profile
+#. The game wraps this text by itself; a newline starts a new paragraph.
+#: AI/AIDESC.STR:CHAR.ADF:169
+#: AI/AIDESC.STR:CHAR.ADF:170
+#: AI/AIDESC.STR:CHAR.ADF:171
+#: AI/AIDESC.STR:CHAR.ADF:172
+#: AI/AIDESC.STR:CHAR.ADF:173
+#: AI/AIDESC.STR:CHAR.ADF:174
+msgctxt "character profile"
+msgid ""
+"新生魔王軍の主力部隊。\n"
+"生前の性格が深く関係しており、それによって成長度も異なる。"
+msgstr ""
+"The core troops of the\n"
+"new demon army.\n"
+"How they grow\n"
+"depends on who they\n"
+"were in life."
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:170
+msgctxt "character name"
+msgid "ガイコツ兵Ｂ"
+msgstr "Skeleton B"
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:171
+msgctxt "character name"
+msgid "ガイコツ兵Ｃ"
+msgstr "Skeleton C"
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:172
+msgctxt "character name"
+msgid "ガイコツ兵Ｄ"
+msgstr "Skeleton D"
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:173
+msgctxt "character name"
+msgid "ガイコツ兵Ｅ"
+msgstr "Skeleton E"
+
+#. Field: character name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:CHAR.ADF:174
+msgctxt "character name"
+msgid "ガイコツ兵Ｆ"
+msgstr "Skeleton F"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:1
+msgctxt "skill name"
+msgid "龍爪斬"
+msgstr "Dragon Claw"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:1
+msgctxt "skill description"
+msgid ""
+"敵に向かって真空波を\n"
+"飛ばす"
+msgstr ""
+"Sends a vacuum wave\n"
+"at the enemy"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:2
+msgctxt "skill name"
+msgid "剣魔連斬"
+msgstr "Blade Barrage"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:2
+msgctxt "skill description"
+msgid ""
+"連続で敵に真空の刃を\n"
+"飛ばす"
+msgstr ""
+"Sends blades of\n"
+"vacuum at the\n"
+"enemy in a row"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:3
+msgctxt "skill name"
+msgid "裏奧義・封神閃"
+msgstr "Sealing Flash"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:3
+msgctxt "skill description"
+msgid ""
+"渾身の力を込めた\n"
+"連続真空波"
+msgstr ""
+"A chain of vacuum\n"
+"waves with\n"
+"all one's might"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:4
+msgctxt "skill name"
+msgid "ソニックブレイブ"
+msgstr "Sonic Brave"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:4
+msgctxt "skill description"
+msgid ""
+"シフォンが使う固有技で\n"
+"最速を誇る剣撃乱舞"
+msgstr ""
+"Chiffon's own\n"
+"technique, the fastest\n"
+"flurry of sword strikes"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:5
+msgctxt "skill name"
+msgid "烈剛斬旋回撃"
+msgstr "Whirl Slash"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:5
+msgctxt "skill description"
+msgid ""
+"ザキフォンが使う\n"
+"固有技で、回転による\n"
+"剣圧で、敵を薙ぎ払う"
+msgstr ""
+"Zakifon's own\n"
+"technique: a spinning\n"
+"blade gust that\n"
+"mows enemies down"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:6
+msgctxt "skill name"
+msgid "気功弾"
+msgstr "Ki Blast"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:6
+msgctxt "skill description"
+msgid "気の力で敵を撃つ"
+msgstr ""
+"Strikes with the power\n"
+"of ki"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:7
+msgctxt "skill name"
+msgid "烈衛連気砲"
+msgstr "Ki Cannon"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:7
+msgctxt "skill description"
+msgid ""
+"気を練り、力を倍増して\n"
+"敵に放つ"
+msgstr ""
+"Refines ki, doubles its\n"
+"power and fires it"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:8
+msgctxt "skill name"
+msgid "裏奥義・封魔掌"
+msgstr "Sealing Palm"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:8
+msgctxt "skill description"
+msgid ""
+"全ての自然の力を借りて\n"
+"敵を攻撃"
+msgstr ""
+"Attacks with the\n"
+"power of all nature"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:9
+msgctxt "skill name"
+msgid "月組忍法光陰脚"
+msgstr "Moon Kick"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:9
+msgctxt "skill description"
+msgid ""
+"サトーが使う固有技で、\n"
+"分身の術による高速突撃"
+msgstr ""
+"Sato's own technique:\n"
+"a high-speed charge\n"
+"with clones"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:10
+msgctxt "skill name"
+msgid "ファイアボール"
+msgstr "Fireball"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:10
+msgctxt "skill description"
+msgid ""
+"火の玉を敵に向かい\n"
+"放射する"
+msgstr ""
+"Hurls a ball of fire\n"
+"at the enemy"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:11
+msgctxt "skill name"
+msgid "天魔爆炎"
+msgstr "Demon Blast"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:11
+msgctxt "skill description"
+msgid ""
+"爆炎を降らせ辺りを\n"
+"火の海にする"
+msgstr ""
+"Rains fire that turns\n"
+"the area into a sea\n"
+"of flame"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:12
+msgctxt "skill name"
+msgid "魔招・煉獄"
+msgstr "Purgatory"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:12
+msgctxt "skill description"
+msgid ""
+"ヒロが使う固有技で、\n"
+"魔界の最深部より\n"
+"地獄の炎を呼ぶ"
+msgstr ""
+"Hiro's own technique:\n"
+"calls hellfire from\n"
+"the depths of\n"
+"the demon world"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:13
+msgctxt "skill name"
+msgid "魔界粧・轟炎"
+msgstr "Demon Blaze"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:13
+msgctxt "skill description"
+msgid ""
+"ヒロが使う固有技で、\n"
+"あらゆる物質を分解、\n"
+"蒸発させる"
+msgstr ""
+"Hiro's own technique:\n"
+"breaks down and\n"
+"vaporizes any matter"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:14
+msgctxt "skill name"
+msgid "アクアウェイブ"
+msgstr "Aqua Wave"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:14
+msgctxt "skill description"
+msgid "水柱で敵を吹き飛ばす"
+msgstr ""
+"Blows enemies away\n"
+"with a pillar of water"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:15
+msgctxt "skill name"
+msgid "天魔命水"
+msgstr "Demon Torrent"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:15
+msgctxt "skill description"
+msgid ""
+"水脈に魂を吹き込み、\n"
+"一気に放出する"
+msgstr ""
+"Breathes a soul into\n"
+"a water vein and\n"
+"unleashes it at once"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:16
+msgctxt "skill name"
+msgid "アイスニードル"
+msgstr "Ice Needle"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:16
+msgctxt "skill description"
+msgid ""
+"空気を冷却し、\n"
+"氷柱を作り出す"
+msgstr ""
+"Chills the air to\n"
+"form icicles"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:17
+msgctxt "skill name"
+msgid "天魔氷結"
+msgstr "Demon Freeze"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:17
+msgctxt "skill description"
+msgid ""
+"強力な冷気で敵を\n"
+"凍りつかせる"
+msgstr ""
+"Freezes enemies with\n"
+"fierce cold"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:18
+msgctxt "skill name"
+msgid "魔招・氷結樹"
+msgstr "Frost Tree"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:18
+msgctxt "skill description"
+msgid ""
+"ジャドウが使う固有技で\n"
+"微粒子をも崩壊させる\n"
+"冷気呪文"
+msgstr ""
+"Jadow's own\n"
+"technique: a cold\n"
+"spell that shatters\n"
+"even particles"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:19
+msgctxt "skill name"
+msgid "ディスカス"
+msgstr "Discus"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:19
+msgctxt "skill description"
+msgid "戦場に突風を巻き起こす"
+msgstr ""
+"Raises a gust across\n"
+"the battlefield"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:20
+msgctxt "skill name"
+msgid "天魔疾風"
+msgstr "Demon Gale"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:20
+msgctxt "skill description"
+msgid ""
+"風神を召喚し、\n"
+"無数の竜巻を起こす"
+msgstr ""
+"Summons the\n"
+"wind god to raise\n"
+"countless tornadoes"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:21
+msgctxt "skill name"
+msgid "壱之太刀・辻風"
+msgstr "Whirlwind Cut"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:21
+msgctxt "skill description"
+msgid ""
+"大蛇丸が使う固有技で、\n"
+"竜巻を巻き起こす剛剣"
+msgstr ""
+"Orochimaru's\n"
+"technique: a\n"
+"mighty sword that\n"
+"raises a tornado"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:22
+msgctxt "skill name"
+msgid "返し刃・双竜旋"
+msgstr "Twin Dragons"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:22
+msgctxt "skill description"
+msgid ""
+"大蛇丸が使う固有技で、\n"
+"龍の気で増幅された\n"
+"封滅の衝撃"
+msgstr ""
+"Orochimaru's\n"
+"technique: a sealing\n"
+"shock boosted\n"
+"by dragon ki"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:23
+msgctxt "skill name"
+msgid "サンダー"
+msgstr "Thunder"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:23
+msgctxt "skill description"
+msgid "雷を召喚し敵に落とす"
+msgstr ""
+"Calls lightning down\n"
+"on the enemy"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:24
+msgctxt "skill name"
+msgid "天魔爆雷"
+msgstr "Demon Bolt"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:24
+msgctxt "skill description"
+msgid "天空の大雷が敵を貫く"
+msgstr ""
+"Great thunder from\n"
+"the sky pierces\n"
+"the enemy"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:25
+msgctxt "skill name"
+msgid "操樹の呪文"
+msgstr "Tree Control"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:25
+msgctxt "skill description"
+msgid ""
+"複数の植物を操り敵を\n"
+"攻撃する"
+msgstr ""
+"Controls several plants\n"
+"to attack the enemy"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:26
+msgctxt "skill name"
+msgid "天魔操樹魂"
+msgstr "Tree Soul"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:26
+msgctxt "skill description"
+msgid ""
+"植物を掌握し、\n"
+"敵を攻撃させる"
+msgstr ""
+"Takes hold of plants\n"
+"and sets them on\n"
+"the enemy"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:27
+msgctxt "skill name"
+msgid "Ｔ・ウィップ"
+msgstr "T. Whip"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:27
+msgctxt "skill description"
+msgid ""
+"アゼレアが使う固有技で\n"
+"自然と一体化して敵を\n"
+"撃つ"
+msgstr ""
+"Azelea's own\n"
+"technique: becomes\n"
+"one with nature to\n"
+"strike the enemy"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:28
+msgctxt "skill name"
+msgid "メテオクラッシュ"
+msgstr "Meteor Crash"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:28
+msgctxt "skill description"
+msgid "小隕石を敵にぶつける"
+msgstr ""
+"Hurls a small meteor\n"
+"at the enemy"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:29
+msgctxt "skill name"
+msgid "メテオストーム"
+msgstr "Meteor Storm"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:29
+msgctxt "skill description"
+msgid "流星を敵に落とす"
+msgstr ""
+"Drops shooting stars\n"
+"on the enemy"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:30
+msgctxt "skill name"
+msgid "流星剣"
+msgstr "Meteor Sword"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:30
+msgctxt "skill description"
+msgid ""
+"シフォンが使う固有技で\n"
+"天空から切り裂く\n"
+"流星乱舞"
+msgstr ""
+"Chiffon's own\n"
+"technique: a dance\n"
+"of meteors that\n"
+"cuts from the sky"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:31
+msgctxt "skill name"
+msgid "ヤクトダガー"
+msgstr "Jagd Dagger"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:31
+msgctxt "skill description"
+msgid ""
+"クリスが使う固有技で、\n"
+"疾風の刃を飛ばし、\n"
+"敵を射抜く"
+msgstr ""
+"Chris's own technique:\n"
+"fires a blade of wind\n"
+"that pierces the enemy"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:32
+msgctxt "skill name"
+msgid "虚空手裏剣"
+msgstr "Void Shuriken"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:32
+msgctxt "skill description"
+msgid ""
+"天空へ舞い上がり\n"
+"手裏剣の雨を降らす"
+msgstr ""
+"Leaps into the sky\n"
+"and rains shuriken"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:33
+msgctxt "skill name"
+msgid "血液凝固弾"
+msgstr "Blood Bullet"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:33
+msgctxt "skill description"
+msgid ""
+"敵の血液を固める\n"
+"特殊弾薬を放つ"
+msgstr ""
+"Fires a special round\n"
+"that clots the enemy's\n"
+"blood"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:34
+msgctxt "skill name"
+msgid "疾風手裏剣"
+msgstr "Gale Shuriken"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:34
+msgctxt "skill description"
+msgid ""
+"高速で手裏剣を飛ばし、\n"
+"敵を攻撃する"
+msgstr ""
+"Throws shuriken at\n"
+"high speed"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:35
+msgctxt "skill name"
+msgid "裏奥義・阿修羅陣"
+msgstr "Asura Array"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:35
+msgctxt "skill description"
+msgid ""
+"不如帰が使う固有技で、\n"
+"敵陣を走る手裏剣の嵐"
+msgstr ""
+"Hototogisu's technique:\n"
+"a storm of shuriken\n"
+"through enemy lines"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:36
+msgctxt "skill name"
+msgid "Ｈ・メテオール"
+msgstr "H. Meteor"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:36
+msgctxt "skill description"
+msgid ""
+"アイラが使う固有技で、\n"
+"実体化するほどに高めた\n"
+"大気の刃"
+msgstr ""
+"Aira's own technique:\n"
+"a blade of air honed\n"
+"until it takes form"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:37
+msgctxt "skill name"
+msgid "天魔呪念殺"
+msgstr "Demon Curse"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:37
+msgctxt "skill description"
+msgid ""
+"古の悪霊の殺気が敵兵を\n"
+"襲う"
+msgstr ""
+"The killing intent of\n"
+"ancient evil spirits\n"
+"assails the enemy"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:38
+msgctxt "skill name"
+msgid "黒煙障壁"
+msgstr "Smoke Wall"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:38
+msgctxt "skill description"
+msgid ""
+"プロミネントが使う\n"
+"固有技で、魔界に眠る\n"
+"邪悪な黒い炎を使う"
+msgstr ""
+"Prominent's\n"
+"technique: uses the\n"
+"evil black flame of\n"
+"the demon world"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:39
+msgctxt "skill name"
+msgid "烈火死霊斬"
+msgstr "Wraith Slash"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:39
+msgctxt "skill description"
+msgid ""
+"ヒロが使う固有技で、\n"
+"ゲート・オブ・へブンで\n"
+"冥界を開く"
+msgstr ""
+"Hiro's own technique:\n"
+"opens the underworld\n"
+"with Gate of Heaven"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:40
+msgctxt "skill name"
+msgid "天魔幻夢陣"
+msgstr "Demon Illusion"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:40
+msgctxt "skill description"
+msgid ""
+"敵を幻の世界へと誘い、\n"
+"精神を破壊する"
+msgstr ""
+"Lures enemies into\n"
+"a world of illusion\n"
+"and breaks their minds"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:41
+msgctxt "skill name"
+msgid "天魔異界門"
+msgstr "Other Gate"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:41
+msgctxt "skill description"
+msgid ""
+"異界への門を開け、敵を\n"
+"冥界へと誘う"
+msgstr ""
+"Opens a gate to\n"
+"another world and\n"
+"draws enemies into\n"
+"the underworld"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:42
+msgctxt "skill name"
+msgid "真魔界粧・黒霊陣"
+msgstr "Dark Spirit"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:42
+msgctxt "skill description"
+msgid ""
+"真ジャドウが使う\n"
+"固有技で、生ある全てを\n"
+"吸い尽くす魔神の技"
+msgstr ""
+"True Jadow's\n"
+"technique: a demon\n"
+"god's art that drains\n"
+"all living things"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:43
+msgctxt "skill name"
+msgid "Ｄ・Ｐ・マッスル"
+msgstr "D.P. Muscle"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:43
+msgctxt "skill description"
+msgid ""
+"バイアードが使う\n"
+"固有技で、眠っている\n"
+"巨悪な力を開放する"
+msgstr ""
+"Byard's own technique:\n"
+"unleashes a vast evil\n"
+"power that slept within"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:44
+msgctxt "skill name"
+msgid "魔界粧・黒霊陣"
+msgstr "Black Spirit"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:44
+msgctxt "skill description"
+msgid ""
+"ジャドウが使う固有技で\n"
+"封印された邪悪な怨念を解き放つ"
+msgstr ""
+"Jadow's own\n"
+"technique: unleashes\n"
+"sealed evil grudges"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:45
+msgctxt "skill name"
+msgid "Ｈ・ファルート"
+msgstr "H. Flute"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:45
+msgctxt "skill description"
+msgid ""
+"アイラが使う固有技で、\n"
+"コリーア神の助力による\n"
+"聖なる光"
+msgstr ""
+"Aira's own technique:\n"
+"holy light lent by\n"
+"the god Coria"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:46
+msgctxt "skill name"
+msgid "エアロストリーム"
+msgstr "Aero Stream"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:46
+msgctxt "skill description"
+msgid ""
+"嵐のように風の刃が\n"
+"襲い掛かる"
+msgstr ""
+"Blades of wind strike\n"
+"like a storm"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:47
+msgctxt "skill name"
+msgid "ラ・デルフェス"
+msgstr "La Delfes"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:47
+msgctxt "skill description"
+msgid "光の槍を放つ神聖魔法"
+msgstr ""
+"Holy magic that fires\n"
+"a spear of light"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:48
+msgctxt "skill name"
+msgid "聖剣ラングート"
+msgstr "Langoot"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:48
+msgctxt "skill description"
+msgid ""
+"グリーザが使う固有技で\n"
+"魔を薙ぎ払う聖なる\n"
+"衝撃波"
+msgstr ""
+"Greeza's own\n"
+"technique: a holy\n"
+"shockwave that\n"
+"sweeps evil away"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:49
+msgctxt "skill name"
+msgid "天魔最終"
+msgstr "Final Demon"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:49
+msgctxt "skill description"
+msgid ""
+"ウェイブが使う固有技で\n"
+"強大な魔力を必要とする\n"
+"消滅呪文"
+msgstr ""
+"Wave's own technique:\n"
+"an annihilation spell\n"
+"that needs vast magic"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:50
+msgctxt "skill name"
+msgid "邪神ヘルズジーン"
+msgstr "Hell's Gene"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:50
+msgctxt "skill description"
+msgid ""
+"正体不明の邪悪な魂を\n"
+"呼び起こし、攻撃する"
+msgstr ""
+"Calls up an unknown\n"
+"evil soul to attack"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:51
+msgctxt "skill name"
+msgid "Ｆワールウインド"
+msgstr "F. Whirlwind"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:51
+msgctxt "skill description"
+msgid ""
+"ラーデゥイが使う\n"
+"固有技で、精神力を\n"
+"津波の如く叩きつける"
+msgstr ""
+"Radwi's own\n"
+"technique: strikes\n"
+"with willpower\n"
+"like a tidal wave"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:52
+msgctxt "skill name"
+msgid "淨化之光"
+msgstr "Purifying Light"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:52
+msgctxt "skill description"
+msgid ""
+"人間の不浄を全て\n"
+"浄化させ、無に還す神罰"
+msgstr ""
+"Divine punishment that\n"
+"purifies all human\n"
+"impurity into nothing"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:53
+msgctxt "skill name"
+msgid "皇竜轟雷掌"
+msgstr "Dragon Bolt"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:53
+msgctxt "skill description"
+msgid ""
+"大蛇丸が使う固有技で、\n"
+"封印された龍の闘気を\n"
+"解き放つ"
+msgstr ""
+"Orochimaru's\n"
+"technique: unleashes\n"
+"the sealed fighting\n"
+"spirit of a dragon"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:54
+msgctxt "skill name"
+msgid "Ｇ・シュトローム"
+msgstr "G. Strom"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:54
+msgctxt "skill description"
+msgid ""
+"ジャドウが使う固有技で\n"
+"闇の怨霊と同化して\n"
+"突撃する"
+msgstr ""
+"Jadow's own\n"
+"technique: merges\n"
+"with dark spirits\n"
+"and charges"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:55
+msgctxt "skill name"
+msgid "治癒の祈り"
+msgstr "Healing Prayer"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:55
+#: AI/AIDESC.STR:SKILL.ADF:58
+msgctxt "skill description"
+msgid ""
+"天の祈りで味方の傷を\n"
+"癒す"
+msgstr ""
+"A heavenly prayer that\n"
+"heals allies' wounds"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:56
+msgctxt "skill name"
+msgid "グリーンノア"
+msgstr "Green Noah"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:56
+msgctxt "skill description"
+msgid ""
+"自然の治癒力を\n"
+"目覚めさせる呪文"
+msgstr ""
+"A spell that awakens\n"
+"nature's healing power"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:57
+msgctxt "skill name"
+msgid "女神降臨"
+msgstr "Divine Descent"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:57
+msgctxt "skill description"
+msgid ""
+"高等な召喚魔術。\n"
+"癒しの女神を呼び出し、\n"
+"味方を癒す"
+msgstr ""
+"High summoning\n"
+"magic: calls the\n"
+"goddess of healing\n"
+"to heal allies"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:58
+msgctxt "skill name"
+msgid "回復の祈り"
+msgstr "Recovery"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:59
+msgctxt "skill name"
+msgid "閃きの竜線"
+msgstr "Dragon Line"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:59
+msgctxt "skill description"
+msgid ""
+"シンバが使う固有技で、\n"
+"自然の力を吸収して\n"
+"一気に放つ"
+msgstr ""
+"Shinba's own\n"
+"technique: absorbs\n"
+"nature's power and\n"
+"releases it at once"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:60
+msgctxt "skill name"
+msgid "石守りの至光"
+msgstr "Stone Light"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:60
+msgctxt "skill description"
+msgid ""
+"シンバが使う固有技、\n"
+"シンバの特殊能力による\n"
+"回復魔法"
+msgstr ""
+"Shinba's own\n"
+"technique: healing\n"
+"magic from his\n"
+"special power"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:61
+msgctxt "skill name"
+msgid "通過の儀式"
+msgstr "Rite of Passage"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:61
+msgctxt "skill description"
+msgid ""
+"シンバが使う固有技、\n"
+"星全体から力を受け取る\n"
+"究極の術"
+msgstr ""
+"Shinba's own\n"
+"technique: the ultimate\n"
+"art, drawing power\n"
+"from the whole world"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:62
+msgctxt "skill name"
+msgid "ファン・バイユ"
+msgstr "Fan Bayou"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:62
+msgctxt "skill description"
+msgid ""
+"ソルティが使う固有技で\n"
+"長剣から放たれる気が\n"
+"敵を殲滅"
+msgstr ""
+"Salty's own technique:\n"
+"ki loosed from his\n"
+"glaive destroys enemies"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:63
+msgctxt "skill name"
+msgid "裏天魔・虚空"
+msgstr "Void Demon"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:63
+msgctxt "skill description"
+msgid ""
+"空間そのものを\n"
+"消滅させる呪文"
+msgstr ""
+"A spell that erases\n"
+"space itself"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:64
+msgctxt "skill name"
+msgid "欲望の渦"
+msgstr "Greed Vortex"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:64
+msgctxt "skill description"
+msgid ""
+"人間の欲望を取り込み、\n"
+"莫大なエネルギーを\n"
+"生み出す"
+msgstr ""
+"Takes in human greed\n"
+"to make vast energy"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:65
+msgctxt "skill name"
+msgid "最後の光"
+msgstr "Last Light"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:65
+msgctxt "skill description"
+msgid ""
+"地上の全てを無に還す、\n"
+"裁きの光"
+msgstr ""
+"The light of judgment\n"
+"that returns all on\n"
+"earth to nothing"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:66
+msgctxt "skill name"
+msgid "Ｇ・ディサイド"
+msgstr "G. Decide"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:66
+msgctxt "skill description"
+msgid ""
+"魔界の門を開き、\n"
+"負の想念を召喚する"
+msgstr ""
+"Opens the demon gate\n"
+"and summons dark\n"
+"thoughts"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:67
+msgctxt "skill name"
+msgid "Ｇ・ブレイド"
+msgstr "G. Blade"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:67
+msgctxt "skill description"
+msgid ""
+"発生させた重力場を\n"
+"切り裂き、衝撃波を\n"
+"叩き込む"
+msgstr ""
+"Cuts through a gravity\n"
+"field it creates and\n"
+"drives in a shockwave"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:68
+msgctxt "skill name"
+msgid "ダークバロン"
+msgstr "Dark Baron"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:68
+msgctxt "skill description"
+msgid ""
+"闇に潜む邪悪な男爵を\n"
+"召喚する"
+msgstr ""
+"Summons the\n"
+"evil baron who\n"
+"lurks in darkness"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:69
+msgctxt "skill name"
+msgid "黒炎砲"
+msgstr "Black Flame"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:69
+msgctxt "skill description"
+msgid ""
+"空気中に漂う\n"
+"発火性の気体を集め、\n"
+"火花を用いて敵に放つ"
+msgstr ""
+"Gathers flammable gas\n"
+"from the air and ignites\n"
+"it at the enemy"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:70
+msgctxt "skill name"
+msgid "エンジェルボイス"
+msgstr "Angel Voice"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:70
+msgctxt "skill description"
+msgid ""
+"天使の雄叫びは、\n"
+"邪悪を退ける兵器になる"
+msgstr ""
+"An angel's war cry\n"
+"becomes a weapon\n"
+"that drives back evil"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:71
+msgctxt "skill name"
+msgid "回復スプレー"
+msgstr "Recovery Spray"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:71
+msgctxt "skill description"
+msgid ""
+"戦地への携帯用に\n"
+"スプレー化された回復薬"
+msgstr ""
+"Medicine in a spray\n"
+"can for carrying\n"
+"into battle"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:72
+msgctxt "skill name"
+msgid "爆炎弾"
+msgstr "Blast Shell"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:72
+msgctxt "skill description"
+msgid ""
+"爆炎を敵に向かって\n"
+"放出する"
+msgstr ""
+"Fires a blast of flame\n"
+"at the enemy"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:73
+msgctxt "skill name"
+msgid "雷光誘導弾"
+msgstr "Lightning Shell"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:73
+msgctxt "skill description"
+msgid ""
+"雷雲を呼び込む成分が\n"
+"内包されている、特殊な\n"
+"弾薬"
+msgstr ""
+"A special round\n"
+"holding something that\n"
+"calls thunderclouds"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:74
+msgctxt "skill name"
+msgid "魔剣Ｒ・Ｓ・Ｖ"
+msgstr "Sword R.S.V"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:74
+msgctxt "skill description"
+msgid ""
+"剣の所有者のみが\n"
+"使用できる、怨霊を刃に\n"
+"宿す禁忌の剣術"
+msgstr ""
+"Forbidden swordplay\n"
+"only its owner can\n"
+"use, putting vengeful\n"
+"spirits in the blade"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:75
+msgctxt "skill name"
+msgid "白の閃光"
+msgstr "White Flash"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:75
+msgctxt "skill description"
+msgid ""
+"氷の精霊王フェンリルが\n"
+"放つ衝撃波。相手を\n"
+"一瞬で凍らせてしまう"
+msgstr ""
+"A shockwave from\n"
+"Fenrir, ice spirit\n"
+"king, that freezes\n"
+"foes instantly"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:76
+msgctxt "skill name"
+msgid "魔招・辻炎"
+msgstr "Whirlfire"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:76
+msgctxt "skill description"
+msgid ""
+"ヒロと大蛇丸の合体技、\n"
+"炎と刃の嵐で敵を\n"
+"なぎ払う"
+msgstr ""
+"Hiro and Orochimaru:\n"
+"a storm of flame\n"
+"and blades mows\n"
+"enemies down"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:77
+msgctxt "skill name"
+msgid "魔界粧・龍焔"
+msgstr "Dragon Blaze"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:77
+msgctxt "skill description"
+msgid ""
+"ヒロとシンバの合体技、\n"
+"牙獣の力で魔界の炎を\n"
+"高め、敵を討つ"
+msgstr ""
+"Hiro and Shinba:\n"
+"fang beast power\n"
+"fans demon flame\n"
+"to strike the foe"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:78
+msgctxt "skill name"
+msgid "友情の煌めき"
+msgstr "Friendship"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:78
+msgctxt "skill description"
+msgid ""
+"シンバとソルティの\n"
+"合体技、絆の力で敵を\n"
+"殲滅する"
+msgstr ""
+"Shinba and Salty: the\n"
+"power of their bond\n"
+"wipes out the enemy"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:79
+msgctxt "skill name"
+msgid "烈風死霊斬"
+msgstr "Gale Slash"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:79
+msgctxt "skill description"
+msgid ""
+"ヒロとサトーの合体技、\n"
+"風の刃で敵を切り裂き、\n"
+"冥界へと送る"
+msgstr ""
+"Hiro and Sato: blades\n"
+"of wind cut enemies\n"
+"and send them to\n"
+"the underworld"
+
+#. Field: skill name
+#. Room: 1 line, 168 px wide
+#: AI/AIDESC.STR:SKILL.ADF:80
+msgctxt "skill name"
+msgid "雷光トルネード"
+msgstr "Thunderwind"
+
+#. Field: skill description
+#. Room: 4 lines, 247 px wide
+#: AI/AIDESC.STR:SKILL.ADF:80
+msgctxt "skill description"
+msgid ""
+"ザキフォンとチクの\n"
+"合体技、電撃を帯びた\n"
+"竜巻を起こす"
+msgstr ""
+"Zakifon and Chiku:\n"
+"raises a tornado\n"
+"charged with lightning"

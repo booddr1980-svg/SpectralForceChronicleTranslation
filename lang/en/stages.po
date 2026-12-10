@@ -1,0 +1,1917 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Spectral Force Chronicle\n"
+"Language: en\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: stages (Dialogue inside stages)\n"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000100.DLG:2
+msgid "く…こんなところで…"
+msgstr "Ugh... Not in a place like this..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000100.DLG:3
+msgid ""
+"決まっている！母様の体を\n"
+"取り戻すんだっ！"
+msgstr ""
+"Isn't it obvious! I'm\n"
+"going to take back\n"
+"Mother's body!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000100.DLG:4
+msgid "…好きにしなよ。"
+msgstr "...Suit yourself."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000100.DLG:5
+msgid "何か言ったか？チク。"
+msgstr "Did you say something, Chiku?"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000100.DLG:6
+msgid ""
+"ああ、あたりまえだ。\n"
+"奴とは決着をつけなきゃいけない。"
+msgstr ""
+"Yes, of course. I have to\n"
+"settle things with him."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000100.DLG:7
+msgid "みんな、力を貸してくれ。"
+msgstr "Everyone, lend me your strength."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000100.DLG:8
+msgid ""
+"…？！\n"
+"父様！姉様！"
+msgstr ""
+"...?!\n"
+"Father! Sister!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000100.DLG:9
+msgid ""
+"バカな！何を言ってるんだ？！\n"
+"…そんな…まさか"
+msgstr ""
+"Impossible! What are you saying?!\n"
+"...No... it can't be..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000100.DLG:10
+#: STAGE/STAGESTR.STR:0000100.DLG:17
+msgid "父様…姉様…"
+msgstr "Father... Sister..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000100.DLG:11
+msgid ""
+"何？！まさか？！\n"
+"…父様…姉様"
+msgstr ""
+"What?! It can't be?!\n"
+"...Father... Sister..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000100.DLG:12
+msgid ""
+"マユラっ！なぜだっ！\n"
+"なぜ魔王軍を離れたんだっ！"
+msgstr ""
+"Mayura! Why?!\n"
+"Why did you leave the demon army?!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000100.DLG:13
+msgid "スガタ…貴様！"
+msgstr "Sugata... you!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000100.DLG:14
+msgid "リトル・スノー…"
+msgstr "Little Snow..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000100.DLG:15
+msgid ""
+"父様、母様、姉様…\n"
+"私はどうすればいいの…"
+msgstr ""
+"Father, Mother, Sister...\n"
+"What should I do..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000100.DLG:16
+msgid ""
+"この期に及んで、\n"
+"まだ自分の部下を送るのか！"
+msgstr ""
+"Even now,\n"
+"you still send your underlings!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000100.DLG:18
+msgid "まだだ…まだ終われない…"
+msgstr "Not yet... I can't end it yet..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000100.DLG:19
+msgid "バイアード…何故わからないんだ…"
+msgstr "Byard... why won't you understand..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000100.DLG:20
+msgid "く…メイミー…ごめん…"
+msgstr "Ugh... Mamie... I'm sorry..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000100.DLG:21
+msgid "母様…そんな…"
+msgstr "Mother... no..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000100.DLG:22
+msgid "ジャドウ…兄さん…"
+msgstr "Jadow... Brother..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000100.DLG:23
+msgid "その力…お前は一体…"
+msgstr "That power... What are you..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000100.DLG:24
+#: STAGE/STAGESTR.STR:0012800.DLG:2
+msgid "くっ…私は…まだ…"
+msgstr "Ugh... I'm... not done yet..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000100.DLG:25
+msgid "父様…私に…力を…貸して…"
+msgstr "Father... lend me... your... strength..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000100.DLG:26
+msgid "ぐっ…こんな奴に…"
+msgstr "Ugh... to someone like this..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000100.DLG:27
+msgid "ジャドウ…私は…"
+msgstr "Jadow... I..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000100.DLG:28
+msgid "ぐっ…お前達…"
+msgstr "Ugh... You lot..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000100.DLG:29
+msgid ""
+"……そろそろスカラベの魔力が\n"
+"切れるころだ。\n"
+"よし！一旦戻るぞ！"
+msgstr ""
+"......The scarab's magic should\n"
+"be wearing off soon.\n"
+"Right! Let's head back!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000100.DLG:30
+msgid "わたしの番か…"
+msgstr "My turn, is it..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000100.DLG:31
+msgid "………"
+msgstr "........."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000200.DLG:2
+msgid ""
+"また、ずいぶんいるもんだな。\n"
+"しかし俺達には、ちと物足りねぇな。"
+msgstr ""
+"Sure are a lot of them again.\n"
+"Still, not quite enough for us."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000200.DLG:3
+msgid "だが、久久の戦闘だ、油断するなよ。"
+msgstr ""
+"But it's our first fight in a\n"
+"while. Don't get careless."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000200.DLG:4
+msgid ""
+"そうそう、特にサトーは注意した方が\n"
+"いいよねっ。"
+msgstr ""
+"Right, right. Sato especially\n"
+"should be careful."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000200.DLG:5
+msgid ""
+"こんな死霊が何百こようが\n"
+"へでもないぜ！"
+msgstr ""
+"A few hundred undead like these\n"
+"are nothing to me!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000200.DLG:6
+msgid "…そういえば、あの娘、どうしてる？"
+msgstr ""
+"...Come to think of it,\n"
+"how's that girl doing?"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000200.DLG:7
+msgid ""
+"あいかわらず、あそこに座って\n"
+"こっちを見てるよ。"
+msgstr ""
+"Same as ever, sitting over there\n"
+"watching us."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000200.DLG:8
+msgid "ボク達のこと、気に入ってもらえたかな？"
+msgstr "Think she's taken a liking to us?"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000200.DLG:9
+msgid "片付いたみたいね。"
+msgstr "Looks like that's taken care of."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000200.DLG:10
+msgid ""
+"こんなイージーミッションに\n"
+"俺達を雇うまでもなかったようだゼ？"
+msgstr ""
+"For an easy mission like this,\n"
+"didn't need to hire us, eh?"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000200.DLG:11
+msgid ""
+"そうね。じゃあ、\n"
+"さっさと城へ帰りましょ。"
+msgstr ""
+"True. Then let's\n"
+"head back to the castle."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000200.DLG:12
+msgid ""
+"ちよっと待ってよ…\n"
+"ボク達は依頼人の…つまり\n"
+"あなたの姉さんから\n"
+"かなりの高額で雇われてるんだ。"
+msgstr ""
+"Hold on a sec...\n"
+"We were hired by our client...\n"
+"that is, your sister...\n"
+"for a pretty big fee."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000200.DLG:13
+msgid ""
+"確かに、こんな簡単な仕事じゃ、\n"
+"報酬分には程遠い。"
+msgstr ""
+"True, a job this easy\n"
+"is nowhere near worth the pay."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000200.DLG:14
+msgid ""
+"…ボク達もプロの傭兵なんだ。\n"
+"これくらいの事であんな大金を\n"
+"頂くわけには…なぁ。"
+msgstr ""
+"...We're professional mercenaries too.\n"
+"We can't take that kind of money\n"
+"for something like this... right?"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000200.DLG:15
+msgid ""
+"私には関係ないから。\n"
+"あなた達、後は勝手にしなよ。"
+msgstr ""
+"It's nothing to do with me.\n"
+"Do whatever you want from here."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000200.DLG:16
+msgid ""
+"…姉様は一体どういうつもりなんだろう？\n"
+"人間の傭兵と一緒に戦えだなんて…\n"
+"今まで…今の一度もこんな事はなかった…"
+msgstr ""
+"...What is Sister thinking? Making\n"
+"me fight alongside human\n"
+"mercenaries... Never once... has\n"
+"she done anything like this..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000400.DLG:2
+#: STAGE/STAGESTR.STR:0012900.DLG:2
+msgid "ちっ！しくじったぜ…"
+msgstr "Tch! I blew it..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000400.DLG:3
+msgid "何だこの化け物は…"
+msgstr "What is this monster..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000400.DLG:4
+msgid "どうする？姫さん"
+msgstr "What now, Princess?"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000400.DLG:5
+#: STAGE/STAGESTR.STR:0000500.DLG:6
+msgid ""
+"あ～、つまり、\n"
+"殺されないようにがんばれってことか？"
+msgstr ""
+"Uh, so basically,\n"
+"try hard not to get killed?"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000400.DLG:6
+msgid ""
+"またザコがぞろぞろと…\n"
+"親玉はまだかよ。"
+msgstr ""
+"More small fry... Where's\n"
+"the boss already?"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000400.DLG:7
+msgid ""
+"やれやれ、\n"
+"いったい何陣まであることやら…"
+msgstr ""
+"Good grief,\n"
+"how many waves are there..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000400.DLG:8
+msgid "しゃーねえ、やるかっ！"
+msgstr "Can't be helped. Let's do it!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000400.DLG:9
+msgid "ダークエルフ？"
+msgstr "Dark Elves?"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000400.DLG:10
+msgid ""
+"ああ？何でそのダークエルフとやらまで\n"
+"俺たちにつっかかってくんだよ？"
+msgstr ""
+"Huh? Why are these Dark Elves\n"
+"picking a fight with us too?"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000400.DLG:11
+msgid ""
+"おいおい、あの銀髪のガキ、\n"
+"何か俺のことをスゲー目で\n"
+"睨んでやがる…。\n"
+"…いったい俺が何したってんだよ？"
+msgstr ""
+"Hey, hey, that silver-haired brat\n"
+"is glaring at me like crazy...\n"
+"...What did I ever do?"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000400.DLG:12
+msgid ""
+"姫さんっ！こいつらぶっ飛ばして、\n"
+"あの野郎を追うぜっ！\n"
+"いいなっ？"
+msgstr ""
+"Princess! Let's blow these guys away\n"
+"and go after that bastard!\n"
+"Got it?"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000400.DLG:13
+msgid "ちいっ！逃がすかよ！"
+msgstr "Tch! You're not getting away!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000400.DLG:14
+msgid ""
+"ああ、わかった！\n"
+"姫さん、こっちだ！急げ！"
+msgstr ""
+"Yeah, got it!\n"
+"Princess, this way! Hurry!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000400.DLG:15
+msgid ""
+"姫さん！俺にしっかり掴まってろよ！\n"
+"月組忍法・光陰脚！"
+msgstr ""
+"Princess! Hold on tight!\n"
+"Moon Ninja Art: Light Kick!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000400.DLG:16
+msgid "おい、あの目隠ししてるヤツは何者だ？"
+msgstr ""
+"Hey, who's the one\n"
+"with the blindfold?"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000400.DLG:17
+msgid ""
+"はあ？\n"
+"おいおい、二人だけで\n"
+"納得してんなよな…"
+msgstr ""
+"Huh?\n"
+"Hey, hey, don't go agreeing\n"
+"between the two of you..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000400.DLG:18
+msgid "何なんだ…あの勢い…いやだね…"
+msgstr ""
+"What's with that\n"
+"momentum... I hate it..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000400.DLG:19
+msgid "へっ！ゴブリンなんざ、何百こようが…"
+msgstr ""
+"Heh! Goblins? A few\n"
+"hundred of 'em..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000400.DLG:20
+msgid "………………。"
+msgstr ".................."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000400.DLG:21
+msgid ""
+"気を抜くな！姫さん！\n"
+"やるしかねぇだろ！こうなったらよ！"
+msgstr ""
+"Stay sharp, Princess!\n"
+"Now it's come to this,\n"
+"we've got no choice!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000400.DLG:22
+msgid "ちっ…油断したぜ…"
+msgstr "Tch... I got careless..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000400.DLG:23
+msgid ""
+"不死身ってのは…\n"
+"あながち嘘じゃねぇみたいだな…"
+msgstr ""
+"Looks like that \"undying\" talk\n"
+"wasn't a lie after all..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000400.DLG:24
+msgid "くそっ！こんな野郎に…"
+msgstr "Damn! To a guy like this..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000400.DLG:25
+msgid "悪りい…退くわ…"
+msgstr "Sorry... I'm pulling back..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000400.DLG:26
+msgid "へっ…わかっちゃいたが…やっぱり強えぜ…"
+msgstr "Heh... I knew it, but... they're strong..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000400.DLG:27
+msgid "ちっ！こいつは…ヤバイぜ…"
+msgstr "Tch! This is... bad..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000400.DLG:28
+msgid ""
+"く…やるぜこいつ等…\n"
+"みんな気をつけろよ…"
+msgstr ""
+"Ugh... these guys are good...\n"
+"Everyone, be careful..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000400.DLG:29
+msgid "くそっ…これが人間の…力なのか…"
+msgstr "Damn... is this... human strength..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000400.DLG:30
+msgid "ちいっ…やりやがるぜ…"
+msgstr "Tch... not bad..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000400.DLG:31
+#: STAGE/STAGESTR.STR:0012900.DLG:4
+msgid "すまねえ…姫さん…"
+msgstr "Sorry... Princess..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000400.DLG:32
+msgid ""
+"了解！\n"
+"□ボタンを押し続ければいいんだな。"
+msgstr ""
+"Got it!\n"
+"Just hold down the □ button."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000400.DLG:33
+#: STAGE/STAGESTR.STR:0000600.DLG:14
+msgid ""
+"ちきしょうっ！一体どれ位の敵が\n"
+"侵入しているんだ！"
+msgstr ""
+"Damn it! How many enemies\n"
+"have gotten in?!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000500.DLG:2
+#: STAGE/STAGESTR.STR:0013100.DLG:2
+msgid "ぐっ！体が…動かん…"
+msgstr "Ugh! My body... won't move..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000500.DLG:3
+msgid "感心してる場合か、チク！"
+msgstr ""
+"Is this a time to be\n"
+"impressed, Chiku?!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000500.DLG:4
+msgid "来るぞっ！"
+msgstr "Here they come!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000500.DLG:5
+msgid "まあ、そういうことだな。いくぞっ！"
+msgstr "Well, that's about it. Let's go!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000500.DLG:7
+msgid "こいつらは恐らく第二陣だな。"
+msgstr ""
+"These are probably\n"
+"the second wave."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000500.DLG:8
+msgid "続けてくるぞ、気をつけろ。"
+msgstr "More are coming, be careful."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000500.DLG:9
+#: STAGE/STAGESTR.STR:0013100.DLG:3
+msgid "ふっ、ボロボロはお互い様だろ、チク。"
+msgstr "Heh, we're both beat up, Chiku."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000500.DLG:10
+msgid "あの方向は…確か…"
+msgstr "That direction is... I'm sure..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000500.DLG:11
+msgid ""
+"サトー！ここは俺たちが食い止める！\n"
+"早く姫様を！"
+msgstr ""
+"Sato! We'll hold them here!\n"
+"Hurry, get the princess out!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000500.DLG:12
+msgid "ああ、確かに…"
+msgstr "Yes, that's right..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000500.DLG:13
+msgid ""
+"ゴブリンの女王、ビッグママは\n"
+"ゴブリン族の中でも、一番の怪力の\n"
+"持ち主だと聞いている。"
+msgstr ""
+"I've heard Big Mama, the goblin\n"
+"queen, is the strongest of all\n"
+"the goblins."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000500.DLG:14
+msgid "油断するなよ…"
+msgstr "Don't let your guard down..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000500.DLG:15
+msgid "あの姿はいったい…"
+msgstr "What is that form..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000500.DLG:16
+msgid "やはり…力では勝てぬか…"
+msgstr ""
+"As I thought... I can't\n"
+"win by strength..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000500.DLG:17
+msgid "ぐっ！退かせてもらう…"
+msgstr "Ugh! I'll take my leave..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000500.DLG:18
+msgid "まだだ…まだやらねば…"
+msgstr "Not yet... I still have to..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000500.DLG:19
+msgid "ぐっ！強い…これが…精霊か…"
+msgstr "Ugh! Strong... is this... a spirit..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000500.DLG:20
+msgid "強い…これが憎しみの力だというのか…"
+msgstr "Strong... Is this the power of hatred..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000500.DLG:21
+msgid "ぐっ…ダークエルフ…これほどとは…"
+msgstr "Ugh... Dark Elves... this strong..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000500.DLG:22
+msgid "闘神だと…これが神の力だというのか…"
+msgstr ""
+"A War God... Is this\n"
+"the power of a god..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000500.DLG:23
+msgid "ぐっ…勇者の名はダテではないな…"
+msgstr ""
+"Ugh... The name \"hero\"\n"
+"isn't just for show..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000500.DLG:24
+#: STAGE/STAGESTR.STR:0013100.DLG:4
+msgid "これが…神の力なのか…"
+msgstr "Is this... the power of a god..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000500.DLG:25
+msgid "さて、俺の出番だな。"
+msgstr "Well, my turn."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000600.DLG:2
+msgid "くっ･･･みんなごめん･･･"
+msgstr "Ugh... Sorry, everyone..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000600.DLG:3
+msgid ""
+"こいつはきっと、\n"
+"フレッドバーンに住むといわれる\n"
+"伝説の聖獣フェンリルだ。"
+msgstr ""
+"This must be the legendary\n"
+"holy beast Fenrir, said to live\n"
+"in Fredburn."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000600.DLG:4
+msgid "まさかこんな物を召喚できるなんて･･･"
+msgstr ""
+"To think someone\n"
+"could summon this..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000600.DLG:5
+msgid "すごいな･･･"
+msgstr "Amazing..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000600.DLG:6
+msgid ""
+"今、彼女を支配している体を攻撃し、\n"
+"人格を弱らせる事ができれば、\n"
+"もしかすると、姫さんの母親に体の\n"
+"支配権が･･･"
+msgstr ""
+"If we attack the body she controls\n"
+"now and weaken that personality,\n"
+"maybe the princess's mother could\n"
+"take back control of her body..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000600.DLG:7
+msgid ""
+"いや、でも相手は神の使徒だ･･･\n"
+"そんな加減が出来るほど甘くは･･･"
+msgstr ""
+"No, but she's an apostle of god...\n"
+"We can't go that easy on her..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000600.DLG:8
+msgid "あれは･･･ダークエルフ･･･"
+msgstr "Those are... Dark Elves..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000600.DLG:9
+msgid ""
+"そう、彼らは近年、\n"
+"女王アゼレア率いる深緑エルフ軍から\n"
+"離れ、独立したエルフ達。"
+msgstr ""
+"Yes. In recent years they broke away\n"
+"from Queen Azelea's\n"
+"Verdant Elf army\n"
+"to stand on their own."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000600.DLG:10
+msgid ""
+"今はお互いに敵対していると\n"
+"聞いてたけれど･･･"
+msgstr ""
+"I heard they're enemies\n"
+"of each other now, but..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000600.DLG:11
+msgid ""
+"わからない･･･僕らにあるように、\n"
+"彼らにも戦う理由があるはずだけど･･･"
+msgstr ""
+"I don't know... They\n"
+"must have their reasons\n"
+"to fight, just as we do..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000600.DLG:12
+msgid "まったく、素直じゃないね～"
+msgstr "Honestly, so stubborn~"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000600.DLG:13
+msgid ""
+"待って、サトー！\n"
+"敵の大将だけが違う方向に\n"
+"向かってるぞ！"
+msgstr ""
+"Wait, Sato!\n"
+"Only the enemy leader is heading\n"
+"a different way!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000600.DLG:15
+msgid "間違いない、あいつは…"
+msgstr "No doubt about it, that's..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000600.DLG:16
+msgid ""
+"サトー、前にも同じ様なセリフを\n"
+"聞いたぞ。"
+msgstr ""
+"Sato, I've heard that same line\n"
+"from you before."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000600.DLG:17
+msgid ""
+"姫さん…あの波動は…\n"
+"かなりやばいぞ…"
+msgstr ""
+"Princess... that aura...\n"
+"it's really bad news..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000600.DLG:18
+msgid "ごめん…一旦、退くね…"
+msgstr "Sorry... I'll fall back for now..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000600.DLG:19
+msgid "これがヴァンパイアの生命力か…強い…"
+msgstr ""
+"So this is a vampire's\n"
+"vitality... Strong..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000600.DLG:20
+msgid "くっ…この寒さで…何故あれだけ動けるんだ…"
+msgstr ""
+"Ugh... How can they move\n"
+"like that in this cold..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000600.DLG:21
+msgid "くっ…この力…みんな気をつけるんだ…"
+msgstr ""
+"Ugh... this power...\n"
+"Everyone, be careful..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000600.DLG:22
+msgid "くっ…この強大な力は…"
+msgstr "Ugh... this immense power..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000600.DLG:23
+msgid "…流石だね…これが本物の勇者の力…"
+msgstr ""
+"...Impressive... So this is\n"
+"the power of a true hero..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000600.DLG:24
+msgid ""
+"攻撃時に○ボタンを押し続けることで、\n"
+"ゲージが溜まり、攻撃レベルを\n"
+"調節することができます。"
+msgstr ""
+"Hold the ○ button while attacking\n"
+"to fill the gauge and adjust\n"
+"the attack level."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000600.DLG:25
+msgid ""
+"ＡＰの残量によって行動は\n"
+"制限されるので、注意してください。"
+msgstr ""
+"Your actions are limited by\n"
+"the AP you have left, so be careful."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000600.DLG:26
+msgid ""
+"皆もわかっていると思うけど、\n"
+"ＳＰゲージを溜めると、\n"
+"必殺技が出せるぞ。"
+msgstr ""
+"You all know this, but when\n"
+"the SP gauge fills up,\n"
+"you can use a special move."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000600.DLG:27
+msgid ""
+"敵を攻撃したり、敵から攻撃を受ければゲージは溜まる。\n"
+"考えて行動するんだ。"
+msgstr ""
+"The gauge fills when you attack or\n"
+"get attacked. Think before you act."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0000600.DLG:28
+msgid ""
+"□ボタンを押し続けることで、\n"
+"敵の行動を早送りできるぞ。"
+msgstr ""
+"Hold the □ button to fast-forward\n"
+"enemy actions."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0001100.DLG:2
+msgid "オコラレル♪オコラレル♪"
+msgstr ""
+"We'll get scolded♪\n"
+"We'll get scolded♪"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0001100.DLG:3
+msgid "タブン♪タブン♪"
+msgstr "Probably♪ Probably♪"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0001200.DLG:2
+msgid ""
+"へい…ボス…しかし、怪我でもさせたら\n"
+"どうするんですか…？"
+msgstr ""
+"Y-yes... Boss... But what if\n"
+"we hurt her...?"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0001200.DLG:3
+msgid "後でジャネス様に怒られるんじゃ…？"
+msgstr ""
+"Won't Lord Janess\n"
+"be mad at us later...?"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0001300.DLG:2
+msgid "いいかオメエら、プラーナ様の命令だ。"
+msgstr ""
+"Listen up, you lot. This\n"
+"is Lady Prana's order."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0001300.DLG:3
+msgid "きっちりヒロ様達を足止めするぜっ！"
+msgstr ""
+"We stop Lady Hiro and\n"
+"the others right here!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0001300.DLG:4
+msgid ""
+"バカヤロ～！いいか、これはヒロ様の\n"
+"ためなんだぞっ！"
+msgstr ""
+"You idiots! Listen, this\n"
+"is for Lady Hiro's sake!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0001300.DLG:5
+msgid ""
+"俺もよくわからねえが、その…、\n"
+"プラーナ様は何か考えが\n"
+"あってのことだ…"
+msgstr ""
+"I don't really get it\n"
+"either, but... Lady Prana\n"
+"must have something in mind..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0001300.DLG:6
+msgid "…多分"
+msgstr "...Probably."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0001300.DLG:7
+msgid ""
+"多分じゃねえっ！\n"
+"きっとそうだ！そうに決まってるぜ！"
+msgstr ""
+"Not probably!\n"
+"It's for sure! It's gotta be!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0001300.DLG:8
+msgid "いくぞっ！オメエら気合入れてけよっ！"
+msgstr ""
+"Let's go! Put your\n"
+"backs into it, you lot!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0001400.DLG:2
+msgid "シフォンです。"
+msgstr "It's Chiffon."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0001400.DLG:3
+msgid ""
+"クリス、ランジェ！\n"
+"任務は果たした！戻るぞ！"
+msgstr ""
+"Chris, Lange!\n"
+"The mission's done!\n"
+"We're heading back!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0001400.DLG:4
+msgid "これからもシフォンです！"
+msgstr "Chiffon from now on too!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0001400.DLG:5
+msgid "最後のシフォンです！"
+msgstr "The last Chiffon!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0001500.DLG:2
+msgid "くそっ！一旦引くぞ！"
+msgstr "Damn! Fall back for now!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0001500.DLG:3
+msgid "俺は…勇者だ…負けるわけには…"
+msgstr "I am... a hero... I can't lose..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0001500.DLG:4
+msgid ""
+"いいな、ランジェ\n"
+"先に行ったシフォンに、\n"
+"やつらを近づけるわけにはいかない。"
+msgstr ""
+"Listen, Lange.\n"
+"We can't let them get near\n"
+"Chiffon up ahead."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0001500.DLG:5
+msgid "出来るだけ時間をかせぐんだ。"
+msgstr "We'll buy as much time as we can."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0001500.DLG:6
+msgid "敵の中に…人間？"
+msgstr "Among the enemy... humans?"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0001500.DLG:7
+msgid ""
+"まあ、いい。\n"
+"皆！奴等をシフォンに近づけるな！"
+msgstr ""
+"Well, fine.\n"
+"Everyone! Keep them\n"
+"away from Chiffon!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0001500.DLG:8
+msgid ""
+"くっ！\n"
+"皆！引き上げるぞ！"
+msgstr ""
+"Ugh!\n"
+"Everyone! Pull out!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0001500.DLG:9
+msgid "よし…そうか…わかった。"
+msgstr "Right... I see... understood."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0001500.DLG:10
+msgid ""
+"皆！シフォンが大魔王をやったぞ！\n"
+"撤退だ！"
+msgstr ""
+"Everyone! Chiffon\n"
+"got the Demon Lord!\n"
+"Retreat!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0001500.DLG:11
+msgid ""
+"よし！\n"
+"全軍直ちに撤退しろ！"
+msgstr ""
+"Right!\n"
+"All troops, retreat at once!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0001600.DLG:2
+msgid ""
+"足止めはしたわ。\n"
+"これで…"
+msgstr ""
+"I held them back.\n"
+"Now..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0001600.DLG:3
+msgid "もう…私は終わりなの…？"
+msgstr "Is this... the end for me...?"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0001600.DLG:4
+msgid "ええ、わかってる。"
+msgstr "Yes, I know."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0001600.DLG:5
+msgid "みんな、いくわよっ！"
+msgstr "Everyone, let's go!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0001600.DLG:6
+msgid "ええ、わかったわ。"
+msgstr "Yes, understood."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0001700.DLG:2
+msgid "クリス殿！報告いたします！"
+msgstr "Sir Chris! I have a report!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0002100.DLG:2
+msgid "ぶりぁぁ～！"
+msgstr "Buriaaah~!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0002200.DLG:2
+msgid ""
+"あにき～っ！\n"
+"こいつら強すぎっす～！"
+msgstr ""
+"Bro~!\n"
+"These guys are way too strong~!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0002300.DLG:2
+msgid "ノグ！"
+msgstr "Nog!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0002400.DLG:2
+msgid "ぐっ…わ、私はいったい…"
+msgstr "Ugh... Wh-what am I..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0002400.DLG:3
+#: STAGE/STAGESTR.STR:0011400.DLG:2
+msgid ""
+"悔いはない…\n"
+"その力…やはり本物だったようだ…"
+msgstr ""
+"No regrets... That power...\n"
+"was the real thing\n"
+"after all..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0002600.DLG:2
+msgid ""
+"うおおおおお！\n"
+"わが夫のカタキ！！"
+msgstr ""
+"Uoooooh!\n"
+"Vengeance for my husband!!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0002700.DLG:2
+msgid ""
+"ぐっ！私の理想が…\n"
+"バンパイアの理想世界が…"
+msgstr ""
+"Ugh! My ideal... the\n"
+"vampires' ideal world..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0002900.DLG:2
+msgid "くらうっす…"
+msgstr "Gotcha..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0003100.DLG:2
+msgid "ばかなっ！この…マンビー様がっ！"
+msgstr "Impossible! Me... the great Manbee!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0003200.DLG:2
+msgid "ぐっ！強え、聞いてねえぞ…"
+msgstr "Ugh! Strong... nobody told me..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0003300.DLG:2
+msgid "ちきしょうっ！負けかよ…"
+msgstr "Damn it! We lost..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0003600.DLG:2
+msgid "我はバンパイア…不死の王なり…"
+msgstr "I am a vampire... the undying king..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0003700.DLG:2
+msgid "これが新生魔王軍の力…退くぞっ！"
+msgstr ""
+"So this is the new demon\n"
+"army's power... Fall back!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0003700.DLG:3
+msgid "これが新生魔王軍の力…逃げるぞっ！"
+msgstr ""
+"So this is the new demon\n"
+"army's power... Run!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0003800.DLG:2
+msgid "そんな…リューハイン様…"
+msgstr "No... Lord Ryuhain..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0003900.DLG:2
+msgid "アオーーーン！"
+msgstr "Awoooooo!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0004000.DLG:2
+msgid "フェンリル！"
+msgstr "Fenrir!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0004100.DLG:2
+msgid ""
+"ヒロ様、申し訳ありません…\n"
+"私にはどうしても…"
+msgstr ""
+"Lady Hiro, I'm sorry...\n"
+"I just can't..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0004200.DLG:2
+msgid ""
+"あら、ヒロ様。我々がお仕えして\n"
+"いたのはジャネス様よ。貴方に、理由を\n"
+"説明する必要なんてあるのかしら？"
+msgstr ""
+"Oh, Lady Hiro. The one we served\n"
+"was Lord Janess. Do we really need\n"
+"to explain ourselves to you?"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0004300.DLG:2
+msgid "ふふ、楽しめそうね…"
+msgstr "Heh heh, this should be fun..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0004800.DLG:2
+msgid "この国を守る…それが私の…使命…"
+msgstr ""
+"To protect this country...\n"
+"that is my... duty..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0004900.DLG:2
+msgid ""
+"がはっ…魔族めっ！\n"
+"俺が倒れても次の勇者が現れる…必ず…"
+msgstr ""
+"Gah... Demons! Even if I\n"
+"fall, the next hero will rise...\n"
+"I swear it..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0005000.DLG:2
+msgid "ワシはコリーア…"
+msgstr "I am Coria..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0005100.DLG:2
+msgid "ぐっ！闇の力め…止めねばならぬ…"
+msgstr ""
+"Ugh! Power of darkness...\n"
+"it must be stopped..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0005200.DLG:2
+msgid "コリーア様…この者の力はいったい…"
+msgstr ""
+"Lady Coria... what\n"
+"is this one's power..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0005300.DLG:2
+msgid ""
+"災いの黒き炎…\n"
+"あなたの力は強大過ぎる…"
+msgstr ""
+"Black flame of ruin...\n"
+"your power is too great..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0005400.DLG:2
+msgid "コリーア様…私は…誰…なの…"
+msgstr "Lady Coria... who... am I..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0005600.DLG:2
+msgid ""
+"我らバードマンは神の使徒…\n"
+"負けるはずが…"
+msgstr ""
+"We birdmen are apostles\n"
+"of god... we can't lose..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0005700.DLG:2
+msgid "タレル！"
+msgstr "Tarel!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0005800.DLG:2
+msgid "ジャールガ！"
+msgstr "Jarga!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0005900.DLG:2
+msgid "クールクム！"
+msgstr "Kurukum!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0006000.DLG:2
+msgid "ちいっ！やりやがるぜっ！"
+msgstr "Tch! Not bad!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0006000.DLG:3
+msgid "悪りい…退くぜ…"
+msgstr "Sorry... I'm pulling back..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0006000.DLG:4
+msgid "ちっ…やりやがるぜ…"
+msgstr "Tch... not bad..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0006000.DLG:5
+msgid "くそ…ここまでか…"
+msgstr "Damn... is this it..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0006100.DLG:2
+msgid "殿…すみませぬ…"
+msgstr "My lord... forgive me..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0006200.DLG:2
+msgid "新山！"
+msgstr "Niiyama!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0006300.DLG:2
+msgid "くっ！ここまでか…"
+msgstr "Ugh! Is this it..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0006300.DLG:3
+msgid "くっ…申し訳…ございません…"
+msgstr "Ugh... I'm... so sorry..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0006900.DLG:2
+msgid "ザーフラク様…今です…増援を…"
+msgstr ""
+"Lord Zarflak... now...\n"
+"send reinforcements..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0007000.DLG:2
+msgid "ドミニム！"
+msgstr "Dominim!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0007100.DLG:2
+msgid "ゲムルグ！"
+msgstr "Gemlug!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0007200.DLG:2
+msgid ""
+"我ら先鋒部隊を叩いただけで…\n"
+"図に乗るなよ…"
+msgstr ""
+"Don't get cocky... you\n"
+"only beat our vanguard..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0007300.DLG:2
+msgid "ジルオン！"
+msgstr "Zillion!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0007400.DLG:2
+msgid "ジャドウ！"
+msgstr "Jadow!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0007500.DLG:2
+msgid ""
+"あれは、憎しみに心を支配された\n"
+"哀れなジャドウの姿です…"
+msgstr ""
+"That is Jadow, a pitiful soul\n"
+"whose heart is ruled by hatred..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0007500.DLG:3
+msgid ""
+"ヒロ…どうか、ジャドウを…\n"
+"あなたの兄を止めてください。\n"
+"憎しみの痛みから解放してあげて…"
+msgstr ""
+"Hiro... please stop Jadow...\n"
+"your brother. Free him from\n"
+"the pain of his hatred..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0007700.DLG:2
+msgid ""
+"ぐっ！光の騎士団が…闇に負けるなど…\n"
+"あってはならぬ…ならぬのだ…"
+msgstr ""
+"Ugh! The knights of\n"
+"light... losing to darkness...\n"
+"It cannot be... It must not be..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0007800.DLG:2
+msgid ""
+"グリーザ様…\n"
+"私たちは正しいのですよね…"
+msgstr ""
+"Lord Greeza... we are\n"
+"in the right, aren't we..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0007900.DLG:2
+msgid "ちっ！魔族どもめっ！"
+msgstr "Tch! Damn demons!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0008500.DLG:2
+msgid "ぐおぉぉぉぉぉぉー！"
+msgstr "Guoooooooh!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0008500.DLG:3
+msgid "うぉぉおおおお！！"
+msgstr "Uwoooooh!!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0008600.DLG:2
+msgid "そんな…"
+msgstr "No..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0008700.DLG:2
+msgid "退くしかないか…"
+msgstr "We have no choice but to retreat..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0008800.DLG:2
+msgid "森を…森を壊さないで…"
+msgstr ""
+"The forest... please don't\n"
+"destroy the forest..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0008900.DLG:2
+msgid "くっ、これほどまでとは…退くぞっ！"
+msgstr ""
+"Ugh, I never thought\n"
+"they were this strong...\n"
+"Fall back!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0009000.DLG:2
+msgid ""
+"ダークエルフは敗れたが…\n"
+"エルフは決して貴様ら魔族の\n"
+"軍門には下らんぞっ！"
+msgstr ""
+"The Dark Elves may have lost...\n"
+"but elves will never\n"
+"bow to you demons!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0009000.DLG:3
+msgid "エルフを奴隷化する…？あの小娘が？"
+msgstr "Enslave the elves...? That little girl?"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0009000.DLG:4
+msgid ""
+"笑わせるなっ！\n"
+"魔族が支配する世は終わったのだ。"
+msgstr ""
+"Don't make me laugh!\n"
+"The age of demon rule\n"
+"is over."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0009000.DLG:5
+msgid "それを今から分からせてやろう。"
+msgstr ""
+"I'll make you understand\n"
+"that right now."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0009000.DLG:6
+msgid ""
+"ああ、止めはしない…\n"
+"お前の好きに暴れて来い。"
+msgstr ""
+"Yes, I won't stop you...\n"
+"Go wild as you please."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0009100.DLG:2
+msgid "ブルムーン！"
+msgstr "Blue Moon!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0009200.DLG:2
+msgid "く…そ…オレはまだやれる…やれるぜ…"
+msgstr ""
+"Da...mn... I can still\n"
+"fight... I can still fight..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0009200.DLG:3
+msgid ""
+"プロミネント、\n"
+"俺はあの一番アホづらの奴を殺る！\n"
+"いいだろ？"
+msgstr ""
+"Prominent,\n"
+"I'm killing that one with\n"
+"the dumbest face!\n"
+"Fine by you?"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0009300.DLG:2
+msgid ""
+"ぐふっ…この私が死ぬ…？\n"
+"いやだ…まだ死にたくな…い"
+msgstr ""
+"Guh... I'm dying...? No...\n"
+"I don't want to die ye...t"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0010100.DLG:2
+msgid "我はルドーラ…負けるはずなどない…"
+msgstr "I am Rudora... I cannot possibly lose..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0010500.DLG:2
+msgid "我は強化ルドーラ…負けるはずなどない…"
+msgstr ""
+"I am Rudora reborn... I\n"
+"cannot possibly lose..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0010700.DLG:2
+msgid "我は闘神…負けるはずなどない…"
+msgstr ""
+"I am the War God... I\n"
+"cannot possibly lose..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0010800.DLG:2
+msgid "我はミューファ…負けるはずなどない…"
+msgstr "I am Myufa... I cannot possibly lose..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0010900.DLG:2
+msgid "我はシズファ…負けるはずなどない…"
+msgstr "I am Shizfa... I cannot possibly lose..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0011000.DLG:2
+msgid "我はクレファ…負けるはずなどない…"
+msgstr "I am Clefa... I cannot possibly lose..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0011500.DLG:2
+msgid "グレイだ…"
+msgstr "It's Gray..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0011600.DLG:2
+msgid "ザップロイだ…"
+msgstr "It's Zap Roy..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0011700.DLG:2
+msgid "ミリオンだ…"
+msgstr "It's Million..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0012200.DLG:2
+msgid "ワシハゼッタイシンキョウカコリーア…"
+msgstr ""
+"IAMABSOLUTELYTRUE\n"
+"EMPOWEREDCORIA..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0012300.DLG:2
+msgid ""
+"これが…ジャネスを超えうる…\n"
+"新しい力…"
+msgstr ""
+"So this is... a new power...\n"
+"that can surpass Janess..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0012800.DLG:3
+msgid ""
+"この期に及んで、\n"
+"まだ自分の部下を送るか･･･"
+msgstr ""
+"Even now,\n"
+"he still sends his underlings..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0012800.DLG:4
+msgid "父様…姉さま…力を…貸して…"
+msgstr "Father... Sister... lend me... strength..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0012900.DLG:3
+msgid ""
+"まったくだ、ナメられたもんだぜ、\n"
+"こんな下っ端がいくら来ようが俺たちの\n"
+"相手じゃないぜ。"
+msgstr ""
+"No kidding, they're mocking\n"
+"us. No matter how\n"
+"many grunts come,\n"
+"they're no match for us."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0013000.DLG:2
+msgid "くっ…みんなごめん…"
+msgstr "Ugh... Sorry, everyone..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0013000.DLG:3
+msgid ""
+"サトー…、\n"
+"そんなボロボロの格好で\n"
+"言えるセリフか…？"
+msgstr ""
+"Sato...\n"
+"Can you really say that\n"
+"looking so beat up...?"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0013000.DLG:4
+msgid "はぁ…はぁ…まったくキリがないね…"
+msgstr ""
+"Huff... huff... There's\n"
+"no end to them..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0013000.DLG:5
+msgid ""
+"心配いらないよ。\n"
+"きっとまた、いつか会える。"
+msgstr ""
+"Don't worry.\n"
+"I'm sure we'll meet again someday."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0013100.DLG:5
+msgid ""
+"姫さんとサトーは\n"
+"うまく逃げただろうか…"
+msgstr ""
+"I wonder if the princess and Sato\n"
+"got away all right..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0013100.DLG:6
+msgid "ああ、そうだな。"
+msgstr "Yeah, I hope so."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0013400.DLG:2
+msgid "アリウェスじゃ･･･"
+msgstr "Ariwes..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0013500.DLG:2
+msgid "ジグライド･･･"
+msgstr "Seaglide..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0013800.DLG:2
+msgid "くっ…ここはいったん退かせてもらう…"
+msgstr "Ugh... I'll withdraw for now..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0013800.DLG:3
+msgid "ソルティ様…申し訳ございません…"
+msgstr "Lord Salty... I'm terribly sorry..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0013800.DLG:4
+msgid "噂で聞いたことがある…"
+msgstr "I've heard the rumors..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0013800.DLG:5
+msgid ""
+"単身カイゼルオーン地方に乗り込み、\n"
+"君主のガイザーを斬り伏せ、国を手中に\n"
+"治めた男。"
+msgstr ""
+"The man who stormed the\n"
+"Kaiseroon region alone,\n"
+"cut down its ruler Geyser,\n"
+"and took the country."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0013800.DLG:6
+msgid ""
+"しかし、これは好機。\n"
+"敵の大将が自ら出てきてくれた。"
+msgstr ""
+"But this is our chance.\n"
+"The enemy commander\n"
+"came out himself."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0013800.DLG:7
+msgid ""
+"行くぞっ！\n"
+"我等がムロマチ騎士の力を存分に見せて\n"
+"やろう！"
+msgstr ""
+"Let's go! We'll show\n"
+"them the full might of\n"
+"Muromachi's knights!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0013800.DLG:8
+msgid "ちっ…このような者に…"
+msgstr "Tch... to someone like this..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0013800.DLG:9
+msgid "まだ…終わるわけには…"
+msgstr "I can't... end it yet..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0013800.DLG:10
+msgid ""
+"その男が持っていたとされる剣、\n"
+"それこそがあの…"
+msgstr ""
+"The sword that man\n"
+"was said to carry,\n"
+"that is the very..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0013900.DLG:2
+msgid "退きます…"
+msgstr "I'm withdrawing..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0013900.DLG:3
+msgid "やはり…勝てませんか…"
+msgstr "As I thought... we can't win..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0013900.DLG:4
+msgid "”魔剣ランシュヴァイク”"
+msgstr "\"Demon Sword Lanschweig\""
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0013900.DLG:5
+msgid ""
+"なるほど･･･\n"
+"ただの狂犬ではなさそうですね。"
+msgstr ""
+"I see...\n"
+"This is no mere mad dog."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0013900.DLG:6
+msgid "く…一旦退かせて頂きます…"
+msgstr ""
+"Ugh... Allow me to\n"
+"withdraw for now..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0013900.DLG:7
+msgid "まさか…これほどとは…"
+msgstr "No way... this strong..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0014000.DLG:2
+msgid "ちいっ！俺としたことが…"
+msgstr "Tch! How could I..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0014000.DLG:3
+msgid "ぐっ！自分が信じた道だ…悔いはない…"
+msgstr ""
+"Ugh! It's the path I\n"
+"believed in... no regrets..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0014000.DLG:4
+msgid "あいつの持っている剣･･･まさか！？"
+msgstr ""
+"That sword he's\n"
+"holding... It can't be?!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0014000.DLG:5
+msgid "くそっ…お前のような者がいるから…"
+msgstr "Damn... because of people like you..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0014000.DLG:6
+msgid "くそっ…まだ…やれるぞ…"
+msgstr "Damn... I can... still fight..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0014200.DLG:2
+msgid "ザラック…"
+msgstr "Zarak..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0014300.DLG:2
+msgid "このゴルベリアスが…"
+msgstr "I, Golbelius..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0014400.DLG:2
+msgid ""
+"がはっ…てめぇ等…\n"
+"ちきしょう…ぶっ殺…す…"
+msgstr ""
+"Gah... You bastards...\n"
+"damn it... I'll kill... you..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0014500.DLG:2
+msgid "ギャアーーーーーン！"
+msgstr "Gyaaaaaaaaan!"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0014800.DLG:2
+msgid "シンバ…すまない…"
+msgstr "Shinba... forgive me..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0014800.DLG:3
+msgid "あれが、魔王…そしてヒロ様の兄…"
+msgstr ""
+"So that's the Demon Lord... and\n"
+"Lady Hiro's brother..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0014800.DLG:4
+msgid "くっ…退かせて頂きます…"
+msgstr "Ugh... Allow me to withdraw..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0015100.DLG:2
+msgid "ムゲン…"
+msgstr "Mugen..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0015200.DLG:2
+msgid "ブレイク…"
+msgstr "Break..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0015300.DLG:2
+msgid "カミシア…"
+msgstr "Kamisia..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0015400.DLG:2
+msgid "ギガス…"
+msgstr "Gigas..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0015500.DLG:2
+msgid "ごめん…みんな…"
+msgstr "Sorry... everyone..."
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0015500.DLG:3
+msgid "ヒロ、いいんだね？"
+msgstr "Hiro, are you sure?"
+
+#. Room: 4 lines, 390 px wide
+#: STAGE/STAGESTR.STR:0015500.DLG:4
+msgid "どうしてなんだ…みんな…"
+msgstr "Why... everyone..."
