@@ -1,6 +1,5 @@
 SPECTRAL FORCE CHRONICLE - ENGLISH LANGUAGE PACK + DISC PATCH SCRIPT
 =====================================================================
-Built 2026-12-09. Private copy: it contains game files rebuilt from the disc, so do not share it publicly.
 
 WHAT IS IN THIS ZIP
 -------------------
