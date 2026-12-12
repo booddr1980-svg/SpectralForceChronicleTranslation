@@ -32,6 +32,12 @@ WHAT IS IN THIS ZIP
 
 Keep the folders as they are: the scripts find each other by these paths.
 
+lang/en/build/JAPPACK/STAGE/STAGESTR.STR is stored packed, as STAGESTR.STR.xz (173 MB unpacked, over GitHub's
+100 MB file limit). make_en_iso.py unpacks it by itself when it builds the image. For the PC port or Android
+(sections 2 and 3), unpack it once before copying lang/en, from this folder:
+    python3 tools/make_en_iso.py --unpack
+The BPS patch needs none of this.
+
 
 1. PS2, PCSX2 OR ANY PS2 EMULATOR (Windows, macOS, Linux, Steam Deck, Android)
 -----------------------------------------------------------------------------
