@@ -1,95 +1,119 @@
-SPECTRAL FORCE CHRONICLE - ENGLISH LANGUAGE PACK + DISC PATCH SCRIPT
-=====================================================================
+SPECTRAL FORCE CHRONICLE - ENGLISH PACK
+=======================================
+Built 2026-12-12. 
+
+Pick your platform below. Everything starts from your own copy of the Japanese PS2 disc, Spectral Force Chronicle
+(SLPM-65967). Check your image before you start:
+
+  Japanese image:  3,138,781,184 bytes
+                   MD5    97297bede12c537f6aa2a8619f501e88
+                   SHA-1  bcfc52dcab92e9093f381c5009bfe3146e526714
+  English image:   3,314,980,864 bytes
+                   MD5    ec4a0de5279a58a46ccaa32eb45277de
+                   SHA-1  77c79f9c340639f8983d37b548a5733e8502e6fe
+                   CRC-32 243629e4
+
+How to get a checksum:  Windows   certutil -hashfile "file.iso" MD5
+                        macOS     md5 "file.iso"
+                        Linux     md5sum "file.iso"
+
 
 WHAT IS IN THIS ZIP
 -------------------
-  lang/en/build/          The built English pack: the game's text archives, the font and LAYOUT.INI.
-                          The PC port reads these files before the disc. make_en_iso.py puts them into a disc image.
-  lang/en/*.po            The translation catalogs this pack was built from (edit these to change the text).
-  lang/en/images.json     Menu words that are pictures (buttons, status labels), redrawn in English.
-  lang/en/language.ini    The language's name.
-  tools/make_en_iso.py    The disc patch script (makes an English .iso for a real PS2 or PCSX2).
-  tools/lang/codepatch.py Needed by make_en_iso.py (the small code changes for the English layout).
-  launcher/data/slpm_65967.sha1   List of the original disc's files, used to check your .iso.
-  screenshots/            A few English scenes from the PC port.
+  sfc-en.bps              The disc patch (BPS): Japanese image -> English image. Small, and it works with any BPS patcher.
+  lang/en/build/          The built English files: text archives, font, high-resolution letters, LAYOUT.INI.
+                          The PC port and the Android app read these. make_en_iso.py puts them into a disc image.
+  lang/en/*.po            The translation itself (edit these to change the text).
+  lang/en/images.json     Menu words that are pictures, redrawn in English.
+  tools/make_en_iso.py    Makes the English image, or applies the patch (Python 3.8+, nothing to install).
+  tools/lang/             The translation tools and the font the English letters are drawn from (DejaVu Sans).
+  launcher/data/          The list of the original disc's files, used to check your image.
+  screenshots/            English scenes from the PC port.
 
-Keep the folders exactly as they are: the script finds lang/en/build and the other files by these paths.
-
-
-A) PLAY IN ENGLISH ON A PS2 OR IN PCSX2 (make a patched .iso)
-------------------------------------------------------------
-You need:
-  - Python 3.8 or newer (only the standard library, nothing to install with pip).
-      Windows: https://www.python.org/downloads/  (tick "Add python.exe to PATH" in the installer)
-  - Your own image of the Japanese disc: Spectral Force Chronicle, SLPM-65967.
-    The script checks it: SHA-1 bcfc52dcab92e9093f381c5009bfe3146e526714, 3,138,781,184 bytes.
-  - About 3.5 GB of free space for the new image.
-
-Steps:
-  1. Unzip this folder somewhere (for example your Desktop).
-  2. Open a terminal in the SFC-English-Pack folder
-       Windows: open the folder in Explorer, click the address bar, type  cmd  and press Enter.
-       Linux/macOS: right-click the folder > Open in Terminal.
-  3. Run (put your own .iso path in the quotes):
-
-       python3 tools/make_en_iso.py "C:\Games\Spectral Force Chronicle (Japan).iso"
-
-     On Windows type  python  or  py  instead of  python3  if python3 is not found.
-
-  4. Wait about a minute. The script copies the image, swaps in the English files, then reads the new image back and
-     checks every file. When it prints "Done", the new image is next to the original:
-
-       Spectral Force Chronicle (Japan) [en].iso
-
-     The original image is never changed.
-
-  5. Load the [en].iso in PCSX2, or burn it to a DVD-R for a modded PS2 / load it with OPL.
-     The image grows to about 3.31 GB: still fits on a single-layer DVD.
-
-Useful options:
-  --out "D:\sfc-english.iso"      choose where the new image goes
-  --bps sfc-en.bps                also write a small BPS patch (original -> English) to share with others instead
-                                  of the image. Only the changed bytes are in it: people apply it to their own disc.
-  --force                         build from an image with a different checksum (other dump of the same game).
-                                  No patch is written in that case.
-
-Applying a BPS patch (for someone who got only the .bps):
-       python3 tools/make_en_iso.py --apply sfc-en.bps "original.iso" "english.iso"
-  Floating IPS (Flips) or any other BPS patcher works too.
-
-If the script says the image does not match: your dump is a different version or is damaged.
-Try --force (it still checks each file), or make a fresh dump of the disc.
+Keep the folders as they are: the scripts find each other by these paths.
 
 
-B) PLAY IN ENGLISH IN THE PC PORT (SFC-Recomp)
----------------------------------------------
-  1. Copy the lang/en folder from this zip into the launcher's language folder, replacing the old one:
-       Linux:   ~/.local/share/sfc-recomp/lang/en
+1. PS2, PCSX2 OR ANY PS2 EMULATOR (Windows, macOS, Linux, Steam Deck, Android)
+-----------------------------------------------------------------------------
+Make an English disc image once, then play it anywhere a PS2 game runs.
+
+  Easiest: a BPS patcher.
+    - Windows and Linux: Floating IPS (Flips). Open it, choose "Apply Patch", pick sfc-en.bps, then your
+      Japanese .iso, then where to save the English .iso.
+    - macOS: MultiPatch (from the Mac App Store or GitHub) does the same.
+    - Any computer with Python 3.8 or newer (Windows: python.org, tick "Add python.exe to PATH"):
+          python3 tools/make_en_iso.py --apply sfc-en.bps "Japanese.iso" "English.iso"
+      On Windows type  py  instead of  python3.
+    The patch checks your image before it writes anything and checks the result afterwards. Compare the result
+    with the English checksums above.
+
+  Or build the image from the files in lang/en/build (needs Python, same result):
+          python3 tools/make_en_iso.py "Japanese.iso"
+    The English image is written next to the original as "<name> [en].iso". It copies, replaces the English
+    files and reads every file back ("11 replaced, 152 byte-identical" is a complete English build).
+
+  Then play it:
+    - PCSX2 (Windows, macOS, Linux): add the English .iso to the game list.
+    - Steam Deck: install PCSX2 from Discover in Desktop Mode (or with EmuDeck) and add the .iso.
+    - Android: a PS2 emulator app can load the .iso. The PC port's Android app (section 3) runs faster.
+    - Real PS2: load it with OPL from USB, SMB or an internal drive, or burn it to a DVD-R for a modded console.
+      The image is 3.31 GB and still fits a single-layer DVD.
+
+  The original image is never changed.
+
+
+2. PC PORT: WINDOWS AND LINUX (SFC-Recomp)
+------------------------------------------
+The recompiled native game: 60 fps, widescreen, up to 4x resolution, save states, fast-forward.
+
+  1. Download the SFC-Recomp release for Windows or Linux and unpack it (Linux needs Python 3.9+, CMake, GCC or
+     Clang and the SDL packages: see docs/release.md in the release).
+  2. Start sfc-launcher, choose your Japanese disc or .iso, press Build (15 minutes to an hour, once).
+  3. Copy lang/en from this zip into the launcher's language folder, replacing an older copy:
        Windows: %LOCALAPPDATA%\sfc-recomp\lang\en
-     (or the repository's lang/en if you run from the source tree)
-  2. In the launcher choose English as the language, then Play.
-     Or set   language = en   in lang/settings.ini.
-  3. Browser version: in the launcher press Play in browser (it sends the language along), or on the page use
-     "Import language folder..." and pick the lang/en folder.
+       Linux:   ~/.local/share/sfc-recomp/lang/en
+  4. Choose English in the launcher, then Play. F10 opens the options in the game; Display > Render scale 2 or
+     more gives the smooth high-resolution letters.
 
-Note on save states: a save state keeps the pictures the game had loaded when it was saved. A state made in
-Japanese can still show some Japanese labels until the game loads that screen again. Saves on the memory card are
-not affected.
+  Browser version: in the launcher press Play in browser (it sends the language along).
 
 
-C) CHANGE THE TRANSLATION
--------------------------
-Edit lang/en/*.po (Poedit, or any text editor), then rebuild the pack from the SFC-Recomp repository/release:
-       python3 tools/lang/build.py en
-and run make_en_iso.py again. The script always uses whatever is in lang/en/build at that moment.
+3. ANDROID PHONE OR TABLET (the PC builds, the phone plays)
+-----------------------------------------------------------
+  1. Do section 2 on a PC first, including step 3 (the English files go into the game file).
+  2. In the launcher: 6. Android phone or tablet > Make the Android game file (20 minutes to an hour).
+     It writes game-android/sfc-android.sfcgame (about 3 GB).
+  3. Install sfc-recomp-android-arm64.apk from the release on the phone, copy the .sfcgame file to the phone (for
+     example into Download), open SFC Recomp and press "Choose the game file...".
+  The on-screen PS2 controls appear on a touch screen; a Bluetooth or USB controller works too.
+
+  To update only the English text later, no new game file is needed: copy lang/en/build from this zip over
+  Android/data/io.github.freeze_man_1.sfcrecomp/files/lang/en/build on the phone (USB file transfer, or
+  adb push lang/en/build /sdcard/Android/data/io.github.freeze_man_1.sfcrecomp/files/lang/en/), then close the
+  app fully and start it again.
 
 
-SCREENSHOTS
------------
-  1-unit-status.png         unit status / level-up screen
-  2-victory-conditions.png  stage victory and defeat conditions
-  3-dialogue.png            training plan dialogue (the INFO labels at the top are still Japanese in this shot:
-                            the save state it came from was made before those pictures were translated)
-  4-battle.png              battle HUD with an English unit name
-  5-spoils.png              battle spoils with English item names
-  6-ability-name.png        ability name during a battle animation
+4. STEAM DECK
+-------------
+  - Simplest: the English image in PCSX2 (section 1).
+  - The PC port: the Linux release runs in Desktop Mode. Building on the Deck needs the Linux build tools; SteamOS
+    does not ship them, so use a container (distrobox) or build on another Linux PC. Not yet tried on a Deck.
+
+
+NOTES
+-----
+  - Save states keep the font and pictures the game had loaded when they were saved. After updating the English
+    files, start the game afresh and load your memory card save; states made from then on show the new text.
+  - Memory card saves work across updates and between the English and Japanese versions.
+
+
+5. CHANGE THE TRANSLATION AND MAKE THIS ZIP AGAIN
+--------------------------------------------------
+Edit lang/en/*.po (Poedit, or any text editor). Then, in the SFC-Recomp source folder (with the disc's files in
+disc/ and the Python packages Pillow and numpy installed):
+
+    python3 tools/lang/fitcheck.py en --all           checks every line fits its box
+    python3 tools/release/make_english_pack.py --iso "Japanese.iso" --screenshots <folder of pictures>
+
+The second command rebuilds the English files, makes the English image and its patch, measures the checksums,
+writes this guide and packs dist/SFC-English-Pack.zip. Without --iso the zip has no patch.
