@@ -1,0 +1,4 @@
+# Unpacked from STAGESTR.STR.xz by tools/make_en_iso.py (173 MB: over GitHub's file limit)
+lang/*/build/JAPPACK/STAGE/STAGESTR.STR
+*.part
+__pycache__/
