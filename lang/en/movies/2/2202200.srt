@@ -1,6 +1,6 @@
 1
 00:00:00,490 --> 00:00:02,040
-Defeated by Jadow, Hiro escaped
+Defeated by Jadou, Hiro escaped
 
 2
 00:00:02,090 --> 00:00:05,160
@@ -20,7 +20,7 @@ Shown into the castle, the two of them
 
 6
 00:00:14,710 --> 00:00:17,510
-met Shinba, the young king of Muromachi.
+met Simba, the young king of Muromachi.
 
 7
 00:00:17,860 --> 00:00:20,440
@@ -28,5 +28,5 @@ Sato asked him to look after Hiro,
 
 8
 00:00:20,550 --> 00:00:23,330
-and Shinba gladly agreed.
+and Simba gladly agreed.
 

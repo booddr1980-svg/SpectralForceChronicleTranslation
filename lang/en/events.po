@@ -27,7 +27,7 @@ msgstr "...Suit yourself."
 #. Room: 4 lines, 390 px wide
 #: EVENT/DLG.STR:0000100.DLG:5
 msgid "何か言ったか？チク。"
-msgstr "Did you say something, Chiku?"
+msgstr "Did you say something, Chic?"
 
 #. Room: 4 lines, 390 px wide
 #: EVENT/DLG.STR:0000100.DLG:6
@@ -267,7 +267,7 @@ msgstr "Ugh! My body... won't move..."
 msgid "感心してる場合か、チク！"
 msgstr ""
 "Is this a time to be\n"
-"impressed, Chiku?!"
+"impressed, Chic?!"
 
 #. Room: 4 lines, 390 px wide
 #: EVENT/DLG.STR:0000500.DLG:4
@@ -295,7 +295,7 @@ msgstr "More are coming, be careful."
 #: EVENT/DLG.STR:0000500.DLG:9
 #: EVENT/DLG.STR:0013100.DLG:3
 msgid "ふっ、ボロボロはお互い様だろ、チク。"
-msgstr "Heh, we're both beat up, Chiku."
+msgstr "Heh, we're both beat up, Chic."
 
 #. Room: 4 lines, 390 px wide
 #: EVENT/DLG.STR:0000600.DLG:2
@@ -359,7 +359,7 @@ msgid ""
 "独立したエルフ達。"
 msgstr ""
 "Yes. In recent years they broke away\n"
-"from Queen Azelea's\n"
+"from Queen Azerea's\n"
 "Verdant Elf army\n"
 "to stand on their own."
 
@@ -410,7 +410,7 @@ msgstr ""
 #: EVENT/DLG.STR:0001200.DLG:3
 msgid "後でジャネス様に怒られるんじゃ･･･？"
 msgstr ""
-"Won't Lord Janess\n"
+"Won't Lord Janus\n"
 "be mad at us later...?"
 
 #. Room: 4 lines, 390 px wide
@@ -502,7 +502,7 @@ msgid ""
 "先に行ったシフォンに、\n"
 "やつらを近づけるわけにはいかない。"
 msgstr ""
-"Listen, Lange.\n"
+"Listen, Langeais.\n"
 "We can't let them get near\n"
 "Chiffon up ahead."
 
@@ -621,7 +621,7 @@ msgstr ""
 #. Room: 4 lines, 390 px wide
 #: EVENT/DLG.STR:0003800.DLG:2
 msgid "そんな…リューハイン様…"
-msgstr "No... Lord Ryuhain..."
+msgstr "No... Lord Ryuhein..."
 
 #. Room: 4 lines, 390 px wide
 #: EVENT/DLG.STR:0003900.DLG:2
@@ -666,7 +666,7 @@ msgstr ""
 #. Room: 4 lines, 390 px wide
 #: EVENT/DLG.STR:0005000.DLG:2
 msgid "ワシはコリーア…"
-msgstr "I am Coria..."
+msgstr "I am Coliea..."
 
 #. Room: 4 lines, 390 px wide
 #: EVENT/DLG.STR:0005100.DLG:2
@@ -679,7 +679,7 @@ msgstr ""
 #: EVENT/DLG.STR:0005200.DLG:2
 msgid "コリーア様…この者の力はいったい…"
 msgstr ""
-"Lady Coria... what\n"
+"Lady Coliea... what\n"
 "is this one's power..."
 
 #. Room: 4 lines, 390 px wide
@@ -692,7 +692,7 @@ msgstr ""
 #. Room: 4 lines, 390 px wide
 #: EVENT/DLG.STR:0005400.DLG:2
 msgid "コリーア様…私は…誰…なの…"
-msgstr "Lady Coria... who... am I..."
+msgstr "Lady Coliea... who... am I..."
 
 #. Room: 4 lines, 390 px wide
 #: EVENT/DLG.STR:0005600.DLG:2
@@ -709,12 +709,12 @@ msgstr "Tarel!"
 #. Room: 4 lines, 390 px wide
 #: EVENT/DLG.STR:0005800.DLG:2
 msgid "ジャールガ！"
-msgstr "Jarga!"
+msgstr "Jahrga!"
 
 #. Room: 4 lines, 390 px wide
 #: EVENT/DLG.STR:0005900.DLG:2
 msgid "クールクム！"
-msgstr "Kurukum!"
+msgstr "Kulchum!"
 
 #. Room: 4 lines, 390 px wide
 #: EVENT/DLG.STR:0006000.DLG:2
@@ -729,7 +729,7 @@ msgstr "My lord... forgive me..."
 #. Room: 4 lines, 390 px wide
 #: EVENT/DLG.STR:0006200.DLG:2
 msgid "新山！"
-msgstr "Niiyama!"
+msgstr "Shinzan!"
 
 #. Room: 4 lines, 390 px wide
 #: EVENT/DLG.STR:0006300.DLG:2
@@ -740,7 +740,7 @@ msgstr "Ugh! Is this it..."
 #: EVENT/DLG.STR:0006900.DLG:2
 msgid "ザーフラク様…今です…増援を…"
 msgstr ""
-"Lord Zarflak... now...\n"
+"Lord Zaflak... now...\n"
 "send reinforcements..."
 
 #. Room: 4 lines, 390 px wide
@@ -763,12 +763,12 @@ msgstr ""
 #. Room: 4 lines, 390 px wide
 #: EVENT/DLG.STR:0007300.DLG:2
 msgid "ジルオン！"
-msgstr "Zillion!"
+msgstr "Ziluon!"
 
 #. Room: 4 lines, 390 px wide
 #: EVENT/DLG.STR:0007400.DLG:2
 msgid "ジャドウ！"
-msgstr "Jadow!"
+msgstr "Jadou!"
 
 #. Room: 4 lines, 390 px wide
 #: EVENT/DLG.STR:0007700.DLG:2
@@ -784,7 +784,7 @@ msgstr ""
 #: EVENT/DLG.STR:0007800.DLG:2
 msgid "グリーザ様…私たちは正しいのですよね…"
 msgstr ""
-"Lord Greeza... we are\n"
+"Lord Guriza... we are\n"
 "in the right, aren't we..."
 
 #. Room: 4 lines, 390 px wide
@@ -891,13 +891,13 @@ msgstr ""
 #. Room: 4 lines, 390 px wide
 #: EVENT/DLG.STR:0010100.DLG:2
 msgid "我はルドーラ…負けるはずなどない…"
-msgstr "I am Rudora... I cannot possibly lose..."
+msgstr "I am Ludora... I cannot possibly lose..."
 
 #. Room: 4 lines, 390 px wide
 #: EVENT/DLG.STR:0010500.DLG:2
 msgid "我は強化ルドーラ…負けるはずなどない…"
 msgstr ""
-"I am Rudora reborn... I\n"
+"I am Ludora reborn... I\n"
 "cannot possibly lose..."
 
 #. Room: 4 lines, 390 px wide
@@ -910,12 +910,12 @@ msgstr ""
 #. Room: 4 lines, 390 px wide
 #: EVENT/DLG.STR:0010800.DLG:2
 msgid "我はミューファ…負けるはずなどない…"
-msgstr "I am Myufa... I cannot possibly lose..."
+msgstr "I am Meufa... I cannot possibly lose..."
 
 #. Room: 4 lines, 390 px wide
 #: EVENT/DLG.STR:0010900.DLG:2
 msgid "我はシズファ…負けるはずなどない…"
-msgstr "I am Shizfa... I cannot possibly lose..."
+msgstr "I am Shizufa... I cannot possibly lose..."
 
 #. Room: 4 lines, 390 px wide
 #: EVENT/DLG.STR:0011000.DLG:2
@@ -930,7 +930,7 @@ msgstr "It's Gray..."
 #. Room: 4 lines, 390 px wide
 #: EVENT/DLG.STR:0011600.DLG:2
 msgid "ザップロイだ…"
-msgstr "It's Zap Roy..."
+msgstr "It's Zabbroy..."
 
 #. Room: 4 lines, 390 px wide
 #: EVENT/DLG.STR:0011700.DLG:2
@@ -949,7 +949,7 @@ msgstr ""
 msgid "これが…ジャネスを超えうる…新しい力…"
 msgstr ""
 "So this is... a new power...\n"
-"that can surpass Janess..."
+"that can surpass Janus..."
 
 #. Room: 4 lines, 390 px wide
 #: EVENT/DLG.STR:0012800.DLG:3
@@ -990,12 +990,12 @@ msgstr ""
 #. Room: 4 lines, 390 px wide
 #: EVENT/DLG.STR:0013400.DLG:2
 msgid "アリウェスじゃ･･･"
-msgstr "Ariwes..."
+msgstr "Aliwess..."
 
 #. Room: 4 lines, 390 px wide
 #: EVENT/DLG.STR:0013500.DLG:2
 msgid "ジグライド･･･"
-msgstr "Seaglide..."
+msgstr "Siegreid..."
 
 #. Room: 4 lines, 390 px wide
 #: EVENT/DLG.STR:0013800.DLG:2
@@ -1054,7 +1054,7 @@ msgstr "As I thought... we can't win..."
 #. Room: 4 lines, 390 px wide
 #: EVENT/DLG.STR:0013900.DLG:4
 msgid "”魔剣ランシュヴァイク”"
-msgstr "\"Demon Sword Lanschweig\""
+msgstr "\"Demon Sword Ran Shu Vaik\""
 
 #. Room: 4 lines, 390 px wide
 #: EVENT/DLG.STR:0013900.DLG:5
@@ -1087,12 +1087,12 @@ msgstr ""
 #. Room: 4 lines, 390 px wide
 #: EVENT/DLG.STR:0014200.DLG:2
 msgid "ザラック…"
-msgstr "Zarak..."
+msgstr "Zarack..."
 
 #. Room: 4 lines, 390 px wide
 #: EVENT/DLG.STR:0014300.DLG:2
 msgid "このゴルベリアスが…"
-msgstr "I, Golbelius..."
+msgstr "I, Golbeliath..."
 
 #. Room: 4 lines, 390 px wide
 #: EVENT/DLG.STR:0014400.DLG:2
@@ -1109,7 +1109,7 @@ msgstr "Gyaaaaaaaaan!"
 #. Room: 4 lines, 390 px wide
 #: EVENT/DLG.STR:0014800.DLG:2
 msgid "シンバ…すまない…"
-msgstr "Shinba... forgive me..."
+msgstr "Simba... forgive me..."
 
 #. Room: 4 lines, 390 px wide
 #: EVENT/DLG.STR:0014800.DLG:3
@@ -1131,7 +1131,7 @@ msgstr "Break..."
 #. Room: 4 lines, 390 px wide
 #: EVENT/DLG.STR:0015300.DLG:2
 msgid "カミシア…"
-msgstr "Kamisia..."
+msgstr "Camisia..."
 
 #. Room: 4 lines, 390 px wide
 #: EVENT/DLG.STR:0015400.DLG:2

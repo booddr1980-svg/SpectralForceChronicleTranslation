@@ -380,7 +380,7 @@ msgid ""
 "何も聞いていないのか…"
 msgstr ""
 "I am Hiro, second daughter of\n"
-"the Demon Lord Janess. Did Sister\n"
+"the Demon Lord Janus. Did Sister\n"
 "tell you nothing...?"
 
 #. Room: 4 lines, 390 px wide
@@ -569,7 +569,7 @@ msgid ""
 "お前を討つ！"
 msgstr ""
 "You must be\n"
-"the Demon Lord Janess!\n"
+"the Demon Lord Janus!\n"
 "We will strike you down on behalf\n"
 "of all the people of the world!"
 
@@ -599,7 +599,7 @@ msgid ""
 "ブリモリンのあにきよ～"
 msgstr ""
 "Bro, bro~\n"
-"Brimorin, my bro~"
+"Brimlin, my bro~"
 
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0100700.DLG:3
@@ -628,7 +628,7 @@ msgid ""
 "殺されちまったんだ。\n"
 "チャンスじゃねーか。"
 msgstr ""
-"The Demon Lord Janess got\n"
+"The Demon Lord Janus got\n"
 "killed by humans.\n"
 "This is our chance!"
 
@@ -674,7 +674,7 @@ msgid ""
 "グロミュー、俺達は仲間だ。\n"
 "かけがえのない仲間だ～"
 msgstr ""
-"Gromew, we're comrades.\n"
+"Glomyu, we're comrades.\n"
 "Irreplaceable comrades~"
 
 #. Room: 4 lines, 390 px wide
@@ -733,7 +733,7 @@ msgid ""
 "こいつは五勇者と呼ばれる…"
 msgstr ""
 "Idiot! Don't you know? He's one of\n"
-"the so-called Five Heroes..."
+"the so-called Five Warriors..."
 
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0100700.DLG:19
@@ -969,7 +969,7 @@ msgstr ""
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0101000.DLG:4
 msgid "バイアード！"
-msgstr "Byard!"
+msgstr "Bayard!"
 
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0101000.DLG:5
@@ -991,7 +991,7 @@ msgid ""
 "今からでも遅くない…\n"
 "私と共に父様の遺志を継ぐのだ！"
 msgstr ""
-"Byard.\n"
+"Bayard.\n"
 "It's not too late...\n"
 "Carry on Father's will with me!"
 
@@ -1002,7 +1002,7 @@ msgid ""
 "理解できぬ部分があったのです。"
 msgstr ""
 "...There was always a part of Lord\n"
-"Janess's thinking I couldn't accept."
+"Janus's thinking I couldn't accept."
 
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0101000.DLG:8
@@ -1060,7 +1060,7 @@ msgid ""
 msgstr ""
 "If every race lives freely,\n"
 "this world will fall to ruin...\n"
-"Byard... Mamie...\n"
+"Bayard... Mamie...\n"
 "Can't you understand that!"
 
 #. Room: 4 lines, 390 px wide
@@ -1103,7 +1103,7 @@ msgid ""
 "正気かバイアード！！"
 msgstr ""
 "A human?!\n"
-"Are you sane, Byard?!"
+"Are you sane, Bayard?!"
 
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0101100.DLG:5
@@ -1459,7 +1459,7 @@ msgstr "Awoon!"
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0101300.DLG:3
 msgid "バンバン…お前も感じているのだな…"
-msgstr "Banban... You feel it too..."
+msgstr "Ban Ban... You feel it too..."
 
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0101300.DLG:4
@@ -1486,7 +1486,7 @@ msgid ""
 "今のあなたは野望に心が汚れている…\n"
 "私はあなたが恐い…"
 msgstr ""
-"Ryuhain!\n"
+"Ryuhein!\n"
 "Ambition has stained your heart...\n"
 "I'm afraid of you..."
 
@@ -1582,7 +1582,7 @@ msgstr "Uooooooh!!"
 #: INGAME/INGAME.STR:0101500.DLG:3
 #: INGAME/INGAME.STR:0101500.DLG:5
 msgid "ヨファン！"
-msgstr "Yofan!"
+msgstr "Yohwan!"
 
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0101500.DLG:4
@@ -1592,7 +1592,7 @@ msgid ""
 "この戦いには敗れはしましたが、あなた\n"
 "が生きている限り、この国は続く…"
 msgstr ""
-"Lord Ryuhain, you must live.\n"
+"Lord Ryuhein, you must live.\n"
 "We lost this battle, but as\n"
 "long as you live, this country\n"
 "goes on..."
@@ -1609,7 +1609,7 @@ msgid ""
 "今一時、この大地を離れるが、\n"
 "私は必ず帰ってくる…"
 msgstr ""
-"Forgive me, Yofan.\n"
+"Forgive me, Yohwan.\n"
 "I leave this land for now,\n"
 "but I will surely return..."
 
@@ -1686,7 +1686,7 @@ msgid ""
 "人間の勇者によって殺された。\n"
 "神から授かりし天魔剣をつかってな。"
 msgstr ""
-"The Demon Lord Janess was\n"
+"The Demon Lord Janus was\n"
 "slain by a human hero.\n"
 "With the Heaven-Demon Sword,\n"
 "gift of god."
@@ -1699,7 +1699,7 @@ msgid ""
 msgstr ""
 "All humans are grateful\n"
 "for the mercy of the great god,\n"
-"Lady Coria."
+"Lady Coliea."
 
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0101600.DLG:8
@@ -1736,7 +1736,7 @@ msgid ""
 "人間の間に生まれている。"
 msgstr ""
 "This one was born to the Demon\n"
-"Lord Janess and a human."
+"Lord Janus and a human."
 
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0101600.DLG:12
@@ -1899,7 +1899,7 @@ msgstr ""
 "Don't worry. I'll save you,\n"
 "just like your mother.\n"
 "All souls are equal\n"
-"before Lady Coria."
+"before Lady Coliea."
 
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0101800.DLG:2
@@ -2146,7 +2146,7 @@ msgid ""
 "抜け忍サトーにございます。"
 msgstr ""
 "This man is Sato, the runaway\n"
-"who deserted the Moon Clan."
+"who deserted the Tsukigumi Clan."
 
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0102000.DLG:10
@@ -2175,7 +2175,7 @@ msgid ""
 "…月組忍軍の掟、思い出させてやろう。"
 msgstr ""
 "A death fit for a deserter! ...I'll\n"
-"remind you of the Moon Clan's law."
+"remind you of the Tsukigumi Clan's law."
 
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0102000.DLG:13
@@ -2198,7 +2198,7 @@ msgid ""
 "月組忍軍、疾風のサトー！"
 msgstr ""
 "Now I remember.\n"
-"Sato the Gale, of the Moon Clan!"
+"Sato the Gale, of the Tsukigumi Clan!"
 
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0102000.DLG:16
@@ -2325,7 +2325,7 @@ msgid ""
 "おまえがやらなくちゃいけねぇ。"
 msgstr ""
 "Change it, I mean.\n"
-"Now that Janess is gone,\n"
+"Now that Janus is gone,\n"
 "you're the one who has to do it."
 
 #. Room: 4 lines, 390 px wide
@@ -2407,7 +2407,7 @@ msgstr ""
 msgid "人間の国が恋しくなったか？…チク。"
 msgstr ""
 "Missing the human\n"
-"nations? ...Chiku."
+"nations? ...Chic."
 
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0102200.DLG:6
@@ -2427,7 +2427,7 @@ msgid ""
 "チク、おまえは故郷に帰れ。"
 msgstr ""
 "If you mean to bend that belief,\n"
-"Chiku, go back to your homeland."
+"Chic, go back to your homeland."
 
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0102200.DLG:8
@@ -2447,7 +2447,7 @@ msgid ""
 "攻めこんで来たぞ！"
 msgstr ""
 "Enemy attack!\n"
-"The Flaustar army next door\n"
+"The Flauster army next door\n"
 "is invading!"
 
 #. Room: 4 lines, 390 px wide
@@ -2523,7 +2523,7 @@ msgid ""
 "チャンスとみるべきでは？"
 msgstr ""
 "They must be worn out by battle\n"
-"after battle. Lord Zarflak,\n"
+"after battle. Lord Zaflak,\n"
 "isn't this a rare chance?"
 
 #. Room: 4 lines, 390 px wide
@@ -2545,7 +2545,7 @@ msgid ""
 "この世の全ての凶、\n"
 "魔族を討つときが！"
 msgstr ""
-"Comrades of glorious Flaustar!!\n"
+"Comrades of glorious Flauster!!\n"
 "The time has come!\n"
 "The time to slay the demons,\n"
 "the root of all evil in this world!"
@@ -2624,7 +2624,7 @@ msgid ""
 "おかしい…フラウスター兵団の戦力は\n"
 "こんなものじゃないはずだ…"
 msgstr ""
-"Strange... Flaustar's army should\n"
+"Strange... Flauster's army should\n"
 "be much stronger than this..."
 
 #. Room: 4 lines, 390 px wide
@@ -2636,7 +2636,7 @@ msgid ""
 msgstr ""
 "Some kind of plan? What do\n"
 "they gain by giving us time?\n"
-"Zarflak might just do it, but..."
+"Zaflak might just do it, but..."
 
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0102400.DLG:4
@@ -2670,7 +2670,7 @@ msgid ""
 "ザーフラクの手のものか！"
 msgstr ""
 "You! Who are you?!\n"
-"One of Zarflak's men?!"
+"One of Zaflak's men?!"
 
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0102400.DLG:10
@@ -2679,7 +2679,7 @@ msgid ""
 "…ああ、あの人間なら殺したよ。\n"
 "実にくだらん奴だった。"
 msgstr ""
-"Zarflak?\n"
+"Zaflak?\n"
 "...Oh, that human, I killed him.\n"
 "A truly worthless man."
 
@@ -2689,7 +2689,7 @@ msgid ""
 "まさか、コイツ…あのザーフラクを、\n"
 "一人で倒したっていうのか？"
 msgstr ""
-"No way... he took down Zarflak\n"
+"No way... he took down Zaflak\n"
 "all by himself?"
 
 #. Room: 4 lines, 390 px wide
@@ -2727,7 +2727,7 @@ msgid ""
 "我名はジャドウ。"
 msgstr ""
 "Then let me tell you...\n"
-"My name is Jadow."
+"My name is Jadou."
 
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0102400.DLG:16
@@ -2735,7 +2735,7 @@ msgid ""
 "大魔王ジャネスの息子。\n"
 "そして、お前のお兄さんだよ。"
 msgstr ""
-"Son of the Demon Lord Janess.\n"
+"Son of the Demon Lord Janus.\n"
 "And your big brother."
 
 #. Room: 4 lines, 390 px wide
@@ -2794,7 +2794,7 @@ msgstr ""
 "Right. We humans, like you,\n"
 "have things we won't bend. We live\n"
 "by our principles too. Me, Sato,\n"
-"and Chiku as well."
+"and Chic as well."
 
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0102500.DLG:6
@@ -2804,7 +2804,7 @@ msgid ""
 "他国は簡単には攻め入ってはこない。\n"
 "姫サン、体勢を立て直すなら今です。"
 msgstr ""
-"With Zarflak defeated, other\n"
+"With Zaflak defeated, other\n"
 "nations won't attack so easily.\n"
 "Princess, now's the time to regroup."
 
@@ -2812,7 +2812,7 @@ msgstr ""
 #: INGAME/INGAME.STR:0102500.DLG:7
 #: INGAME/INGAME.STR:0105700.DLG:14
 msgid "チク、やってくれるのか…"
-msgstr "Chiku, will you do it..."
+msgstr "Chic, will you do it..."
 
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0102500.DLG:8
@@ -2911,7 +2911,7 @@ msgid ""
 "ルネージュ国国王、リトル・スノー様。"
 msgstr ""
 "Please forgive our rudeness...\n"
-"Little Snow, queen of Lunage."
+"Little Snow, queen of Runeage."
 
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0102700.DLG:3
@@ -2965,7 +2965,7 @@ msgid ""
 msgstr ""
 "I want to meet Lady Hiro... the one\n"
 "who can save this dying world...\n"
-"who can stop Jadow from leading\n"
+"who can stop Jadou from leading\n"
 "the world to ruin..."
 
 #. Room: 4 lines, 390 px wide
@@ -2993,7 +2993,7 @@ msgid ""
 "ジャドウは大魔王の息子…\n"
 "本当にあなたの兄なのです…"
 msgstr ""
-"Jadow is the Demon Lord's son...\n"
+"Jadou is the Demon Lord's son...\n"
 "truly your brother..."
 
 #. Room: 4 lines, 390 px wide
@@ -3003,7 +3003,7 @@ msgid ""
 "いちどジャドウを感じてみてください。"
 msgstr ""
 "Lady Hiro...\n"
-"Try to sense Jadow once."
+"Try to sense Jadou once."
 
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0102800.DLG:3
@@ -3031,8 +3031,8 @@ msgid ""
 "騎士団シリニーグ…\n"
 "俺が所属していた騎士団だ…"
 msgstr ""
-"The knights of Sirinig, led by the\n"
-"holy knight Greeza...\n"
+"The knights of Shilineeg, led by the\n"
+"holy knight Guriza...\n"
 "the order I used to belong to..."
 
 #. Room: 4 lines, 390 px wide
@@ -3044,7 +3044,7 @@ msgid ""
 "いまだ魔族は蠢いている。"
 msgstr ""
 "Sickening... Demons defiling\n"
-"this holy land! Even with Janess\n"
+"this holy land! Even with Janus\n"
 "dead, the demons still stir."
 
 #. Room: 4 lines, 390 px wide
@@ -3065,7 +3065,7 @@ msgid ""
 "魔族とはいえ、本当に子供まで\n"
 "殺してよいものでしょうか…"
 msgstr ""
-"Lord Greeza...\n"
+"Lord Guriza...\n"
 "Even if they're demons, is it really\n"
 "right to kill children too..."
 
@@ -3077,7 +3077,7 @@ msgid ""
 "シャロン、奴等は人間ではない。"
 msgstr ""
 "This land guided by the holy god\n"
-"Coria has no need of demons.\n"
+"Coliea has no need of demons.\n"
 "Sharon, they are not human."
 
 #. Room: 4 lines, 390 px wide
@@ -3092,7 +3092,7 @@ msgid ""
 "でも、魔族に仕えている人間は\n"
 "どうするんです？"
 msgstr ""
-"Lord Greeza is surely right!\n"
+"Lord Guriza is surely right!\n"
 "But what about humans\n"
 "serving demons?"
 
@@ -3102,7 +3102,7 @@ msgid ""
 "グリーザ様の親友ザキフォン。\n"
 "彼はいま、新生魔王軍の一員です。"
 msgstr ""
-"Lord Greeza's best friend Zakifon.\n"
+"Lord Guriza's best friend Zakifon.\n"
 "He is now one of the new\n"
 "demon army."
 
@@ -3112,7 +3112,7 @@ msgid ""
 "リューハイン、お前の報告に\n"
 "間違いはないのか…"
 msgstr ""
-"Ryuhain, is there no mistake\n"
+"Ryuhein, is there no mistake\n"
 "in your report..."
 
 #. Room: 4 lines, 390 px wide
@@ -3125,7 +3125,7 @@ msgid ""
 msgstr ""
 "I saw it myself. Among the new\n"
 "demon army's ghouls was one\n"
-"wearing the armor of Sirinig..."
+"wearing the armor of Shilineeg..."
 
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0102800.DLG:16
@@ -3161,7 +3161,7 @@ msgid ""
 "ついているとはな。"
 msgstr ""
 "Zakifon, former vice captain of\n"
-"the knights of Sirinig. So he really\n"
+"the knights of Shilineeg. So he really\n"
 "has joined the demons."
 
 #. Room: 4 lines, 390 px wide
@@ -3196,7 +3196,7 @@ msgstr ""
 "For me, this fight is against those\n"
 "who want to draw lines between\n"
 "demons and humans.\n"
-"People like you, Greeza."
+"People like you, Guriza."
 
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0102900.DLG:6
@@ -3247,7 +3247,7 @@ msgid ""
 "異界のチリにしてくれる！"
 msgstr ""
 "So you are Hiro... Like\n"
-"the Demon Lord Janess, I'll turn\n"
+"the Demon Lord Janus, I'll turn\n"
 "you to dust of the other world!"
 
 #. Room: 4 lines, 390 px wide
@@ -3284,7 +3284,7 @@ msgid ""
 "我等は神の導きのまま戦うが使命。"
 msgstr ""
 "You are... Have you forgotten,\n"
-"Queen of Lunage? Our duty is\n"
+"Queen of Runeage? Our duty is\n"
 "to fight as god guides us."
 
 #. Room: 4 lines, 390 px wide
@@ -3348,7 +3348,7 @@ msgid ""
 "ルネージュの女王よ…\n"
 "なぜ…なぜ涙を流すのです？"
 msgstr ""
-"Queen of Lunage...\n"
+"Queen of Runeage...\n"
 "Why... why do you weep?"
 
 #. Room: 4 lines, 390 px wide
@@ -3361,7 +3361,7 @@ msgid ""
 msgstr ""
 "A dead man's mother wants no\n"
 "glory, only peaceful time with\n"
-"her child... Greeza, wouldn't\n"
+"her child... Guriza, wouldn't\n"
 "your mother feel the same?"
 
 #. Room: 4 lines, 390 px wide
@@ -3395,7 +3395,7 @@ msgstr ""
 "Humans and demons...\n"
 "Will we live hating each other\n"
 "forever...\n"
-"Sato, Chiku, tell me!"
+"Sato, Chic, tell me!"
 
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0103100.DLG:2
@@ -3413,7 +3413,7 @@ msgid ""
 "殺していれば助かった人がいた…\n"
 "滅びぬ国があった…"
 msgstr ""
-"I know, Radwi.\n"
+"I know, Radui.\n"
 "If we'd killed, some would have\n"
 "been saved... some nations\n"
 "would not have fallen..."
@@ -3426,7 +3426,7 @@ msgid ""
 "今度こそ、\n"
 "魔族を根絶やしにしなければ！"
 msgstr ""
-"We beat the Demon Lord Janess...\n"
+"We beat the Demon Lord Janus...\n"
 "and still peace never came...\n"
 "This time we must wipe\n"
 "the demons out!"
@@ -3538,7 +3538,7 @@ msgid ""
 "ジャドウ！"
 msgstr ""
 "The enemy I must defeat...\n"
-"Jadow!"
+"Jadou!"
 
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0103400.DLG:2
@@ -3619,7 +3619,7 @@ msgid ""
 "人間を滅ぼそうとするおまえには、\n"
 "負けられない！"
 msgstr ""
-"Jadow!\n"
+"Jadou!\n"
 "I won't lose to you,\n"
 "who wants to destroy humanity!"
 
@@ -3690,7 +3690,7 @@ msgid ""
 "もういいジャドウ。\n"
 "おまえの負けだ。"
 msgstr ""
-"Enough, Jadow.\n"
+"Enough, Jadou.\n"
 "You've lost."
 
 #. Room: 4 lines, 390 px wide
@@ -3742,7 +3742,7 @@ msgstr ""
 #: INGAME/INGAME.STR:0103500.DLG:12
 #: INGAME/INGAME.STR:0103600.DLG:7
 msgid "…ジャドウ。"
-msgstr "...Jadow."
+msgstr "...Jadou."
 
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0103500.DLG:13
@@ -3753,13 +3753,13 @@ msgid ""
 "歴史はこの判断で大きく変わっていく…"
 msgstr ""
 "Whether Hiro settles things with\n"
-"Jadow here or not... history will\n"
+"Jadou here or not... history will\n"
 "change greatly on this choice..."
 
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0103600.DLG:2
 msgid "もういいジャドウ。おまえの負けだ。"
-msgstr "Enough, Jadow. You've lost."
+msgstr "Enough, Jadou. You've lost."
 
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0103700.DLG:2
@@ -3805,7 +3805,7 @@ msgstr ""
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0103700.DLG:6
 msgid "アゼレアお姉様…"
-msgstr "Sister Azelea..."
+msgstr "Sister Azerea..."
 
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0103700.DLG:7
@@ -3829,7 +3829,7 @@ msgid ""
 "ダークエルフのプロミネントが、\n"
 "先ほど遂に挙兵した。"
 msgstr ""
-"Azelea. Unrest is spreading\n"
+"Azerea. Unrest is spreading\n"
 "among the elves. Prominent of\n"
 "the Dark Elves has finally\n"
 "raised his army."
@@ -3908,7 +3908,7 @@ msgid ""
 "言うな、シーフォーム。\n"
 "あいつは良き情報源。"
 msgstr ""
-"Enough, Seafoam.\n"
+"Enough, Shiform.\n"
 "He's a good source of information."
 
 #. Room: 4 lines, 390 px wide
@@ -4069,7 +4069,7 @@ msgid ""
 "ぐふふふ…"
 msgstr ""
 "At last we meet~\n"
-"Azelea, queen of the elves.\n"
+"Azerea, queen of the elves.\n"
 "The saint with mystic powers.\n"
 "Guhuhuhu..."
 
@@ -4112,7 +4112,7 @@ msgid ""
 "運命は動きはじめた…"
 msgstr ""
 "Fate began to move with\n"
-"the Demon Lord Janess's fall..."
+"the Demon Lord Janus's fall..."
 
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0104000.DLG:3
@@ -4121,7 +4121,7 @@ msgid ""
 "この世界を去ったときく。"
 msgstr ""
 "I hear his children, Prana and\n"
-"Jadow, have both left this world."
+"Jadou, have both left this world."
 
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0104000.DLG:4
@@ -4131,7 +4131,7 @@ msgid ""
 "きっとお気に召すものかと…"
 msgstr ""
 "Guhuhu... Behold, if you please.\n"
-"Azelea, leader of the elves.\n"
+"Azerea, leader of the elves.\n"
 "I'm sure she'll be to your liking..."
 
 #. Room: 4 lines, 390 px wide
@@ -4141,7 +4141,7 @@ msgid ""
 "魂を重ねることで、\n"
 "私は更なる力を得ることができよう。"
 msgstr ""
-"Mm... By enthralling Azelea and\n"
+"Mm... By enthralling Azerea and\n"
 "merging our souls,\n"
 "I can gain even more power."
 
@@ -4162,7 +4162,7 @@ msgid ""
 "しかし、アゼレアだけでは、\n"
 "今の私のこの欲望は満たせはせぬ。"
 msgstr ""
-"But Azelea alone cannot satisfy\n"
+"But Azerea alone cannot satisfy\n"
 "my hunger as it is now."
 
 #. Room: 4 lines, 390 px wide
@@ -4246,9 +4246,9 @@ msgid ""
 "姫さんの姉にあたるプラーナと\n"
 "名を並べるツワモノときくが。"
 msgstr ""
-"The demon general Rudora.\n"
+"The demon general Ludora.\n"
 "I hear he's a power on a par with\n"
-"Byard, the vampire chief we fought,\n"
+"Bayard, the vampire chief we fought,\n"
 "and Prana, the princess's sister."
 
 #. Room: 4 lines, 390 px wide
@@ -4330,7 +4330,7 @@ msgstr ""
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0104200.DLG:2
 msgid "ア…アゼレアをここに！"
-msgstr "B... bring Azelea here!"
+msgstr "B... bring Azerea here!"
 
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0104200.DLG:3
@@ -4373,7 +4373,7 @@ msgid ""
 "はずだ。"
 msgstr ""
 "Soul fusion, merging souls to boost\n"
-"one's life force. Rudora, Father\n"
+"one's life force. Ludora, Father\n"
 "declared soul fusion forbidden!"
 
 #. Room: 4 lines, 390 px wide
@@ -4396,7 +4396,7 @@ msgid ""
 "魔王軍幹部の貴様が、\n"
 "なぜ大魔王の遺志に逆らう！"
 msgstr ""
-"Answer me, Rudora! Why would\n"
+"Answer me, Ludora! Why would\n"
 "you, an officer of the demon\n"
 "army, defy the Demon Lord's will?!"
 
@@ -4424,7 +4424,7 @@ msgstr ""
 "Come to think of it, your mother,\n"
 "Lady Maria, had fine power too...\n"
 "enough that others besides\n"
-"Lord Janess would want it."
+"Lord Janus would want it."
 
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0104200.DLG:12
@@ -4524,7 +4524,7 @@ msgstr ""
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0104300.DLG:12
 msgid "アゼレアお姉様ぁ！"
-msgstr "Sister Azelea!"
+msgstr "Sister Azerea!"
 
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0104300.DLG:13
@@ -4551,7 +4551,7 @@ msgid ""
 "お許しくださいませ。"
 msgstr ""
 "Please, forgive this\n"
-"wretched Rudora."
+"wretched Ludora."
 
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0104300.DLG:16
@@ -4616,7 +4616,7 @@ msgstr ""
 "At last the demons' end has come...\n"
 "The road here was never easy.\n"
 "All of it surely by the guidance\n"
-"of Lady Coria..."
+"of Lady Coliea..."
 
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0104500.DLG:3
@@ -4842,7 +4842,7 @@ msgid ""
 "大魔王ジャネス…死んでなお我々を\n"
 "苦しめるか…"
 msgstr ""
-"The Demon Lord Janess... even in\n"
+"The Demon Lord Janus... even in\n"
 "death he torments us..."
 
 #. Room: 4 lines, 390 px wide
@@ -5108,7 +5108,7 @@ msgstr "Euro!"
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0106000.DLG:4
 msgid "メルセドア！"
-msgstr "Mercedoa!"
+msgstr "Melsedra!"
 
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0106100.DLG:2
@@ -5224,7 +5224,7 @@ msgstr "Hey! Where are you two going?!"
 msgid "頼んだぞ、チク、ザキフォン…"
 msgstr ""
 "I'm counting on you,\n"
-"Chiku, Zakifon..."
+"Chic, Zakifon..."
 
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0106500.DLG:2
@@ -5260,7 +5260,7 @@ msgid ""
 "失礼ながら、新生魔王軍の将\n"
 "ヒロ様と御見受けいたします。"
 msgstr ""
-"Sir Sato, formerly of the Moon Clan.\n"
+"Sir Sato, formerly of the Tsukigumi Clan.\n"
 "Forgive me, but I take this to be\n"
 "Lady Hiro, leader of the new\n"
 "demon army."
@@ -5709,7 +5709,7 @@ msgstr "Then I'll send my army."
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0106900.DLG:9
 msgid "…それでいいの、ジャドウ？"
-msgstr "...Is that all right, Jadow?"
+msgstr "...Is that all right, Jadou?"
 
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0106900.DLG:10
@@ -5804,7 +5804,7 @@ msgid ""
 "魔王軍のみです。"
 msgstr ""
 "The only enemy nation left is\n"
-"the demon army led by Jadow."
+"the demon army led by Jadou."
 
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0107200.DLG:7
@@ -5847,7 +5847,7 @@ msgid ""
 "おまえ等、俺が国王の座を渡しただけの\n"
 "ことはあるよ。"
 msgstr ""
-"Shinba, Salty,\n"
+"Simba, Salty,\n"
 "you two were worth\n"
 "handing my throne to."
 
@@ -5892,7 +5892,7 @@ msgid ""
 "大陸各地の治安維持をまかせよう。\n"
 "ご苦労であった。"
 msgstr ""
-"Dip, Afran and Kei will take\n"
+"Diph, Afran and Kei will take\n"
 "our place keeping order\n"
 "across the continent.\n"
 "You've done well."
@@ -6005,7 +6005,7 @@ msgid ""
 "哀れなジャドウの姿を。"
 msgstr ""
 "Look, Hiro.\n"
-"That is Jadow, a pitiful soul\n"
+"That is Jadou, a pitiful soul\n"
 "whose heart is ruled by hatred."
 
 #. Room: 4 lines, 390 px wide
@@ -6079,7 +6079,7 @@ msgstr ""
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0107500.DLG:7
 msgid "ジャドウは私の力で封印します。"
-msgstr "I will seal Jadow with my power."
+msgstr "I will seal Jadou with my power."
 
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0107500.DLG:8
@@ -6091,7 +6091,7 @@ msgid ""
 msgstr ""
 "Hiro.\n"
 "Please, lend me your strength.\n"
-"Reap Jadow's soul and mine\n"
+"Reap Jadou's soul and mine\n"
 "with that scythe of yours."
 
 #. Room: 4 lines, 390 px wide
@@ -6117,7 +6117,7 @@ msgid ""
 msgstr ""
 "Please make a world\n"
 "without hatred...\n"
-"so Jadow can stay asleep."
+"so Jadou can stay asleep."
 
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0107500.DLG:12
@@ -6131,7 +6131,7 @@ msgid ""
 "ジャドウ。"
 msgstr ""
 "Now, let's sleep together,\n"
-"Jadow."
+"Jadou."
 
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0107500.DLG:14
@@ -6153,7 +6153,7 @@ msgid ""
 msgstr ""
 "...If the aura of hatred vanishes\n"
 "from this world,\n"
-"Jadow will be able to\n"
+"Jadou will be able to\n"
 "sleep forever."
 
 #. Room: 4 lines, 390 px wide
@@ -6240,7 +6240,7 @@ msgstr ""
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0107600.DLG:10
 msgid "もう一度よく考えるんだ、シンバ。"
-msgstr "Think hard about it again, Shinba."
+msgstr "Think hard about it again, Simba."
 
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0107700.DLG:2
@@ -6297,7 +6297,7 @@ msgid ""
 "ショックを受けていやがる。\n"
 "けどな、俺は簡単には倒せはしねぇぜ。"
 msgstr ""
-"As you can see, Shinba's\n"
+"As you can see, Simba's\n"
 "pretty shaken up.\n"
 "But I won't go down so easily."
 
@@ -6458,7 +6458,7 @@ msgid ""
 msgstr ""
 "However you came to be our\n"
 "strategist, Salty, now you're\n"
-"irreplaceable to Shinba.\n"
+"irreplaceable to Simba.\n"
 "And precious to this continent."
 
 #. Room: 4 lines, 390 px wide
@@ -6522,7 +6522,7 @@ msgid ""
 "君のために捧げるよ。"
 msgstr ""
 "I swear.\n"
-"Shinba, I'll give the rest\n"
+"Simba, I'll give the rest\n"
 "of my life to you."
 
 #. Room: 4 lines, 390 px wide
@@ -6636,7 +6636,7 @@ msgid ""
 "これが大地の音…\n"
 "この星に宿る自然の声だ…"
 msgstr ""
-"You hear it, Shinba? This is\n"
+"You hear it, Simba? This is\n"
 "the sound of the earth... the voice\n"
 "of the nature in this planet..."
 
@@ -6688,7 +6688,7 @@ msgid ""
 "シンバ！\n"
 "ここだ、ボクはここにいる。"
 msgstr ""
-"Shinba!\n"
+"Simba!\n"
 "Here, I'm right here."
 
 #. Room: 4 lines, 390 px wide
@@ -6713,7 +6713,7 @@ msgstr "So that this peace lasts forever..."
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0108300.DLG:13
 msgid "シンバ！"
-msgstr "Shinba!"
+msgstr "Simba!"
 
 #. Room: 4 lines, 390 px wide
 #: INGAME/INGAME.STR:0108300.DLG:14
@@ -6745,7 +6745,7 @@ msgid ""
 "シンバ、お前は命を削ってまで\n"
 "戦っていたんだな…"
 msgstr ""
-"Shinba, you were fighting\n"
+"Simba, you were fighting\n"
 "even as it wore your life away..."
 
 #. Room: 4 lines, 390 px wide
@@ -6754,5 +6754,5 @@ msgid ""
 "シンバ…寂しいよ…\n"
 "ボクはまた、ひとりぼっちじゃないか…"
 msgstr ""
-"Shinba... I'm lonely...\n"
+"Simba... I'm lonely...\n"
 "Aren't I all alone again..."

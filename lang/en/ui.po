@@ -53,7 +53,7 @@ msgstr "Mother"
 #: UI/TEXT.STR:CHAPTERNAME.TXT:8
 msgctxt "chapter name"
 msgid "極東の飛竜"
-msgstr "Eastern Wyvern"
+msgstr "Far East Hiryu"
 
 #. Field: chapter name
 #. Room: 1 line, 168 px wide
@@ -109,7 +109,7 @@ msgstr "Human Peace"
 #: UI/TEXT.STR:CHAPTERNAME.TXT:16
 msgctxt "chapter name"
 msgid "聖神コリーア"
-msgstr "Holy God Coria"
+msgstr "Holy God Coliea"
 
 #. Field: chapter name
 #. Room: 1 line, 168 px wide
@@ -137,7 +137,7 @@ msgstr "Mad Warrior"
 #: UI/TEXT.STR:CHAPTERNAME.TXT:20
 msgctxt "chapter name"
 msgid "呪竜ゴルベリアス"
-msgstr "Golbelius"
+msgstr "Golbeliath"
 
 #. Field: chapter name
 #. Room: 1 line, 168 px wide
@@ -347,7 +347,7 @@ msgstr "More Conflict"
 #: UI/TEXT.STR:MOVIE.ADF:16
 msgctxt "movie title"
 msgid "五勇者"
-msgstr "Five Heroes"
+msgstr "Five Warriors"
 
 #. Field: movie title
 #. Room: 1 line, 189 px wide
@@ -488,7 +488,7 @@ msgstr "Rite of Passage"
 #: UI/TEXT.STR:MOVIE.ADF:37
 msgctxt "movie title"
 msgid "ファン・バイユ"
-msgstr "Fan Bayou"
+msgstr "Fahn Vaiyu"
 
 #. Field: movie title
 #. Room: 1 line, 189 px wide
@@ -544,7 +544,7 @@ msgstr "H. Meteor"
 #: UI/TEXT.STR:MOVIE.ADF:45
 msgctxt "movie title"
 msgid "聖剣ラングート"
-msgstr "Holy Langoot"
+msgstr "Holy Langguth"
 
 #. Field: movie title
 #. Room: 1 line, 189 px wide
@@ -1899,7 +1899,7 @@ msgid ""
 "バルハラ地方を制圧する"
 msgstr ""
 "Strike the Goblin Queen\n"
-"and take the Valhalla region"
+"and take the Balhara region"
 
 #. Field: decision choice
 #. Room: 2 lines, 526 px wide
@@ -1941,7 +1941,7 @@ msgid ""
 "残ってるぜ…どうする？姫さん。"
 msgstr ""
 "We barely drove them off...\n"
-"But Ryuhain's allies remain...\n"
+"But Ryuhein's allies remain...\n"
 "What now, Princess?"
 
 #. Field: decision choice
@@ -1997,7 +1997,7 @@ msgstr ""
 #: UI/HIRODEC.STR:2300300.HDF:3
 msgctxt "decision choice"
 msgid "ジャドウに止めを刺す"
-msgstr "Finish off Jadow"
+msgstr "Finish off Jadou"
 
 #. Field: decision choice
 #. Room: 2 lines, 526 px wide
