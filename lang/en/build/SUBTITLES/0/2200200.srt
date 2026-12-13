@@ -1,0 +1,12 @@
+1
+00:00:00,000 --> 00:00:00,910
+This way!
+
+2
+00:00:00,880 --> 00:00:03,010
+Hurry, before the guards get here!
+
+3
+00:00:02,980 --> 00:00:05,780
+We're taking down the Demon Lord Janus!
+

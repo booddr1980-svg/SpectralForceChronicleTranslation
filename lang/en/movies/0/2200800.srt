@@ -1,6 +1,6 @@
 1
 00:00:00,670 --> 00:00:02,820
-You defeated the Demon Lord Janess
+You defeated the Demon Lord Janus
 
 2
 00:00:02,790 --> 00:00:05,940
@@ -28,7 +28,7 @@ And kill Hiro.
 
 8
 00:00:20,370 --> 00:00:24,540
-Radwi, people are saying we're the ones who started this war.
+Radui, people are saying we're the ones who started this war.
 
 9
 00:00:24,510 --> 00:00:26,920
@@ -52,5 +52,5 @@ Chiffon and the other two heroes
 
 14
 00:00:38,970 --> 00:00:42,230
-joined Radwi's Epsiloia volunteer army.
+joined Radui's Epsiloia volunteer army.
 

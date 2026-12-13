@@ -1,6 +1,6 @@
 1
 00:00:00,000 --> 00:00:04,670
-The girl told of a terrible secret surrounding the Duchy of Lunage.
+The girl told of a terrible secret surrounding the Duchy of Runeage.
 
 2
 00:00:04,720 --> 00:00:08,610
@@ -16,7 +16,7 @@ even if it means giving everything to the Demon Lord's son.
 
 5
 00:00:16,600 --> 00:00:19,760
-Duke of Lunage, are you ready?
+Duke of Runeage, are you ready?
 
 6
 00:00:20,330 --> 00:00:25,860
@@ -28,7 +28,7 @@ We are no longer servants of the gods.
 
 8
 00:00:29,490 --> 00:00:33,160
-The Otherworld Soul: the forbidden fruit that will destroy the world.
+The Otherworld Soul - the forbidden fruit that will destroy the world.
 
 9
 00:00:33,210 --> 00:00:38,480
@@ -52,7 +52,7 @@ if it means the people are saved.
 
 14
 00:01:02,960 --> 00:01:05,920
-The Otherworld Soul: the power to rule the world.
+The Otherworld Soul - the power to rule the world.
 
 15
 00:01:05,970 --> 00:01:09,650
@@ -60,5 +60,5 @@ I was sent down to this world to obtain it.
 
 16
 00:01:10,190 --> 00:01:13,870
-I am Little Snow, queen of the Duchy of Lunage.
+I am Little Snow, queen of the Duchy of Runeage.
 

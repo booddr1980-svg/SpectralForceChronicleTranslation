@@ -27,6 +27,7 @@ import hdfont  # noqa: E402
 import latinfont  # noqa: E402
 import images  # noqa: E402
 import codepatch  # noqa: E402
+import subtitles  # noqa: E402
 
 NBSP = 0x00a0
 
@@ -138,6 +139,12 @@ def main():
     except ImportError:
         print('menu pictures stay Japanese: Python has no Pillow and numpy (pip install pillow numpy)')
 
+    # Movie subtitles (lang/<code>/movies/*.srt) to build/SUBTITLES; see subtitles.py.
+    n_subs, sub_problems = subtitles.build(lang_dir, out_dir, a.disc)
+    problems.extend(sub_problems)
+    if n_subs:
+        print('%d movies with subtitles' % n_subs)
+
     problems = list(dict.fromkeys(problems))
     for p in problems:
         print('problem:', p)
@@ -154,7 +161,7 @@ def main():
         if NBSP not in font.glyphs:
             font.add_alias(NBSP, ' ')
         # The battle goals list defeated units as name + 、 + space (WinConditions_Build 0x193078 writes U+3001 as
-        # an immediate, 0x1931D4), so a translation that has no 、 of its own draws it as a comma: "Ryuhain, Chicol".
+        # an immediate, 0x1931D4), so a translation that has no 、 of its own draws it as a comma: "Ryuhein, Chicol".
         if not any('、' in t for d in trans.values() for t in d.values()):
             font.add_alias(0x3001, ',')
         path = os.path.join(out_dir, 'RESOURCE', 'FONT', 'JAPFONT.XBF')

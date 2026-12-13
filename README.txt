@@ -1,6 +1,6 @@
 SPECTRAL FORCE CHRONICLE - ENGLISH PACK
 =======================================
-Built 2026-12-12. 
+Built 2026-12-13.
 
 Pick your platform below. Everything starts from your own copy of the Japanese PS2 disc, Spectral Force Chronicle
 (SLPM-65967). Check your image before you start:
@@ -9,9 +9,9 @@ Pick your platform below. Everything starts from your own copy of the Japanese P
                    MD5    97297bede12c537f6aa2a8619f501e88
                    SHA-1  bcfc52dcab92e9093f381c5009bfe3146e526714
   English image:   3,314,980,864 bytes
-                   MD5    ec4a0de5279a58a46ccaa32eb45277de
-                   SHA-1  77c79f9c340639f8983d37b548a5733e8502e6fe
-                   CRC-32 243629e4
+                   MD5    d3a94cee2363db9ebea8b35743da8c5a
+                   SHA-1  291af777c23b376c2daac454f16c64211ca8a5ab
+                   CRC-32 3fadecd1
 
 How to get a checksum:  Windows   certutil -hashfile "file.iso" MD5
                         macOS     md5 "file.iso"
@@ -25,6 +25,7 @@ WHAT IS IN THIS ZIP
                           The PC port and the Android app read these. make_en_iso.py puts them into a disc image.
   lang/en/*.po            The translation itself (edit these to change the text).
   lang/en/images.json     Menu words that are pictures, redrawn in English.
+  lang/en/movies/         English subtitles for the story movies and the special-move clips (.srt).
   tools/make_en_iso.py    Makes the English image, or applies the patch (Python 3.8+, nothing to install).
   tools/lang/             The translation tools and the font the English letters are drawn from (DejaVu Sans).
   launcher/data/          The list of the original disc's files, used to check your image.
@@ -37,7 +38,6 @@ lang/en/build/JAPPACK/STAGE/STAGESTR.STR is stored packed, as STAGESTR.STR.xz (1
 (sections 2 and 3), unpack it once before copying lang/en, from this folder:
     python3 tools/make_en_iso.py --unpack
 The BPS patch needs none of this.
-
 
 1. PS2, PCSX2 OR ANY PS2 EMULATOR (Windows, macOS, Linux, Steam Deck, Android)
 -----------------------------------------------------------------------------
@@ -57,6 +57,13 @@ Make an English disc image once, then play it anywhere a PS2 game runs.
           python3 tools/make_en_iso.py "Japanese.iso"
     The English image is written next to the original as "<name> [en].iso". It copies, replaces the English
     files and reads every file back ("11 replaced, 152 byte-identical" is a complete English build).
+
+  Movie subtitles (optional): the patch leaves the movies as they are. To have English subtitles drawn into them,
+  build the image with  --movie-subtitles  added (needs ffmpeg; a few minutes more):
+          python3 tools/make_en_iso.py "Japanese.iso" --movie-subtitles
+    A PS2 cannot turn these subtitles off, so make the image without the option if you would rather not have them.
+    --subtitle-position top  puts them at the top instead. The PC port and the Android app show the same subtitles
+    over the movies, with a switch in F10 > Game.
 
   Then play it:
     - PCSX2 (Windows, macOS, Linux): add the English .iso to the game list.

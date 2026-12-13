@@ -68,7 +68,7 @@ msgid ""
 "打ち出す弾丸を変える事で\n"
 "様々な効果を持たせることができる。"
 msgstr ""
-"An original gun built by Chiku.\n"
+"An original gun built by Chic.\n"
 "Changing the bullets gives it\n"
 "all kinds of effects."
 
@@ -100,7 +100,7 @@ msgstr ""
 #: AI/ITEM.STR:ITEM.IDF:5
 msgctxt "item name"
 msgid "宝刀・昇陽"
-msgstr "Shoyo Blade"
+msgstr "Shouyou"
 
 #. Field: item description
 #. Room: 3 lines, 360 px wide
@@ -121,7 +121,7 @@ msgstr ""
 #: AI/ITEM.STR:ITEM.IDF:6
 msgctxt "item name"
 msgid "長刀ファンバイユ"
-msgstr "Fan Bayou Glaive"
+msgstr "Fahn Vaiyu"
 
 #. Field: item description
 #. Room: 3 lines, 360 px wide
@@ -134,7 +134,7 @@ msgid ""
 "「白い太陽＝英雄」を意味している。"
 msgstr ""
 "Salty's beloved glaive. In his\n"
-"homeland, \"Fan Bayou\" means\n"
+"homeland, \"Fahn Vaiyu\" means\n"
 "\"white sun\", that is, \"hero\"."
 
 #. Field: item name
@@ -143,7 +143,7 @@ msgstr ""
 #: AI/ITEM.STR:ITEM.IDF:7
 msgctxt "item name"
 msgid "ナックル"
-msgstr "Knuckles"
+msgstr "Knuckle"
 
 #. Field: item description
 #. Room: 3 lines, 360 px wide
@@ -229,7 +229,7 @@ msgstr ""
 #: AI/ITEM.STR:ITEM.IDF:11
 msgctxt "item name"
 msgid "金剛杖"
-msgstr "Diamond Staff"
+msgstr "Pilgrim Staff"
 
 #. Field: item description
 #. Room: 3 lines, 360 px wide
@@ -459,7 +459,7 @@ msgstr ""
 #: AI/ITEM.STR:ITEM.IDF:22
 msgctxt "item name"
 msgid "銃"
-msgstr "Musket"
+msgstr "Gun"
 
 #. Field: item description
 #. Room: 3 lines, 360 px wide
@@ -493,7 +493,7 @@ msgid ""
 "生み出した神槍。使い手の魔力を吸い\n"
 "攻撃力を高める事ができる。"
 msgstr ""
-"A divine spear Coria made for\n"
+"A divine spear Coliea made for\n"
 "her servant Aira. It drains its\n"
 "wielder's magic to strike harder."
 
@@ -503,7 +503,7 @@ msgstr ""
 #: AI/ITEM.STR:ITEM.IDF:24
 msgctxt "item name"
 msgid "聖剣ラングート"
-msgstr "Langoot"
+msgstr "Langguth"
 
 #. Field: item description
 #. Room: 3 lines, 360 px wide
@@ -515,9 +515,9 @@ msgid ""
 "封じられており、コリーアと同質の\n"
 "「聖光」を撃ち出すことができる。"
 msgstr ""
-"Coria's magic is sealed inside.\n"
+"Coliea's magic is sealed inside.\n"
 "It can fire \"holy light\"\n"
-"of the same nature as Coria's."
+"of the same nature as Coliea's."
 
 #. Field: item name
 #. Room: 1 line, 210 px wide
@@ -525,7 +525,7 @@ msgstr ""
 #: AI/ITEM.STR:ITEM.IDF:25
 msgctxt "item name"
 msgid "魔界獣触手"
-msgstr "Beast Tentacle"
+msgstr "Demon Tentacles"
 
 #. Field: item description
 #. Room: 3 lines, 360 px wide
@@ -547,7 +547,7 @@ msgstr ""
 #: AI/ITEM.STR:ITEM.IDF:26
 msgctxt "item name"
 msgid "魔剣ランシュヴァイク"
-msgstr "Lanschweig"
+msgstr "Ran Shu Vaik"
 
 #. Field: item description
 #. Room: 3 lines, 360 px wide
@@ -560,7 +560,7 @@ msgid ""
 "輝きを増していくといわれている。"
 msgstr ""
 "The dark sword opposite the holy\n"
-"Langoot. It drinks the souls of\n"
+"Langguth. It drinks the souls of\n"
 "those it cuts and shines brighter."
 
 #. Field: item name
@@ -631,7 +631,7 @@ msgstr ""
 #: AI/ITEM.STR:ITEM.IDF:30
 msgctxt "item name"
 msgid "刺"
-msgstr "Sting"
+msgstr "Thorn"
 
 #. Field: item description
 #. Room: 3 lines, 360 px wide
@@ -777,7 +777,7 @@ msgstr ""
 #: AI/ITEM.STR:ITEM.IDF:37
 msgctxt "item name"
 msgid "邪なる指骨"
-msgstr "Evil Finger Bone"
+msgstr "Evil Fingerbone"
 
 #. Field: item description
 #. Room: 3 lines, 360 px wide
@@ -924,7 +924,7 @@ msgstr ""
 #: AI/ITEM.STR:ITEM.IDF:44
 msgctxt "item name"
 msgid "銅の腕輪"
-msgstr "Copper Bracelet"
+msgstr "Copper Band"
 
 #. Field: item description
 #. Room: 3 lines, 360 px wide
@@ -945,7 +945,7 @@ msgstr ""
 #: AI/ITEM.STR:ITEM.IDF:45
 msgctxt "item name"
 msgid "グローブ"
-msgstr "Gloves"
+msgstr "Glove"
 
 #. Field: item description
 #. Room: 3 lines, 360 px wide
@@ -965,7 +965,7 @@ msgstr ""
 #: AI/ITEM.STR:ITEM.IDF:46
 msgctxt "item name"
 msgid "鉄の腕輪"
-msgstr "Iron Bracelet"
+msgstr "Iron Band"
 
 #. Field: item description
 #. Room: 3 lines, 360 px wide
@@ -1005,7 +1005,7 @@ msgstr ""
 #: AI/ITEM.STR:ITEM.IDF:48
 msgctxt "item name"
 msgid "銀の腕輪"
-msgstr "Silver Bracelet"
+msgstr "Silver Band"
 
 #. Field: item description
 #. Room: 3 lines, 360 px wide
@@ -1025,7 +1025,7 @@ msgstr ""
 #: AI/ITEM.STR:ITEM.IDF:49
 msgctxt "item name"
 msgid "忍びの篭手"
-msgstr "Ninja Gauntlets"
+msgstr "Shinobi Gauntlets"
 
 #. Field: item description
 #. Room: 3 lines, 360 px wide
@@ -1047,7 +1047,7 @@ msgstr ""
 #: AI/ITEM.STR:ITEM.IDF:50
 msgctxt "item name"
 msgid "金の腕輪"
-msgstr "Gold Bracelet"
+msgstr "Gold Band"
 
 #. Field: item description
 #. Room: 3 lines, 360 px wide
@@ -1089,7 +1089,7 @@ msgstr ""
 #: AI/ITEM.STR:ITEM.IDF:52
 msgctxt "item name"
 msgid "白銀の腕輪"
-msgstr "Platinum Bracelet"
+msgstr "Platinum Band"
 
 #. Field: item description
 #. Room: 3 lines, 360 px wide
@@ -1131,7 +1131,7 @@ msgstr ""
 #: AI/ITEM.STR:ITEM.IDF:54
 msgctxt "item name"
 msgid "翡翠の腕輪"
-msgstr "Jade Bracelet"
+msgstr "Jade Band"
 
 #. Field: item description
 #. Room: 3 lines, 360 px wide
@@ -1171,7 +1171,7 @@ msgstr ""
 #: AI/ITEM.STR:ITEM.IDF:56
 msgctxt "item name"
 msgid "幻夢の腕輪"
-msgstr "Dream Bracelet"
+msgstr "Phantom Band"
 
 #. Field: item description
 #. Room: 3 lines, 360 px wide
@@ -1215,7 +1215,7 @@ msgstr ""
 #: AI/ITEM.STR:ITEM.IDF:58
 msgctxt "item name"
 msgid "クリスタルの腕輪"
-msgstr "Crystal Bracelet"
+msgstr "Crystal Band"
 
 #. Field: item description
 #. Room: 3 lines, 360 px wide
@@ -1235,7 +1235,7 @@ msgstr ""
 #: AI/ITEM.STR:ITEM.IDF:59
 msgctxt "item name"
 msgid "オリハルコンの腕輪"
-msgstr "Orichalc Bracelet"
+msgstr "Orichalc Band"
 
 #. Field: item description
 #. Room: 3 lines, 360 px wide
@@ -1257,7 +1257,7 @@ msgstr ""
 #: AI/ITEM.STR:ITEM.IDF:60
 msgctxt "item name"
 msgid "飛竜の篭手"
-msgstr "Wyvern Gauntlet"
+msgstr "Hiryu Gauntlet"
 
 #. Field: item description
 #. Room: 3 lines, 360 px wide
@@ -1279,7 +1279,7 @@ msgstr ""
 #: AI/ITEM.STR:ITEM.IDF:61
 msgctxt "item name"
 msgid "ミスリルバングル"
-msgstr "Mithril Bangle"
+msgstr "Mithril Band"
 
 #. Field: item description
 #. Room: 3 lines, 360 px wide
@@ -1321,7 +1321,7 @@ msgstr ""
 #: AI/ITEM.STR:ITEM.IDF:63
 msgctxt "item name"
 msgid "陽の腕輪"
-msgstr "Yang Bracelet"
+msgstr "Yang Band"
 
 #. Field: item description
 #. Room: 3 lines, 360 px wide
@@ -1343,7 +1343,7 @@ msgstr ""
 #: AI/ITEM.STR:ITEM.IDF:64
 msgctxt "item name"
 msgid "陰の腕輪"
-msgstr "Yin Bracelet"
+msgstr "Yin Band"
 
 #. Field: item description
 #. Room: 3 lines, 360 px wide
@@ -1365,7 +1365,7 @@ msgstr ""
 #: AI/ITEM.STR:ITEM.IDF:65
 msgctxt "item name"
 msgid "調和の腕輪"
-msgstr "Harmony Bracelet"
+msgstr "Harmony Band"
 
 #. Field: item description
 #. Room: 3 lines, 360 px wide
@@ -1448,7 +1448,7 @@ msgstr ""
 #: AI/ITEM.STR:ITEM.IDF:69
 msgctxt "item name"
 msgid "風神の鎧"
-msgstr "Wind God Armor"
+msgstr "Fuujin Armor"
 
 #. Field: item description
 #. Room: 3 lines, 360 px wide
@@ -2291,7 +2291,7 @@ msgstr ""
 #: AI/ITEM.STR:ITEM.IDF:111
 msgctxt "item name"
 msgid "天使の輪"
-msgstr "Angel's Halo"
+msgstr "Angel Halo"
 
 #. Field: item description
 #. Room: 3 lines, 360 px wide
@@ -2335,7 +2335,7 @@ msgstr ""
 #: AI/ITEM.STR:ITEM.IDF:113
 msgctxt "item name"
 msgid "戦鬼のカケラ"
-msgstr "War Demon Shard"
+msgstr "War Monster Shard"
 
 #. Field: item description
 #. Room: 3 lines, 360 px wide
@@ -2543,7 +2543,7 @@ msgid ""
 msgstr ""
 "Said to be carried by the\n"
 "first demons, who came\n"
-"down to earth with Janess."
+"down to earth with Janus."
 
 #. Field: item name
 #. Room: 1 line, 210 px wide
@@ -2562,7 +2562,7 @@ msgid ""
 "コリーアの使徒達が身に付けている印\n"
 "飛躍的に能力を高める効果を持つ。"
 msgstr ""
-"A sign worn by Coria's apostles.\n"
+"A sign worn by Coliea's apostles.\n"
 "It raises abilities\n"
 "dramatically."
 
@@ -3369,7 +3369,7 @@ msgstr "Gives the unit 500 EXP."
 #: AI/ITEM.STR:ITEM.IDF:164
 msgctxt "item name"
 msgid "戦鬼の記憶"
-msgstr "Ogre's Memory"
+msgstr "War Monster's Memory"
 
 #. Field: item description
 #. Room: 3 lines, 360 px wide
@@ -3477,7 +3477,7 @@ msgstr "Sells at the shop for 20000."
 #: AI/ITEM.STR:ITEM.IDF:170
 msgctxt "item name"
 msgid "魔魂ビッグママ"
-msgstr "Soul: Big Mama"
+msgstr "Soul - Big Mama"
 
 #. Field: item description
 #. Room: 3 lines, 360 px wide
@@ -3496,7 +3496,7 @@ msgstr ""
 #: AI/ITEM.STR:ITEM.IDF:171
 msgctxt "item name"
 msgid "魔魂マンビー"
-msgstr "Soul: Manbee"
+msgstr "Soul - Manbee"
 
 #. Field: item description
 #. Room: 3 lines, 360 px wide
@@ -3515,7 +3515,7 @@ msgstr ""
 #: AI/ITEM.STR:ITEM.IDF:172
 msgctxt "item name"
 msgid "魔魂マユラ"
-msgstr "Soul: Mayura"
+msgstr "Soul - Mayura"
 
 #. Field: item description
 #. Room: 3 lines, 360 px wide
@@ -3534,7 +3534,7 @@ msgstr ""
 #: AI/ITEM.STR:ITEM.IDF:173
 msgctxt "item name"
 msgid "魔魂ブルマク"
-msgstr "Soul: Burumak"
+msgstr "Soul - Bulmak"
 
 #. Field: item description
 #. Room: 3 lines, 360 px wide
@@ -3553,7 +3553,7 @@ msgstr ""
 #: AI/ITEM.STR:ITEM.IDF:174
 msgctxt "item name"
 msgid "魔魂ザーフラク"
-msgstr "Soul: Zarflak"
+msgstr "Soul - Zaflak"
 
 #. Field: item description
 #. Room: 3 lines, 360 px wide
@@ -3572,7 +3572,7 @@ msgstr ""
 #: AI/ITEM.STR:ITEM.IDF:175
 msgctxt "item name"
 msgid "魔魂グリーザ"
-msgstr "Soul: Greeza"
+msgstr "Soul - Guriza"
 
 #. Field: item description
 #. Room: 3 lines, 360 px wide
@@ -3591,7 +3591,7 @@ msgstr ""
 #: AI/ITEM.STR:ITEM.IDF:176
 msgctxt "item name"
 msgid "魔魂プロミネント"
-msgstr "Soul: Prominent"
+msgstr "Soul - Prominent"
 
 #. Field: item description
 #. Room: 3 lines, 360 px wide
@@ -3610,7 +3610,7 @@ msgstr ""
 #: AI/ITEM.STR:ITEM.IDF:177
 msgctxt "item name"
 msgid "魔魂アレース"
-msgstr "Soul: Ares"
+msgstr "Soul - Ares"
 
 #. Field: item description
 #. Room: 3 lines, 360 px wide
@@ -3629,7 +3629,7 @@ msgstr ""
 #: AI/ITEM.STR:ITEM.IDF:178
 msgctxt "item name"
 msgid "魔魂シフォン"
-msgstr "Soul: Chiffon"
+msgstr "Soul - Chiffon"
 
 #. Field: item description
 #. Room: 3 lines, 360 px wide
@@ -3648,7 +3648,7 @@ msgstr ""
 #: AI/ITEM.STR:ITEM.IDF:179
 msgctxt "item name"
 msgid "魔魂ラーデゥイ"
-msgstr "Soul: Radwi"
+msgstr "Soul - Radui"
 
 #. Field: item description
 #. Room: 3 lines, 360 px wide
@@ -3659,7 +3659,7 @@ msgid "ガイコツ兵に「魔魂」を吹き込むことで、五勇者の力�
 msgstr ""
 "Breathe this Demon Soul into a\n"
 "skeleton soldier to gain the\n"
-"power of the Five Heroes."
+"power of the Five Warriors."
 
 #. Field: item name
 #. Room: 1 line, 210 px wide
@@ -3667,7 +3667,7 @@ msgstr ""
 #: AI/ITEM.STR:ITEM.IDF:180
 msgctxt "item name"
 msgid "魔魂アイラ"
-msgstr "Soul: Aira"
+msgstr "Soul - Aira"
 
 #. Field: item description
 #. Room: 3 lines, 360 px wide
@@ -3686,7 +3686,7 @@ msgstr ""
 #: AI/ITEM.STR:ITEM.IDF:181
 msgctxt "item name"
 msgid "魔魂アゼレア"
-msgstr "Soul: Azelea"
+msgstr "Soul - Azerea"
 
 #. Field: item description
 #. Room: 3 lines, 360 px wide
@@ -3705,7 +3705,7 @@ msgstr ""
 #: AI/ITEM.STR:ITEM.IDF:182
 msgctxt "item name"
 msgid "魔魂ルドーラ"
-msgstr "Soul: Rudora"
+msgstr "Soul - Ludora"
 
 #. Field: item description
 #. Room: 3 lines, 360 px wide
@@ -3724,7 +3724,7 @@ msgstr ""
 #: AI/ITEM.STR:ITEM.IDF:183
 msgctxt "item name"
 msgid "魔魂ウェイブ"
-msgstr "Soul: Wave"
+msgstr "Soul - Wave"
 
 #. Field: item description
 #. Room: 3 lines, 360 px wide
@@ -3743,7 +3743,7 @@ msgstr ""
 #: AI/ITEM.STR:ITEM.IDF:184
 msgctxt "item name"
 msgid "魔魂ロゼ"
-msgstr "Soul: Rose"
+msgstr "Soul - Rose"
 
 #. Field: item description
 #. Room: 3 lines, 360 px wide
@@ -3762,7 +3762,7 @@ msgstr ""
 #: AI/ITEM.STR:ITEM.IDF:185
 msgctxt "item name"
 msgid "魔魂エリル"
-msgstr "Soul: Eril"
+msgstr "Soul - Eril"
 
 #. Field: item description
 #. Room: 3 lines, 360 px wide
@@ -3781,7 +3781,7 @@ msgstr ""
 #: AI/ITEM.STR:ITEM.IDF:186
 msgctxt "item name"
 msgid "魔魂ウェレス"
-msgstr "Soul: Welles"
+msgstr "Soul - Welles"
 
 #. Field: item description
 #. Room: 3 lines, 360 px wide
@@ -3800,7 +3800,7 @@ msgstr ""
 #: AI/ITEM.STR:ITEM.IDF:187
 msgctxt "item name"
 msgid "魔魂ジナ"
-msgstr "Soul: Gina"
+msgstr "Soul - Gina"
 
 #. Field: item description
 #. Room: 3 lines, 360 px wide
@@ -3819,7 +3819,7 @@ msgstr ""
 #: AI/ITEM.STR:ITEM.IDF:188
 msgctxt "item name"
 msgid "魔魂ジャドウ"
-msgstr "Soul: Jadow"
+msgstr "Soul - Jadou"
 
 #. Field: item description
 #. Room: 3 lines, 360 px wide
@@ -3838,7 +3838,7 @@ msgstr ""
 #: AI/ITEM.STR:ITEM.IDF:189
 msgctxt "item name"
 msgid "魔魂強化コリーア"
-msgstr "Soul: Coria+"
+msgstr "Soul - Super Coliea"
 
 #. Field: item description
 #. Room: 3 lines, 360 px wide
@@ -3857,7 +3857,7 @@ msgstr ""
 #: AI/ITEM.STR:ITEM.IDF:190
 msgctxt "item name"
 msgid "魔魂真ジャドウ"
-msgstr "Soul: True Jadow"
+msgstr "Soul - Neo Jadou"
 
 #. Field: item description
 #. Room: 3 lines, 360 px wide
@@ -3876,7 +3876,7 @@ msgstr ""
 #: AI/ITEM.STR:ITEM.IDF:191
 msgctxt "item name"
 msgid "魔魂ネクスト"
-msgstr "Soul: Next"
+msgstr "Soul - Next"
 
 #. Field: item description
 #. Room: 3 lines, 360 px wide
@@ -3895,7 +3895,7 @@ msgstr ""
 #: AI/ITEM.STR:ITEM.IDF:192
 msgctxt "item name"
 msgid "魔魂ムゲン"
-msgstr "Soul: Mugen"
+msgstr "Soul - Mugen"
 
 #. Field: item description
 #. Room: 3 lines, 360 px wide
@@ -3914,7 +3914,7 @@ msgstr ""
 #: AI/ITEM.STR:ITEM.IDF:193
 msgctxt "item name"
 msgid "魔魂プラーナ"
-msgstr "Soul: Prana"
+msgstr "Soul - Prana"
 
 #. Field: item description
 #. Room: 3 lines, 360 px wide
